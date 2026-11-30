@@ -1,0 +1,90 @@
+{
+  "status": "PASS_FOR_RESTORATION_AND_PROSE_MIGRATION_ONLY",
+  "proof_validation": "NOT_RUN",
+  "full_acceptance": false,
+  "payload_sha256": "7e1d71886f53cd7f573c0c28f6b828c753bbf84a3ca673c4e51ae643b552f21f",
+  "payload_bytes": 36040899,
+  "payload_objects_verified": 1977,
+  "priority_restorations": [
+    {
+      "checkpoint_id": "jude-readings-wip",
+      "restored_files_verified": 53,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    },
+    {
+      "checkpoint_id": "semantic-operators-wip",
+      "restored_files_verified": 5507,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    },
+    {
+      "checkpoint_id": "obadiah-readings-wip",
+      "restored_files_verified": 29,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    },
+    {
+      "checkpoint_id": "third-john-readings-wip",
+      "restored_files_verified": 39,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    },
+    {
+      "checkpoint_id": "first-john-3-11-wip",
+      "restored_files_verified": 1067,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    },
+    {
+      "checkpoint_id": "historical-research-variants",
+      "restored_files_verified": 982,
+      "source_restoration_integrity": "PASS",
+      "proof_validation": "NOT_RUN"
+    }
+  ],
+  "jude_deterministic_author_check": "PASS",
+  "jude_deterministic_compiler_check": "PASS",
+  "privacy_findings": 0,
+  "privacy_scan_counts": {
+    "payload_occurrences": 1988,
+    "metadata_fields": 7919,
+    "unique_payloads": 1988,
+    "text_payloads": 1986,
+    "json_strings_inspected": 1471758,
+    "gzip_containers": 1,
+    "tar_archives": 1,
+    "base64_containers": 1
+  },
+  "preservation_checks": {
+    "lean_byte_exact": 1667,
+    "python_structure_compared": 101,
+    "json_variants_compared": 37,
+    "protected_formula_or_source_occurrences": 36722,
+    "errors": []
+  },
+  "limits": [
+    "No kernel proof acceptance is established by source restoration or exact generation.",
+    "English annotations retain the same conditional interpretations; independent human review remains unperformed.",
+    "The privacy scan covers the current checkpoint payload and metadata, not external copies or hosting history.",
+    "Python AST comparison ignores translated string contents and f-string literal segments; intentional path and metadata-key changes are not a claim of identical runtime behavior."
+  ],
+  "checkpoint_source_tree_accounting": {
+    "heads_reviewed": 6,
+    "source_path_occurrences": 23644,
+    "unaccounted_source_paths": 0,
+    "scope": "Every Lean/Python/shell source at all six checkpoint heads is represented by original main or a retained translated/byte-exact checkpoint payload. This does not establish compilation or historical branch acceptance."
+  },
+  "index_sha256": "39782a0caa9cf16ab9e9dcdf5f0267f7d1f72a2d8a4c66e505c5ff06db53561c",
+  "repository_input_refresh": {
+    "status": "PASS_FOR_DEPENDENCY_RESTORATION_ONLY",
+    "restored_files_verified": 5507,
+    "declared_repository_inputs": 5492,
+    "excluded_regenerated_reports": 3,
+    "excluded_reports_absent": true,
+    "index_sha256": "39782a0caa9cf16ab9e9dcdf5f0267f7d1f72a2d8a4c66e505c5ff06db53561c",
+    "payload_sha256": "7e1d71886f53cd7f573c0c28f6b828c753bbf84a3ca673c4e51ae643b552f21f",
+    "proof_validation": "NOT_RUN",
+    "full_acceptance": false
+  }
+}

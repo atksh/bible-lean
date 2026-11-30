@@ -1,0 +1,6338 @@
+{
+  "artifacts": [
+    {
+      "gzip_bytes": 507,
+      "gzip_sha256": "4f174168a41bed5ee0578c3dbac82c8600f59a5d28af57a3e4002e7d5a930926",
+      "jsonl_bytes": 3730,
+      "jsonl_sha256": "4d563b2df0bb0e3dc9471094d6093f14359cd13096d62aa7bb02c1ca6e9794f5",
+      "path": "_document/layout.jsonl.gz",
+      "records": 9
+    },
+    {
+      "gzip_bytes": 6594,
+      "gzip_sha256": "e5ce7224ea616d881baeaabe2a6475a3c2ad8a33e41ac86862516f63fa3631ff",
+      "jsonl_bytes": 17034,
+      "jsonl_sha256": "392a08ba1bd82e0195fe2246f9780047b65fbad6ca1366da0bd88430f3e1a3b0",
+      "path": "_document/nodes.jsonl.gz",
+      "records": 356
+    },
+    {
+      "gzip_bytes": 7746,
+      "gzip_sha256": "bdffb96d9acf81c8a7703b052c2c6c4664f58c51811bf7408c89abc9144bb31f",
+      "jsonl_bytes": 160051,
+      "jsonl_sha256": "5f064f880b7ec84495e7d5aa0af3d3c5a1ca3c8da8543c07c4ea2150be65c8d4",
+      "path": "b000_frag/layout.jsonl.gz",
+      "records": 301
+    },
+    {
+      "gzip_bytes": 32355,
+      "gzip_sha256": "de3f71bc9ef9c6e9e29b3ca71ef4c67fe226f5201327128ed74ce10a8858ccc9",
+      "jsonl_bytes": 114305,
+      "jsonl_sha256": "dc0d52ef4cf192129fc298ab5a05ed332d682b4e23ea749707fd1f36ffd4a1be",
+      "path": "b000_frag/nodes.jsonl.gz",
+      "records": 2959
+    },
+    {
+      "gzip_bytes": 55537,
+      "gzip_sha256": "074a3fe2bad0bc8db49cab76773b2c22c0983b83f43d5d90d96303b348a91dbe",
+      "jsonl_bytes": 886899,
+      "jsonl_sha256": "0d328bb553badd630c549852d78068ad7250d11732b33db92e8e77ba15500cd2",
+      "path": "b000_frag/tokens.jsonl.gz",
+      "records": 889
+    },
+    {
+      "gzip_bytes": 556,
+      "gzip_sha256": "82a955b66797694456f689b0617be1e7d488c1e2de7ebc9f23f91658241df97d",
+      "jsonl_bytes": 1301,
+      "jsonl_sha256": "cc8c04b4659bfa96dff34980ec50f170683b4d841b2e82286c0790bcaac98fba",
+      "path": "b000_frag/units.jsonl.gz",
+      "records": 1
+    },
+    {
+      "gzip_bytes": 11921,
+      "gzip_sha256": "cbc6b7cd920f5af4950693fc90fbfdb6d5634852d615b6208a12ed782dd7db43",
+      "jsonl_bytes": 258321,
+      "jsonl_sha256": "7dbbfb51efb0d40058009ef351bc4cb7e578e42c97f67f96810c723e8f77b252",
+      "path": "b001_gen/annotations.jsonl.gz",
+      "records": 487
+    },
+    {
+      "gzip_bytes": 24698,
+      "gzip_sha256": "e5babf2ded4b284a4ec402e4aa731a6319e8205fc851d156c091a4424c490b38",
+      "jsonl_bytes": 487866,
+      "jsonl_sha256": "fa2cadf6b6b6956c4656a176ea8da343cb653e5b754ea93d12974c35cec34d83",
+      "path": "b001_gen/layout.jsonl.gz",
+      "records": 902
+    },
+    {
+      "gzip_bytes": 84457,
+      "gzip_sha256": "eda7b9691074aadf7a343e4c3885bc3984ebf59d3f42ab0870f83b2179ea3fdd",
+      "jsonl_bytes": 310403,
+      "jsonl_sha256": "a50529d203d9b194a30beab6a97c84cfdfeb91f7fcd4066c2fd4dde688c07e55",
+      "path": "b001_gen/nodes.jsonl.gz",
+      "records": 6668
+    },
+    {
+      "gzip_bytes": 120425,
+      "gzip_sha256": "699f865d7ec22c9e2ed92a35c5bd3740c478877c362842aa1de8c2e6269afbb9",
+      "jsonl_bytes": 1500268,
+      "jsonl_sha256": "8ad5cb0077db01002bb3d35c524a8357d088f8d9b26d72796ca32dde74565dbb",
+      "path": "b001_gen/tokens.jsonl.gz",
+      "records": 1388
+    },
+    {
+      "gzip_bytes": 10424,
+      "gzip_sha256": "d83cb9fbf21e6f3416be8ae3abdffa2840d90cb5de9e8e1bfdcc4219961976df",
+      "jsonl_bytes": 111636,
+      "jsonl_sha256": "bee4ba46661ab9ebcded005241bee1fee503af728888115f17637ddc8bd6e814",
+      "path": "b001_gen/units.jsonl.gz",
+      "records": 73
+    },
+    {
+      "gzip_bytes": 7488,
+      "gzip_sha256": "bba0989c816d69dccc9b0378247b64fe13012107314ce5f4116e0c571b4a81fc",
+      "jsonl_bytes": 157926,
+      "jsonl_sha256": "3a1a4a3d9f8b0515e0295216d56c3db7b28ae5b9f4ffba4a19f33f585c0ffa3c",
+      "path": "b002_lev/annotations.jsonl.gz",
+      "records": 293
+    },
+    {
+      "gzip_bytes": 21274,
+      "gzip_sha256": "c2a53541226d4bc0a0feb6c48c928cc9d4790672c667e608e5f1307c1d71bc4d",
+      "jsonl_bytes": 426701,
+      "jsonl_sha256": "3d7808c4d5a89f9245078841624b85c4488a25eb8e92930216d9418df25a924b",
+      "path": "b002_lev/layout.jsonl.gz",
+      "records": 791
+    },
+    {
+      "gzip_bytes": 74602,
+      "gzip_sha256": "cbfb0fcb8d14d4963b712ca5c297ba0562aeca1f7584fb3be445eb52d3df33cd",
+      "jsonl_bytes": 289555,
+      "jsonl_sha256": "d86d130f1396671b0ffeb1730fe8fdc3257eb5d4222ee836098df261d59cafc3",
+      "path": "b002_lev/nodes.jsonl.gz",
+      "records": 5644
+    },
+    {
+      "gzip_bytes": 107999,
+      "gzip_sha256": "22a99d15acfef3c238c3126c787d30412d2db9b28f0b3e664159242750aaff8b",
+      "jsonl_bytes": 1360706,
+      "jsonl_sha256": "a66a6e826499dc7a42a1062a2b70a7cb6d20d84f86086f7652af6eb0fd4389f0",
+      "path": "b002_lev/tokens.jsonl.gz",
+      "records": 1222
+    },
+    {
+      "gzip_bytes": 8267,
+      "gzip_sha256": "d1bb1d3358b1af4478ad4f8cfad939b2e6ed138f2ff137ad1618ee95079ed4bc",
+      "jsonl_bytes": 86106,
+      "jsonl_sha256": "900ced9ff58cf8b96d6b49a363164c6780e2d7c2973db07291c520f3d9618687",
+      "path": "b002_lev/units.jsonl.gz",
+      "records": 55
+    },
+    {
+      "gzip_bytes": 27551,
+      "gzip_sha256": "b45f592c20512989e41985cdbc6e1841582d1282d3e4edd8d89d48fbf902fb08",
+      "jsonl_bytes": 612524,
+      "jsonl_sha256": "698d6b928b08989e3c0fa110cf164d8a1fd6606c7eddf31e65a3a6572df9878f",
+      "path": "b003_num/annotations.jsonl.gz",
+      "records": 1121
+    },
+    {
+      "gzip_bytes": 91493,
+      "gzip_sha256": "f045ffbbe6e0a5cc28b4acfbd8c52c45d6da0f31f2c7ce9c605c93959208d75f",
+      "jsonl_bytes": 1851944,
+      "jsonl_sha256": "6cce72cfc6a28e1bbea37ac816dfc39fd541d93bf1b7bb8f8e30b7f2e6ad74ba",
+      "path": "b003_num/layout.jsonl.gz",
+      "records": 3420
+    },
+    {
+      "gzip_bytes": 310602,
+      "gzip_sha256": "0fdab5f8946376fed1fb35590bd4a278cff7bd23ef48e16fe5fe4aebc5735b23",
+      "jsonl_bytes": 1221632,
+      "jsonl_sha256": "f9e2d3665100e32f41a0cb8d5a08507be42969d784c5ff35b347451e68695c1a",
+      "path": "b003_num/nodes.jsonl.gz",
+      "records": 23760
+    },
+    {
+      "gzip_bytes": 452661,
+      "gzip_sha256": "1b47cc1f7b6f8a7372f216ef253c356a0cd3256e9b035040f34602783c840ad7",
+      "jsonl_bytes": 5761290,
+      "jsonl_sha256": "5c812be43c4fbe28a68e12f784119083d12db48f341000797ca8d01b8b6b2466",
+      "path": "b003_num/tokens.jsonl.gz",
+      "records": 5178
+    },
+    {
+      "gzip_bytes": 30727,
+      "gzip_sha256": "add2a3716c8900c4a8185a1d9dc49c8b624f0bbad97f828c939a533c5c749906",
+      "jsonl_bytes": 336984,
+      "jsonl_sha256": "b552dd0a5de583249b0a0f080dd42b28e2da10c683aeb55a7fdfeb3df9f16831",
+      "path": "b003_num/units.jsonl.gz",
+      "records": 216
+    },
+    {
+      "gzip_bytes": 22357,
+      "gzip_sha256": "027720c262f5cc3007c38b2091ade7cbe5eaf998cd7f01687226a91e63e91791",
+      "jsonl_bytes": 518298,
+      "jsonl_sha256": "005ccbd668fd24b2043982eb11cb6b9925c1e3633eb116714e9f03d8c166868a",
+      "path": "b004_deut/annotations.jsonl.gz",
+      "records": 961
+    },
+    {
+      "gzip_bytes": 40808,
+      "gzip_sha256": "75fff84b8977226f4a5b82edf8d5d6a6bdeba2a3a4b4ed6f7b7a8ae83cf34c78",
+      "jsonl_bytes": 823019,
+      "jsonl_sha256": "fbdeaa1906d6bbc8ef3af6d14b4fde2c013c1121890600a60dae9b1636b1780d",
+      "path": "b004_deut/layout.jsonl.gz",
+      "records": 1527
+    },
+    {
+      "gzip_bytes": 156802,
+      "gzip_sha256": "96108b83aae7fea8bbb4230e66c09f3e5a1bef7ccf643f0a2f72e253f6435ed8",
+      "jsonl_bytes": 606334,
+      "jsonl_sha256": "edde20a79aa24c48c882140d407d0afd0c8e942eda77fd9f2537d16faf8d340b",
+      "path": "b004_deut/nodes.jsonl.gz",
+      "records": 12026
+    },
+    {
+      "gzip_bytes": 224407,
+      "gzip_sha256": "5a8caf1216cf557d8ceeb2f9dd7e271ede8b4a3557b247219c8f479d18c172e5",
+      "jsonl_bytes": 2819969,
+      "jsonl_sha256": "5430a36688a4003ffd1352227ab1d2eb2198a177789bef73a8dbff712bd50f7f",
+      "path": "b004_deut/tokens.jsonl.gz",
+      "records": 2550
+    },
+    {
+      "gzip_bytes": 13134,
+      "gzip_sha256": "686f200a28dcf436d3cd5b492369e81126a278ac14135e5b8d5fa1fcc4ab357a",
+      "jsonl_bytes": 137660,
+      "jsonl_sha256": "442765c92ee428f96dac0c61584c9dc1c981db0353431fdab9333b5643d824bf",
+      "path": "b004_deut/units.jsonl.gz",
+      "records": 87
+    },
+    {
+      "gzip_bytes": 17044,
+      "gzip_sha256": "eda8dbd8b7105de7e5cc0f92c608cb7f446c73d96089a868ab79e8b54ba374bd",
+      "jsonl_bytes": 416152,
+      "jsonl_sha256": "2e9c0d64a238e1b8a3ed828ead172810ca3fb48a63d1d701111c01cdf7037603",
+      "path": "b005_josh/annotations.jsonl.gz",
+      "records": 774
+    },
+    {
+      "gzip_bytes": 16760,
+      "gzip_sha256": "d408136cf46367c16b8bde839b5c707a99cb5a67b71b2b5e5dee8329499c22cc",
+      "jsonl_bytes": 331309,
+      "jsonl_sha256": "2324226db5617bc9086e672154a2022a9a3122c214ec3fbbac6f29b6871b399b",
+      "path": "b005_josh/layout.jsonl.gz",
+      "records": 615
+    },
+    {
+      "gzip_bytes": 75387,
+      "gzip_sha256": "6d14e1edf4f87d1ccb7e4496e2649d76b0ffe72b93a030baaa35707ee63bbf81",
+      "jsonl_bytes": 279584,
+      "jsonl_sha256": "2f0e3258411bcd85a3517db3413ea7f1db3d7d9d2d6c943702a2b5dc37cdd2b6",
+      "path": "b005_josh/nodes.jsonl.gz",
+      "records": 5156
+    },
+    {
+      "gzip_bytes": 82020,
+      "gzip_sha256": "f8a1e82afd80ac84f69b1a83db560564b1180925d12574c672d6e2cb125989cc",
+      "jsonl_bytes": 959205,
+      "jsonl_sha256": "6d65819671eaa67bb128a05010156e83605bf777e9a5b4cec14f32eefbcea945",
+      "path": "b005_josh/tokens.jsonl.gz",
+      "records": 860
+    },
+    {
+      "gzip_bytes": 8018,
+      "gzip_sha256": "e364057003a6c37e30d0b35c3c2abcfb124d6a6ad04f71d6265183674ae90939",
+      "jsonl_bytes": 84822,
+      "jsonl_sha256": "03a21446a78d6b837acf51c3db1d6cee8a88fedebf8ed9c8fda1e7ed6369adcf",
+      "path": "b005_josh/units.jsonl.gz",
+      "records": 55
+    },
+    {
+      "gzip_bytes": 19205,
+      "gzip_sha256": "fef373f4295ce3ab947e4af6b16be4ec4ba5356d549b9736e18ef3eaad5094f2",
+      "jsonl_bytes": 387204,
+      "jsonl_sha256": "75957f2170177357619b02544bfa0b98cb63a415a489ba82d5e267926eb778aa",
+      "path": "b006_judg/annotations.jsonl.gz",
+      "records": 715
+    },
+    {
+      "gzip_bytes": 106425,
+      "gzip_sha256": "5773187adfbb2fd8168ae44f82db1b06a0af143f112afe94533387143aadb85f",
+      "jsonl_bytes": 2159696,
+      "jsonl_sha256": "edfc8fda228c522f0cd0cd559df30d40ea934d3eec60f9bb45b8bf63ec1c627d",
+      "path": "b006_judg/layout.jsonl.gz",
+      "records": 3996
+    },
+    {
+      "gzip_bytes": 351588,
+      "gzip_sha256": "75d10ad38c0b7adf90e95cdce09435a910214f9b4c8f925b8657d12f9769fbbb",
+      "jsonl_bytes": 1415314,
+      "jsonl_sha256": "9deed871a2f715e5f6011a9fc5f352e1f627bdc893b7162481f1b0150bf895a3",
+      "path": "b006_judg/nodes.jsonl.gz",
+      "records": 26816
+    },
+    {
+      "gzip_bytes": 518820,
+      "gzip_sha256": "be6779c987efbf85cc9cba316e77f41b2560b88907833c1cf4497dc8f4e9ebe9",
+      "jsonl_bytes": 6572889,
+      "jsonl_sha256": "2805ea9c6e29cb411c429e1945717fbc1dffdaca7aa00d2db1c19ef3c1a978ca",
+      "path": "b006_judg/tokens.jsonl.gz",
+      "records": 5893
+    },
+    {
+      "gzip_bytes": 32263,
+      "gzip_sha256": "6ad8cafa504e926c70dcb4a6df73e948b094325ec2ae1c1b0daa6d6d8ff38e38",
+      "jsonl_bytes": 354111,
+      "jsonl_sha256": "77f370db504a8e1bbf419c2d5ca9f426e5bbc539d9ecc455810e8c6278644c1d",
+      "path": "b006_judg/units.jsonl.gz",
+      "records": 228
+    },
+    {
+      "gzip_bytes": 9588,
+      "gzip_sha256": "8f48d001db8a5eac26f1cf1413ba2562ad5c9fcb45f594d22b33666399c23d9e",
+      "jsonl_bytes": 179072,
+      "jsonl_sha256": "b6596029ad6b6d9cd37e6b7484e7f0e38efa1b373864420b5e7542e93a8717d2",
+      "path": "b007_1chr/annotations.jsonl.gz",
+      "records": 336
+    },
+    {
+      "gzip_bytes": 104657,
+      "gzip_sha256": "abbf6ee5a9659988feecb37bc96d78dd31876bdd4695701ac7fb4e249cba15e5",
+      "jsonl_bytes": 2134960,
+      "jsonl_sha256": "c2b1ab7dff2bc0a6caf1a7261c42b3ef3debf718954dbb9d25827eb803e390d3",
+      "path": "b007_1chr/layout.jsonl.gz",
+      "records": 3898
+    },
+    {
+      "gzip_bytes": 335540,
+      "gzip_sha256": "c959ccc039bdd3dd536838b87c5163eeb5d9307579866b4f49bb04d2d1ac0503",
+      "jsonl_bytes": 1389506,
+      "jsonl_sha256": "1b3bd6b6eb15f4fe74e7cd75f8d607469834d396a422529b9f02b6c349683331",
+      "path": "b007_1chr/nodes.jsonl.gz",
+      "records": 25519
+    },
+    {
+      "gzip_bytes": 480099,
+      "gzip_sha256": "1d648f30c5fea407159b6be333f185f7612a314e27f37554a51120f2e41eb059",
+      "jsonl_bytes": 6229823,
+      "jsonl_sha256": "16cef6a73c62a4f1c61d21216bf657baf1be0b18d4ee70411237567df6360549",
+      "path": "b007_1chr/tokens.jsonl.gz",
+      "records": 5513
+    },
+    {
+      "gzip_bytes": 37401,
+      "gzip_sha256": "7f8154e4c63a6c17d9f09bc64788263af8dbe2d37dde77904139f58c31d92a8e",
+      "jsonl_bytes": 434212,
+      "jsonl_sha256": "ec8a56512c9e2f5e0be7f4837019f9dcbd32d1e1bea9c73bfade1a31c5653035",
+      "path": "b007_1chr/units.jsonl.gz",
+      "records": 283
+    },
+    {
+      "gzip_bytes": 49033,
+      "gzip_sha256": "331f86a637f7da851eaf4903d1ff7431b1da277c243eed77ca28c4f8ac4f66a6",
+      "jsonl_bytes": 1097459,
+      "jsonl_sha256": "72363b156d2c531b5be6e0b195b5a85214b074dafc5dbaea0b0f5b8648a0639e",
+      "path": "b008_2esd/annotations.jsonl.gz",
+      "records": 1995
+    },
+    {
+      "gzip_bytes": 180349,
+      "gzip_sha256": "0edf9fd4f959396b10d9ce24a4f5f2125bbb71e79ae9d251726fc077b7dd9d9d",
+      "jsonl_bytes": 3703963,
+      "jsonl_sha256": "393db9cde72a7d333e18c0b830fbfb30d97ba71d14bdcdefbccfbad15280c24f",
+      "path": "b008_2esd/layout.jsonl.gz",
+      "records": 6741
+    },
+    {
+      "gzip_bytes": 650059,
+      "gzip_sha256": "888a274ffce09baf56225e7705fd10d56deaeb7e59c96ed4b9e0b558a79c7341",
+      "jsonl_bytes": 2721423,
+      "jsonl_sha256": "43119773469ae8e558868d33b01417e2f83ac8228b5b20e574c667650e106246",
+      "path": "b008_2esd/nodes.jsonl.gz",
+      "records": 49466
+    },
+    {
+      "gzip_bytes": 968973,
+      "gzip_sha256": "c57e9aee25140cb1f0404b4b9e0a094a021dbceb3e95df2733a144a830c2d6ed",
+      "jsonl_bytes": 12663608,
+      "jsonl_sha256": "554dd34781cd192a4e5cf5f627fbb4848ad6fea55c07abcd8f983bbddf7855aa",
+      "path": "b008_2esd/tokens.jsonl.gz",
+      "records": 11336
+    },
+    {
+      "gzip_bytes": 62098,
+      "gzip_sha256": "970251c451cd6d891f7f55be00652eab51c33655d3cfe815eff88befa0f48316",
+      "jsonl_bytes": 716589,
+      "jsonl_sha256": "004990c6f277c888ee2b7f48e3608475bb2585cb7a4d07bceaed64264de9c6ee",
+      "path": "b008_2esd/units.jsonl.gz",
+      "records": 456
+    },
+    {
+      "gzip_bytes": 43328,
+      "gzip_sha256": "a59adbf889ebe4edaa78894a784c66463efebf32a08ca6e1cc32d819b945fb90",
+      "jsonl_bytes": 984627,
+      "jsonl_sha256": "7921310cf6cbe37b36e91c8d4db9b49ef893153b232901049e8542181e9ba530",
+      "path": "b009_est/annotations.jsonl.gz",
+      "records": 1791
+    },
+    {
+      "gzip_bytes": 123227,
+      "gzip_sha256": "989e3bcec523aa3b2fb119a7ceb3b7b20676af19ea5108356ed191f0eb5d2c7a",
+      "jsonl_bytes": 2534678,
+      "jsonl_sha256": "32bf1329d47c9d483aa83afd4f415410f019e6a584efa4f59a7a081070f5bc62",
+      "path": "b009_est/layout.jsonl.gz",
+      "records": 4610
+    },
+    {
+      "gzip_bytes": 451452,
+      "gzip_sha256": "1fe055c2fd08e7e12ac3da93fb55f5031abe40766e4cf7e4d2e7ee44be04a0be",
+      "jsonl_bytes": 1885017,
+      "jsonl_sha256": "598f457303798f0c36f582a31f52b684d6ab3649a99c31fff1e1ff2e3f28b61e",
+      "path": "b009_est/nodes.jsonl.gz",
+      "records": 34191
+    },
+    {
+      "gzip_bytes": 682171,
+      "gzip_sha256": "ed2f456d7a15a90fd072a7b23511b0e3fd7cd74599034ea686eebb28e5ec7655",
+      "jsonl_bytes": 8824522,
+      "jsonl_sha256": "adebbad22758b87cb877d6be1e07dddb25691c39051913bc2a4f1fc3b5f49d12",
+      "path": "b009_est/tokens.jsonl.gz",
+      "records": 7768
+    },
+    {
+      "gzip_bytes": 36641,
+      "gzip_sha256": "6e643344e5ae54ec1a901ce2fbef26cc324a16acb67ff7fd9d0a0a42aa8885f0",
+      "jsonl_bytes": 401882,
+      "jsonl_sha256": "905205f27bfad05bc7fe023cb50b75233be8217a5a2e772f557599a495c5c82f",
+      "path": "b009_est/units.jsonl.gz",
+      "records": 254
+    },
+    {
+      "gzip_bytes": 7788,
+      "gzip_sha256": "3fe9032df313158ef24bc264d2c67cd4c49e8433fc04e86e7d61b2e03bfcda13",
+      "jsonl_bytes": 137021,
+      "jsonl_sha256": "207b953634f096be3624226ad93fcf74f588fca813c1c33fd2938f33d818140d",
+      "path": "b010_tob/annotations.jsonl.gz",
+      "records": 261
+    },
+    {
+      "gzip_bytes": 142017,
+      "gzip_sha256": "c2574b2471004eff36e8b84c6070698602d66c624ac4ab807ba65df04b1305f6",
+      "jsonl_bytes": 2921517,
+      "jsonl_sha256": "fc697482faf247c6228cc5776214e239f00556fb6e19819a5eb1f7393a5c85cb",
+      "path": "b010_tob/layout.jsonl.gz",
+      "records": 5334
+    },
+    {
+      "gzip_bytes": 448697,
+      "gzip_sha256": "4590abd0a258cb6d236203c7ecc7bea50805a9e15678a515d68781028e944fb4",
+      "jsonl_bytes": 1900577,
+      "jsonl_sha256": "2a84e23a47b70fd2be605e84fdc89da765affd10075fba71026ac7846f219f6e",
+      "path": "b010_tob/nodes.jsonl.gz",
+      "records": 34220
+    },
+    {
+      "gzip_bytes": 669091,
+      "gzip_sha256": "dead86860cb2a6e556d54ca4f445329ee3b6883611013596081368b7967e89bd",
+      "jsonl_bytes": 8546679,
+      "jsonl_sha256": "b992176b3fc731876d1e6bcf9018ea3fc9f3778bd1bfd4d30a7acc86b9eacc10",
+      "path": "b010_tob/tokens.jsonl.gz",
+      "records": 7613
+    },
+    {
+      "gzip_bytes": 32534,
+      "gzip_sha256": "0568e7e960ca0f49c781721eca07be3ca074fb16fc09eb336061c1b3d5d4e01e",
+      "jsonl_bytes": 358333,
+      "jsonl_sha256": "f0108cf1b73d684b3b03829562f5944cc8504b035ba0bf595e6115d78c17a0e4",
+      "path": "b010_tob/units.jsonl.gz",
+      "records": 235
+    },
+    {
+      "gzip_bytes": 21406,
+      "gzip_sha256": "eed94ff6a1abf723cd3244fc6e2ace37e35f3dc7b526db2c40cb156f4f950d00",
+      "jsonl_bytes": 431360,
+      "jsonl_sha256": "a9ad266781d8ec2ca068434f6efd9f34c08c007068a15d27c1271f9b81cb148e",
+      "path": "b011_jdt/annotations.jsonl.gz",
+      "records": 798
+    },
+    {
+      "gzip_bytes": 175470,
+      "gzip_sha256": "19e5148d40bc35d861c3b6c00ca65e2a7dfcb9bc99146a405c03165cfdf03365",
+      "jsonl_bytes": 3600668,
+      "jsonl_sha256": "24fde244ddfee501d4552d84b820bc84a7bb747204ad0261b5cda28b5c07efd0",
+      "path": "b011_jdt/layout.jsonl.gz",
+      "records": 6570
+    },
+    {
+      "gzip_bytes": 553986,
+      "gzip_sha256": "b6cc6ae8e66a49f62567d7719655cd3eb0c215e2185e49bd2b1f1a2677b20c15",
+      "jsonl_bytes": 2337528,
+      "jsonl_sha256": "3e37ef2d4766d6572f34ef7e1abeb6c35b1000c369b6d57312321d07ed8ad4e2",
+      "path": "b011_jdt/nodes.jsonl.gz",
+      "records": 41962
+    },
+    {
+      "gzip_bytes": 812260,
+      "gzip_sha256": "6c36c9ee2941bbb4a6ad83c632e3261e386b3eb05c3f91f4b2b79b12d8803778",
+      "jsonl_bytes": 10337263,
+      "jsonl_sha256": "8cdd9a31600cf8249ef46ae515c8a7410652d87a9cc69506d5c2bfe0d21c6018",
+      "path": "b011_jdt/tokens.jsonl.gz",
+      "records": 9123
+    },
+    {
+      "gzip_bytes": 45293,
+      "gzip_sha256": "25138ea66572eb4b8069dbc4fbcf30e8b803d4bbb5c5ca9cb728e636f1e4bab0",
+      "jsonl_bytes": 504300,
+      "jsonl_sha256": "415c4213445d559aa0a0a5035fbb02b85cf8e9cd012b1b6eb120d29aa0799da5",
+      "path": "b011_jdt/units.jsonl.gz",
+      "records": 328
+    },
+    {
+      "gzip_bytes": 78453,
+      "gzip_sha256": "9636995fc3a92c2a0ae552b052c84ec860e1825f956c7b9d4040f073ef7921ad",
+      "jsonl_bytes": 1748159,
+      "jsonl_sha256": "a96cb44237d70b0b841a1d89cbc0764ae487dc249dff087a1fc70dd3b6e29189",
+      "path": "b012_1macc/annotations.jsonl.gz",
+      "records": 3181
+    },
+    {
+      "gzip_bytes": 375446,
+      "gzip_sha256": "8c83459e7dda6162ca477ad5e27f11cce89b0b26e9982bc028d4350701db7c39",
+      "jsonl_bytes": 7697544,
+      "jsonl_sha256": "78c9b8693565529d7214ca4f8885bc78abca08c855b74fd3e3765470f7c45566",
+      "path": "b012_1macc/layout.jsonl.gz",
+      "records": 14052
+    },
+    {
+      "gzip_bytes": 1228953,
+      "gzip_sha256": "74e01ddba5d269053365e85bf73c3edb25e564c1f29c02d5d86c2758eac4915f",
+      "jsonl_bytes": 5180947,
+      "jsonl_sha256": "92e5a06357736f770edf7455b8d980128bb91af1e177b91929e4e66b6870d371",
+      "path": "b012_1macc/nodes.jsonl.gz",
+      "records": 92734
+    },
+    {
+      "gzip_bytes": 1747670,
+      "gzip_sha256": "038af6056510b09a1677d1e02cf6fceff9bb75ad12587ab66bcb7c3cba6cab90",
+      "jsonl_bytes": 22805878,
+      "jsonl_sha256": "afad1a237c6b1de2094c4f80cd7491b5f92c3665df244b95d562f4f632127ba8",
+      "path": "b012_1macc/tokens.jsonl.gz",
+      "records": 19815
+    },
+    {
+      "gzip_bytes": 124821,
+      "gzip_sha256": "2ef49e0a8b37c2b8050a33bce004d151458ef5d19033b35f8ff606331eeb40dc",
+      "jsonl_bytes": 1439226,
+      "jsonl_sha256": "7a8e27d17032f10f880d9f8b3fb660584933587d75b25a8853ac826187aee0d9",
+      "path": "b012_1macc/units.jsonl.gz",
+      "records": 925
+    },
+    {
+      "gzip_bytes": 38397,
+      "gzip_sha256": "9a1a06daba5b8279cee356943a47b12c15ecc588cf36fec433642d8f669cf74c",
+      "jsonl_bytes": 847438,
+      "jsonl_sha256": "ccb60f30b138c4583991ef8d4e2efc057d73bd335d5a1262e33af2b55bb35e88",
+      "path": "b013_4macc/annotations.jsonl.gz",
+      "records": 1541
+    },
+    {
+      "gzip_bytes": 170611,
+      "gzip_sha256": "062451cc4311d7cc5ac7a79e8f6bde72c502184c64c87d422d922929d09b2902",
+      "jsonl_bytes": 3496953,
+      "jsonl_sha256": "9d47d6edeaa9a8ede7df3aaeba1ea3a82d4ef8d04a8be24302f42933c263cd72",
+      "path": "b013_4macc/layout.jsonl.gz",
+      "records": 6378
+    },
+    {
+      "gzip_bytes": 573467,
+      "gzip_sha256": "061f9ed7b8a2550aa8ded01183d80f51e4e58487108099d76dc27a5c827db943",
+      "jsonl_bytes": 2390051,
+      "jsonl_sha256": "92d324bf85f7608fc5c115d7ef013152e992a3ffd5403cd1498b51cd7fd4412a",
+      "path": "b013_4macc/nodes.jsonl.gz",
+      "records": 42788
+    },
+    {
+      "gzip_bytes": 819757,
+      "gzip_sha256": "7fad34a067abcc129cace216afdae46775d87202dde7e99979310238e6b44b05",
+      "jsonl_bytes": 10559580,
+      "jsonl_sha256": "fe24914832df11baa800f7b4bb89c7a7160f2f16266ad044270cef4a66a0b723",
+      "path": "b013_4macc/tokens.jsonl.gz",
+      "records": 9188
+    },
+    {
+      "gzip_bytes": 64426,
+      "gzip_sha256": "2001074287021cbb936cf011282249d9a240b8dd87e1f8c86b376d89aab81d79",
+      "jsonl_bytes": 745343,
+      "jsonl_sha256": "f0359d2a5abda7488c03eb178c3b285956e26c4b2f1b97362adb91d84cfcb918",
+      "path": "b013_4macc/units.jsonl.gz",
+      "records": 480
+    },
+    {
+      "gzip_bytes": 321899,
+      "gzip_sha256": "fceb233e4fa3931a5d35751891540b7e2bea50c1742d7b8f3085c03c3a85a77c",
+      "jsonl_bytes": 7839310,
+      "jsonl_sha256": "6ae1f3e2e2326fa22a0c53e599569c8e5bd2cd19672e8e141b409fc524863631",
+      "path": "b014_isa/annotations.jsonl.gz",
+      "records": 13825
+    },
+    {
+      "gzip_bytes": 559054,
+      "gzip_sha256": "56cd4e7f949d0defdf77cda6ebe899ce1624212ea7aa444f726e5f0ab89ed866",
+      "jsonl_bytes": 11644382,
+      "jsonl_sha256": "099a19be1cb56225b52a261d3a556b8ac8e61c7122ed73580e0d4b2a6448fe24",
+      "path": "b014_isa/layout.jsonl.gz",
+      "records": 20711
+    },
+    {
+      "gzip_bytes": 2259416,
+      "gzip_sha256": "738d0f572392b284fa84735ebb8ac95b66983f6def0585e13986652a620d1adb",
+      "jsonl_bytes": 9392968,
+      "jsonl_sha256": "433c122b395bb48343d04db0c36d702cee3380b21c57677747459f3ee14ad44b",
+      "path": "b014_isa/nodes.jsonl.gz",
+      "records": 171570
+    },
+    {
+      "gzip_bytes": 3281460,
+      "gzip_sha256": "dca19886113bbaf51817fdd631e38d4de5cb7f4d762ca3486805804e33d560c0",
+      "jsonl_bytes": 43767596,
+      "jsonl_sha256": "f63989a161d84bad07d185d69a254b6b06b7060ef28e23b113537859581778b0",
+      "path": "b014_isa/tokens.jsonl.gz",
+      "records": 38613
+    },
+    {
+      "gzip_bytes": 183539,
+      "gzip_sha256": "5ff626210c25b8ff446e04e7c1d49fb6d758e6b6a6e71650cd5d9046aa5549c3",
+      "jsonl_bytes": 2086722,
+      "jsonl_sha256": "7d5d7955b5f66ad48035f14b6d18d54643233c4630ba71d2f9a864051340567c",
+      "path": "b014_isa/units.jsonl.gz",
+      "records": 1289
+    },
+    {
+      "gzip_bytes": 260603,
+      "gzip_sha256": "3d089f3406eda223cb366f85ab89d60b4fc1ece3bc900afab560f5a6f321d6f2",
+      "jsonl_bytes": 6178463,
+      "jsonl_sha256": "16e3801358ab6a70169c464f61510283d8fcdd5c042dbf712c0002feaa9ec688",
+      "path": "b015_jer/annotations.jsonl.gz",
+      "records": 11045
+    },
+    {
+      "gzip_bytes": 599502,
+      "gzip_sha256": "5ee3f3ba2cc62dc0647b8d0cf100dfe066252eb9bf0bb98b126cd900f0ee0344",
+      "jsonl_bytes": 12427230,
+      "jsonl_sha256": "a187dabd284001888f1ad6ec85452ef3fef3640ccc7f1f6388e6ab88640de1e1",
+      "path": "b015_jer/layout.jsonl.gz",
+      "records": 22254
+    },
+    {
+      "gzip_bytes": 2252085,
+      "gzip_sha256": "75ef73cc2a0d66db3d1461fca953d9618d03348edf6ef7218a37215d92bb6d7a",
+      "jsonl_bytes": 9546584,
+      "jsonl_sha256": "0552983f4b16e02e30d5101a8523bc287edf47eb6582e6ffd4c40381cd430f16",
+      "path": "b015_jer/nodes.jsonl.gz",
+      "records": 170797
+    },
+    {
+      "gzip_bytes": 3331978,
+      "gzip_sha256": "74c992b17d72a44c12b7e5f56a067e127bcb8dc2a8f684d35ce2c0ebaa9ec170",
+      "jsonl_bytes": 43584592,
+      "jsonl_sha256": "7075c3aa32bae7427b137fc0a0b01c4759e1e9140d50d05093c9faa28eb37e22",
+      "path": "b015_jer/tokens.jsonl.gz",
+      "records": 38389
+    },
+    {
+      "gzip_bytes": 184020,
+      "gzip_sha256": "4f6ca24ec837e105b61e0061a8007bcd2a0f73c994542cf64405d5385a57c7da",
+      "jsonl_bytes": 2076037,
+      "jsonl_sha256": "fe7f30ac6716fadc720a46212d54614d7c232dc9989f1bad51114e40ab184cf3",
+      "path": "b015_jer/units.jsonl.gz",
+      "records": 1297
+    },
+    {
+      "gzip_bytes": 12393,
+      "gzip_sha256": "4b1630b949e3417250e197eb29f3cc17ec8e030e05d5930235644f4e5b48107b",
+      "jsonl_bytes": 286861,
+      "jsonl_sha256": "f728f5e64a61812a335f16b03662eb042f6df806e4080c45d26428761453a755",
+      "path": "b016_lam/annotations.jsonl.gz",
+      "records": 515
+    },
+    {
+      "gzip_bytes": 29152,
+      "gzip_sha256": "a36635498cff7bf08e592c5c82d8fdf5dfe672d6ca3c4a14aeebf3760c88235d",
+      "jsonl_bytes": 603049,
+      "jsonl_sha256": "3fcb57708da86aa6f2d0e2d9510b53493e89a65ee0675761d4b66080fbe3751c",
+      "path": "b016_lam/layout.jsonl.gz",
+      "records": 1085
+    },
+    {
+      "gzip_bytes": 102213,
+      "gzip_sha256": "a4e7c8e32fbf534128c0c954fc9d4f46c41ae94e676863f54eaa35f99406ab7b",
+      "jsonl_bytes": 442028,
+      "jsonl_sha256": "ebde606cebd05a3ff9927064a1fae2c7030f1ccfda1a6b938e1e2dbd7da0247f",
+      "path": "b016_lam/nodes.jsonl.gz",
+      "records": 7684
+    },
+    {
+      "gzip_bytes": 147998,
+      "gzip_sha256": "817b2fd0114a6b96e9aa84cfe8c66ae47a73ef10525813b78ea674724407bde6",
+      "jsonl_bytes": 1880339,
+      "jsonl_sha256": "d6f2cd4ee9d97d83df620275319822217d9b4582667f30cde10a30c8c826f010",
+      "path": "b016_lam/tokens.jsonl.gz",
+      "records": 1657
+    },
+    {
+      "gzip_bytes": 6751,
+      "gzip_sha256": "7ffc09dcd2e424ed6ccbc22c3b36243bc3ac9feeec0809ce9ce6703f2704475a",
+      "jsonl_bytes": 70194,
+      "jsonl_sha256": "0881d5b5cf6b170459485167b98411bead16cf95e4fbe5a8b11e1bc98025a0a7",
+      "path": "b016_lam/units.jsonl.gz",
+      "records": 43
+    },
+    {
+      "gzip_bytes": 18260,
+      "gzip_sha256": "130ac1b2f6eecd650752fed3943703e5a4760bb8d244bc503de6e899bc4225c2",
+      "jsonl_bytes": 437571,
+      "jsonl_sha256": "9ec03cc6b69e0cd27f0b04bf9cf6c48dc4c4ec978f8851308abb251e3d65237a",
+      "path": "b017_joel/annotations.jsonl.gz",
+      "records": 790
+    },
+    {
+      "gzip_bytes": 32995,
+      "gzip_sha256": "5e17602eb88b9327b0940aa111362e2cd1482e4e682c21a55f39cbe5ad2b6986",
+      "jsonl_bytes": 673552,
+      "jsonl_sha256": "62b4b623351ed7cef54433578943a7d64820ca7ab34a3ffbe16356d3c9fcd89d",
+      "path": "b017_joel/layout.jsonl.gz",
+      "records": 1225
+    },
+    {
+      "gzip_bytes": 133659,
+      "gzip_sha256": "af6c7c5872cefa8d5767ff9e529f2eeddaa9a0a7e1ad6b73bab7a36d00156c5c",
+      "jsonl_bytes": 574493,
+      "jsonl_sha256": "a757349e56f97e6f4e9b3fdb3cb3124e11d3cd8c0167281f8a141e802fc3ef71",
+      "path": "b017_joel/nodes.jsonl.gz",
+      "records": 10107
+    },
+    {
+      "gzip_bytes": 191911,
+      "gzip_sha256": "310b01bfea69a26169e82fb82010b20c5fae45562a7b9c417d6e3c65e8ae7955",
+      "jsonl_bytes": 2520731,
+      "jsonl_sha256": "dadb005c43495298fa0a90fde7834209d06f97e7ce02bbdc6b1ee608a50c57de",
+      "path": "b017_joel/tokens.jsonl.gz",
+      "records": 2239
+    },
+    {
+      "gzip_bytes": 10951,
+      "gzip_sha256": "6371af33108d7707036354aca472dc1ef227b2e736b5d0de7c4f22b5c5772ce4",
+      "jsonl_bytes": 116671,
+      "jsonl_sha256": "ac2a1d8cebd3512c0e8ac9432a342618e48e041111b3893f1aea36a3a4d0244e",
+      "path": "b017_joel/units.jsonl.gz",
+      "records": 74
+    },
+    {
+      "gzip_bytes": 6072,
+      "gzip_sha256": "5434f177da9231fe83f612c13a541d5f3c303726a184309e1a23c8e62ad3a704",
+      "jsonl_bytes": 137301,
+      "jsonl_sha256": "05ccd4f642c8c1f4b3830555d71088575b8d158224a0cca9396186e80b1915b4",
+      "path": "b018_obad/annotations.jsonl.gz",
+      "records": 249
+    },
+    {
+      "gzip_bytes": 9872,
+      "gzip_sha256": "3be989a4968eb9db93198677fe53f5336f12ec2d1c11d88ec18c67b984bf5567",
+      "jsonl_bytes": 196752,
+      "jsonl_sha256": "b036d4123ac865c331bce7389b37905bcca8231b07a281d1ad10002b222c75ba",
+      "path": "b018_obad/layout.jsonl.gz",
+      "records": 358
+    },
+    {
+      "gzip_bytes": 39791,
+      "gzip_sha256": "4f8a187447169cf0858197db14c59c5f2a56ecad1b98aeff3eebbafa15e28b0d",
+      "jsonl_bytes": 169659,
+      "jsonl_sha256": "c325e716453a6410938850a76709cb8fafe6875e371932901ba2d4e3f1e81099",
+      "path": "b018_obad/nodes.jsonl.gz",
+      "records": 2983
+    },
+    {
+      "gzip_bytes": 58129,
+      "gzip_sha256": "bacc3e6ffe5f18d8bbbfee400cd1a5775f1830d17052a50d935bdd161f295749",
+      "jsonl_bytes": 753679,
+      "jsonl_sha256": "6ce23c005f6e09e30d2c6f72c13f9cfe8c65546dcb7b299c5f5d00552f814764",
+      "path": "b018_obad/tokens.jsonl.gz",
+      "records": 664
+    },
+    {
+      "gzip_bytes": 3707,
+      "gzip_sha256": "ab76188ae5f3435034bb34fbc5622a2384598044bb31ae0609da77428f288e66",
+      "jsonl_bytes": 34397,
+      "jsonl_sha256": "a96e860087fb7698c8271de40fc507cf0436d9b0619953fdde24246112010553",
+      "path": "b018_obad/units.jsonl.gz",
+      "records": 22
+    },
+    {
+      "gzip_bytes": 11256,
+      "gzip_sha256": "57aeb62280644a6a33e837ad25629959b09b76855f4cdb9de79e72da8f9315b9",
+      "jsonl_bytes": 268702,
+      "jsonl_sha256": "982391d2886633e4b5589fb30ef169f7741266965682a3fdeab70a50f0d1f301",
+      "path": "b019_jonah/annotations.jsonl.gz",
+      "records": 484
+    },
+    {
+      "gzip_bytes": 21405,
+      "gzip_sha256": "82b933533f286d1f43c1ee54ca98c4718c365589810c711ec141bcce3bcd3fe6",
+      "jsonl_bytes": 435272,
+      "jsonl_sha256": "73c40845bf0b0694147e5a4e8c8b313f9f9effa8d90999b416e407735d4436ca",
+      "path": "b019_jonah/layout.jsonl.gz",
+      "records": 790
+    },
+    {
+      "gzip_bytes": 86651,
+      "gzip_sha256": "b5062b2d24233c9cc2e9a04fd2882d8a4d90f0ef05bfc6e0df1f8b3ba1f2c0d7",
+      "jsonl_bytes": 373081,
+      "jsonl_sha256": "cf49e1b85fdd530a296dbd1c44905e29a318f420c71bc0ad343efe5039ac51c0",
+      "path": "b019_jonah/nodes.jsonl.gz",
+      "records": 6591
+    },
+    {
+      "gzip_bytes": 127605,
+      "gzip_sha256": "96f6ec927ad1cb3e1b5417e78dd93fb3765eb262f2af90a99cfffceda735bbb9",
+      "jsonl_bytes": 1695281,
+      "jsonl_sha256": "e7fcf020b951ab9a15edcc0e9bc55feb06fe026c8cb1f111634e1f5a709d6873",
+      "path": "b019_jonah/tokens.jsonl.gz",
+      "records": 1528
+    },
+    {
+      "gzip_bytes": 7429,
+      "gzip_sha256": "925fb56e4d50bfaee281936ca01f4ffd717e5a379e12b37bbbda03d18db6d855",
+      "jsonl_bytes": 77906,
+      "jsonl_sha256": "0ffe0a79bd64ab638f45c2908823c2418423e67be8ad142dc1a773d9136162b2",
+      "path": "b019_jonah/units.jsonl.gz",
+      "records": 49
+    },
+    {
+      "gzip_bytes": 12147,
+      "gzip_sha256": "9ac6011e2a654ccfdf64c7dfa8e273ca74a2797a9eac1ee17f7a4d8f6eebdae5",
+      "jsonl_bytes": 292052,
+      "jsonl_sha256": "a2fcfe65bac441c95b4b105bdb16207fe1d297b499bf79d398ad6aad0b704347",
+      "path": "b020_nah/annotations.jsonl.gz",
+      "records": 529
+    },
+    {
+      "gzip_bytes": 19677,
+      "gzip_sha256": "4fc0a81968bcb12aa0758cc7f965426dda342d96a08cb0a1e1066ce77d693eef",
+      "jsonl_bytes": 399608,
+      "jsonl_sha256": "e4e1b69a92ed56022a4c269a34230dae8835b13dbd7bd1328e97ce051fd5ec65",
+      "path": "b020_nah/layout.jsonl.gz",
+      "records": 727
+    },
+    {
+      "gzip_bytes": 81486,
+      "gzip_sha256": "1712e741a0f682d6b4fb93ca4b6efa5623cc36b0aa63b623b13210586d6757fb",
+      "jsonl_bytes": 348128,
+      "jsonl_sha256": "3c1b57502f92e19d35fd6d505339cfd9a6065b7498d28c43c4ad4a3e11690621",
+      "path": "b020_nah/nodes.jsonl.gz",
+      "records": 6116
+    },
+    {
+      "gzip_bytes": 117394,
+      "gzip_sha256": "0eba614f5ee1b69213192661289e55673520986e4b07a4a6683c3a15d6586c74",
+      "jsonl_bytes": 1549815,
+      "jsonl_sha256": "52cf2d8e7d3c0b0f1d6d5997947b00251093c1cba9807acd944ccd19e5ea74e9",
+      "path": "b020_nah/tokens.jsonl.gz",
+      "records": 1375
+    },
+    {
+      "gzip_bytes": 7299,
+      "gzip_sha256": "9ef357e11f45d973f709b0230c83688311cdbc0b39f312897d00eedc3cc0f15d",
+      "jsonl_bytes": 75662,
+      "jsonl_sha256": "3ebf5b3252a4579e13bc8cc9214fc8b7053371b6213202c58f9c25df4d98d6b9",
+      "path": "b020_nah/units.jsonl.gz",
+      "records": 48
+    },
+    {
+      "gzip_bytes": 13817,
+      "gzip_sha256": "c7835a1c50b39b0c7046eccd50a66f0339ce64a302bef768e2a2d14213c3ac10",
+      "jsonl_bytes": 338822,
+      "jsonl_sha256": "b652eea06163c15f368dee277742082c607c780639422312ceb6abcfa9ae081e",
+      "path": "b021_hab/annotations.jsonl.gz",
+      "records": 613
+    },
+    {
+      "gzip_bytes": 22785,
+      "gzip_sha256": "2046d96616034d52812b4c4f06bad52d45b459a5846aa68296f707f1f0c0af07",
+      "jsonl_bytes": 461904,
+      "jsonl_sha256": "42efffc4a1e1e2939bb5cc5eef728a3b58ec5067051790e7ce73c6dd44e0ad1a",
+      "path": "b021_hab/layout.jsonl.gz",
+      "records": 838
+    },
+    {
+      "gzip_bytes": 93129,
+      "gzip_sha256": "80e3a3f3af8ef34140a77289ff2c5b8b1394d03e6e7b68fe501d97a073831990",
+      "jsonl_bytes": 398236,
+      "jsonl_sha256": "202cb0a45b41a77c9c12ac5a4f8a1487245d30bdac503bd2d10b33934afd418d",
+      "path": "b021_hab/nodes.jsonl.gz",
+      "records": 6990
+    },
+    {
+      "gzip_bytes": 135327,
+      "gzip_sha256": "2329add18a19ac0241027eec024d3959d20fe45e6c7cbfa03963349321fa66c5",
+      "jsonl_bytes": 1763135,
+      "jsonl_sha256": "ffc078b49ae6d7f4f9506680a11e32cddf700b36232f2237db08ad3ddaa949a8",
+      "path": "b021_hab/tokens.jsonl.gz",
+      "records": 1575
+    },
+    {
+      "gzip_bytes": 8474,
+      "gzip_sha256": "17c94ef15e998eaf4e0786e58655bf1eb3ed14063c972cb023d739255a690aff",
+      "jsonl_bytes": 89630,
+      "jsonl_sha256": "48324dd864c441ee90a1f27483d2047483d35421ee93c15b10b3791d56fc998d",
+      "path": "b021_hab/units.jsonl.gz",
+      "records": 57
+    },
+    {
+      "gzip_bytes": 14733,
+      "gzip_sha256": "96e437cdb6c00a890fc53f15d529a68b770e9d80c0e38ad20e2a278886ea606a",
+      "jsonl_bytes": 357852,
+      "jsonl_sha256": "8c8881427ba5aa38bedd15d3e40f15ba11302fdd7f0d6305af3cc52d94996a10",
+      "path": "b022_zeph/annotations.jsonl.gz",
+      "records": 645
+    },
+    {
+      "gzip_bytes": 25124,
+      "gzip_sha256": "e40a0cf3ae13b8ee240eedebeada615b9f3cbd89139ff9035996aecef1e9866d",
+      "jsonl_bytes": 509875,
+      "jsonl_sha256": "72cbcfe01d8bc6413702ff2539dd0c5dd955a73cb9176938b6b5b811c52df671",
+      "path": "b022_zeph/layout.jsonl.gz",
+      "records": 927
+    },
+    {
+      "gzip_bytes": 102964,
+      "gzip_sha256": "5940a62567546a2bf8f2aca738006c7e0d12fd9e817f270fcffb8934136773fc",
+      "jsonl_bytes": 442664,
+      "jsonl_sha256": "f227365951319ee0f63f947692a1cab0c22e8cc98f7c84dc7d2dcae172fad258",
+      "path": "b022_zeph/nodes.jsonl.gz",
+      "records": 7792
+    },
+    {
+      "gzip_bytes": 148691,
+      "gzip_sha256": "bed78f321e951ddb559a4798893400a34e9df8d54f5a02416587849b302e47dd",
+      "jsonl_bytes": 1953572,
+      "jsonl_sha256": "856dfc194720361be50bce359fa4211a4ab059611e7c35c8ad46517ffb3b1ca1",
+      "path": "b022_zeph/tokens.jsonl.gz",
+      "records": 1752
+    },
+    {
+      "gzip_bytes": 8198,
+      "gzip_sha256": "c4a9ba532f0291b0da8e0b50c3672b13f76e244bc1fb28b2148aafdd2c11869c",
+      "jsonl_bytes": 84988,
+      "jsonl_sha256": "c468337e28495a11995327db02568003dd79ce1a21f89bee69ee8243df3f6d6a",
+      "path": "b022_zeph/units.jsonl.gz",
+      "records": 54
+    },
+    {
+      "gzip_bytes": 8266,
+      "gzip_sha256": "8c28877085a03b7e36bf63953e35ffe7da0f94140692386a5faa04b4366bb6fc",
+      "jsonl_bytes": 194233,
+      "jsonl_sha256": "30505d348068b9f6d496aaa87b5fdb677c1875f321b7d18ef09c8eef7ef4acbb",
+      "path": "b023_hag/annotations.jsonl.gz",
+      "records": 352
+    },
+    {
+      "gzip_bytes": 18843,
+      "gzip_sha256": "5a089ceca98bd2dd87683d29c17dff7f17d0ab95a8475fa766edebb937cbaa2f",
+      "jsonl_bytes": 382830,
+      "jsonl_sha256": "809a3dae311ab3c12a1fa2ae3b728828dbda369034c3c71faf14fb46fbd51399",
+      "path": "b023_hag/layout.jsonl.gz",
+      "records": 696
+    },
+    {
+      "gzip_bytes": 72480,
+      "gzip_sha256": "e04426f57ab767d591f98c6bfcc1eb0eb64513b58c070864a80a7ca27c353a65",
+      "jsonl_bytes": 313607,
+      "jsonl_sha256": "2791d7519b0dd0df629a34ed520b77b5b5cc1d54f371bd9d6187c2cb626b83b4",
+      "path": "b023_hag/nodes.jsonl.gz",
+      "records": 5540
+    },
+    {
+      "gzip_bytes": 107565,
+      "gzip_sha256": "921839b0d58035f3a3ffd8601f6f3bdd6c8f24830cf585a5acb852f8a200666b",
+      "jsonl_bytes": 1393459,
+      "jsonl_sha256": "403145a84b410248f379890e4e877da801381703eae1ca69e1dbfe8e3434366c",
+      "path": "b023_hag/tokens.jsonl.gz",
+      "records": 1263
+    },
+    {
+      "gzip_bytes": 6022,
+      "gzip_sha256": "2a1e242a086d0cd6fca5ee39970d018f5174e3f1d38bc765f704584be922a266",
+      "jsonl_bytes": 61420,
+      "jsonl_sha256": "134a05abed7d5ff42f99c43afa32510c8f76603d5629cf69a98402ccf103a04a",
+      "path": "b023_hag/units.jsonl.gz",
+      "records": 39
+    },
+    {
+      "gzip_bytes": 55565,
+      "gzip_sha256": "af995f897dcab641259ac5fb49337bc204c8ef4259e0e0a7d2f3db48ec587ed1",
+      "jsonl_bytes": 1370918,
+      "jsonl_sha256": "9262e95c591fc2e8c3f7837da96ccdebd8a38921c27c2247638b041a809fe468",
+      "path": "b024_zech/annotations.jsonl.gz",
+      "records": 2472
+    },
+    {
+      "gzip_bytes": 102901,
+      "gzip_sha256": "2d2b683587a806c0b9993773ef6c3f7bcc4d74ff319203815b72247f1665e0c4",
+      "jsonl_bytes": 2111048,
+      "jsonl_sha256": "88fabdc6b3f448d233083772b99e335b4afee2d672b2bdf3289facfae12400a2",
+      "path": "b024_zech/layout.jsonl.gz",
+      "records": 3835
+    },
+    {
+      "gzip_bytes": 412482,
+      "gzip_sha256": "6cc9c89b09c9ccabf23ff6c3b10901c163d1745950134b1667f8311610c94711",
+      "jsonl_bytes": 1776812,
+      "jsonl_sha256": "878df8b171e1ec361e1b5c48b8c020cd063a3ee10268d73cb383c46edb8743ad",
+      "path": "b024_zech/nodes.jsonl.gz",
+      "records": 31247
+    },
+    {
+      "gzip_bytes": 600375,
+      "gzip_sha256": "a1a5f8f36bdbbdd5c007c709390d8a87a3ed2d3a7cd3184ca99bf937652235cf",
+      "jsonl_bytes": 7963100,
+      "jsonl_sha256": "04bce7bfb11fa863af025a6c81cd0a2615ac9a6ecef83e7025ff25b1b847b7f1",
+      "path": "b024_zech/tokens.jsonl.gz",
+      "records": 7073
+    },
+    {
+      "gzip_bytes": 30499,
+      "gzip_sha256": "59e4fc461e3b1a29e9c8d1631d45bc05a379369b10fece368fdb3b0390308efd",
+      "jsonl_bytes": 336783,
+      "jsonl_sha256": "41727161357cc537879f1bbdbf7207f6754fbd2fbb25dd5a5a29bbe4c34cba70",
+      "path": "b024_zech/units.jsonl.gz",
+      "records": 212
+    },
+    {
+      "gzip_bytes": 13582,
+      "gzip_sha256": "d296270b79261e9d62b863a9551787dd43e11a5074d61b1edd7e6d4aab58b1ef",
+      "jsonl_bytes": 324782,
+      "jsonl_sha256": "5254c522871617ab1b3c272d68e8f078a0badf1ffa8c478fcbb18fc59bc8a25a",
+      "path": "b025_mal/annotations.jsonl.gz",
+      "records": 588
+    },
+    {
+      "gzip_bytes": 30647,
+      "gzip_sha256": "534ff3dd5280cff13faa602c842a0aa0a524fc3ae1c4d1bd90a9bf19577a6bce",
+      "jsonl_bytes": 621926,
+      "jsonl_sha256": "e0772e2e8b8170d27b55694c68df2ed68f178ddaae17e9a7e03eccc3ec5173c5",
+      "path": "b025_mal/layout.jsonl.gz",
+      "records": 1132
+    },
+    {
+      "gzip_bytes": 115371,
+      "gzip_sha256": "22fa26c2810d7738324d00c0d5098f7560ada1485658dbadd79ae384e1cbbeb8",
+      "jsonl_bytes": 497814,
+      "jsonl_sha256": "0e44781837893b1a4f3674efee15e114014d7873b5a9a0d0ed618dcfd7546939",
+      "path": "b025_mal/nodes.jsonl.gz",
+      "records": 8735
+    },
+    {
+      "gzip_bytes": 167049,
+      "gzip_sha256": "c276772540b4904de9d3f1bfdcdfb395941c7e2a3a345a01bbed140f04a2bdac",
+      "jsonl_bytes": 2193993,
+      "jsonl_sha256": "70b4d7be4f58ab8b86c7390f1d69f000403396d2f814224cef084e389a533b66",
+      "path": "b025_mal/tokens.jsonl.gz",
+      "records": 1946
+    },
+    {
+      "gzip_bytes": 8536,
+      "gzip_sha256": "b9840dec2f22c0875cd6a94fd44a17b6d74057e8c0208a00fc9bef75fe988def",
+      "jsonl_bytes": 87925,
+      "jsonl_sha256": "32b1779612418d38ee43f054e6b9b4009b6dd4da725d7ac39a2d4a93e8a8021c",
+      "path": "b025_mal/units.jsonl.gz",
+      "records": 56
+    },
+    {
+      "gzip_bytes": 135924,
+      "gzip_sha256": "9136fcfd9a75703ca162be1c570fd998517263c18be4d3ee1c10aaca781426f4",
+      "jsonl_bytes": 2886574,
+      "jsonl_sha256": "257a653f6de29ab699d3f72728943c1ea61e130780f741e30e09f9b95a7893a1",
+      "path": "b026_ps/annotations.jsonl.gz",
+      "records": 5172
+    },
+    {
+      "gzip_bytes": 447077,
+      "gzip_sha256": "07bfbcc923029b801d44ee66d2aab832a16eef3e63d18926cdbe4592ede222a2",
+      "jsonl_bytes": 9096397,
+      "jsonl_sha256": "ac5a3be406ba7333578f51898a263e00b8998b69a0507a0ed4cc232634f99d8f",
+      "path": "b026_ps/layout.jsonl.gz",
+      "records": 16067
+    },
+    {
+      "gzip_bytes": 1984330,
+      "gzip_sha256": "32ebeb80f95dfe40b459ed6c9aaffc20337870476dc06a33e8d45436c35de032",
+      "jsonl_bytes": 8526183,
+      "jsonl_sha256": "b03c875b0cbd3b617dc23465d55959eb8ae708c3ea6129437078062bd1189b0a",
+      "path": "b026_ps/nodes.jsonl.gz",
+      "records": 150884
+    },
+    {
+      "gzip_bytes": 3100496,
+      "gzip_sha256": "d615586998ab3b6707c62dfa3716746d38586c3e2c7077229a79be78396293b5",
+      "jsonl_bytes": 39717191,
+      "jsonl_sha256": "b77a80c588c3da7c9fdf8c4beca91fc26392c792a197ea4a2ade417ceff24fcb",
+      "path": "b026_ps/tokens.jsonl.gz",
+      "records": 37575
+    },
+    {
+      "gzip_bytes": 315475,
+      "gzip_sha256": "fc6fd03315f6b564ca204a5e38eff9bb05ca6e630cb812e0dc216949b961ef26",
+      "jsonl_bytes": 3895828,
+      "jsonl_sha256": "19f404358bf582fb3e67dc121b4735955b204fa344c94c0f3b80b5aedf265d30",
+      "path": "b026_ps/units.jsonl.gz",
+      "records": 2532
+    },
+    {
+      "gzip_bytes": 40375,
+      "gzip_sha256": "98ae0dbd71cae0ac2f23ef0dba00cc619aedcf5c51f15eef7274b95c8d649bf4",
+      "jsonl_bytes": 841601,
+      "jsonl_sha256": "c381239df8537bd8440182ff4c967bab3c8dbafcb6a320321e7e95c18dc1a7d0",
+      "path": "b027_prov/annotations.jsonl.gz",
+      "records": 1506
+    },
+    {
+      "gzip_bytes": 158769,
+      "gzip_sha256": "09e5bdaf700112cd41a2647245ded10c1a6846d7b7696dea93ea734b0a0f0ed7",
+      "jsonl_bytes": 3254208,
+      "jsonl_sha256": "6097ca20ae364925d8cc1cd16d733f2c08881c46147647aef7f3f852dfbc0e4e",
+      "path": "b027_prov/layout.jsonl.gz",
+      "records": 5710
+    },
+    {
+      "gzip_bytes": 707464,
+      "gzip_sha256": "c89d5c1545672069c36c9a006ea0f783bf8cff29b2ddda7318d9721b9a6b6d21",
+      "jsonl_bytes": 3096394,
+      "jsonl_sha256": "c1d23148e0db41e2381cb18c1d3f3464e42b571eb054ae7eeef7d78f74da5369",
+      "path": "b027_prov/nodes.jsonl.gz",
+      "records": 53369
+    },
+    {
+      "gzip_bytes": 1122905,
+      "gzip_sha256": "e782205f2d4d53eaf92eab432cf79d81854c60d384006c5b3468a565caad2360",
+      "jsonl_bytes": 14605938,
+      "jsonl_sha256": "6162315b81ae1151d2a6514d7fbdbaa7dcb85ba0229effb2b9af5c1c705a4d23",
+      "path": "b027_prov/tokens.jsonl.gz",
+      "records": 13724
+    },
+    {
+      "gzip_bytes": 111818,
+      "gzip_sha256": "938691de2a198f73794f0f4ada340f459f7865c0b08b294dcb1d7f3a70a18208",
+      "jsonl_bytes": 1379610,
+      "jsonl_sha256": "1d26f9ad06c477b27528571d29ed83cd8456feaa3310208cb60eaf5ec2c6516e",
+      "path": "b027_prov/units.jsonl.gz",
+      "records": 893
+    },
+    {
+      "gzip_bytes": 15472,
+      "gzip_sha256": "3571752e2fe4add325783441b3a67acae1e9d81d180b2afef1ee697f70221e4f",
+      "jsonl_bytes": 334110,
+      "jsonl_sha256": "be40fb0d683f88ee190d7f8443462e6a7c8383b7acef5e2b32340010deeefe4c",
+      "path": "b028_eccl/annotations.jsonl.gz",
+      "records": 590
+    },
+    {
+      "gzip_bytes": 57319,
+      "gzip_sha256": "4a71ce3897fa886b0e9387214a0bf9fad6e679f498a24ef3596a04763af7f0cd",
+      "jsonl_bytes": 1186154,
+      "jsonl_sha256": "545310cd1ce400694360c008d7df04cb5ec33031c897631e8c222a9348f28274",
+      "path": "b028_eccl/layout.jsonl.gz",
+      "records": 2041
+    },
+    {
+      "gzip_bytes": 277021,
+      "gzip_sha256": "991a9ef15ab3742aef0045b03fcb2c66d77fddda3f91d94a263e1a7909f6dd80",
+      "jsonl_bytes": 1244290,
+      "jsonl_sha256": "6d3ec24d3e21195af1ab19443802a8b8b2193818fc752ed971e03e16a0b486f7",
+      "path": "b028_eccl/nodes.jsonl.gz",
+      "records": 21604
+    },
+    {
+      "gzip_bytes": 453403,
+      "gzip_sha256": "d54ad551d5fd40cbbba3570fde2bda77acf23ccb2c483ee0162f0eb32220c64f",
+      "jsonl_bytes": 6027278,
+      "jsonl_sha256": "e397ad3afbe5de55658319fe469714bfcc8c260416855cf27afe9f0100b1c045",
+      "path": "b028_eccl/tokens.jsonl.gz",
+      "records": 5549
+    },
+    {
+      "gzip_bytes": 29865,
+      "gzip_sha256": "dac56ec59bb53b293aceb95b2befa2d2f632f3a4969ed11daf0cb32785945381",
+      "jsonl_bytes": 347620,
+      "jsonl_sha256": "def80a6b5d8151fa54e015d40e37f3ca4cbad4071a82bba728683d06c874f1db",
+      "path": "b028_eccl/units.jsonl.gz",
+      "records": 222
+    },
+    {
+      "gzip_bytes": 6030,
+      "gzip_sha256": "5013fe3fab667790080ee7c1a4cbc97f031c8f8dabe53a131ac4714ceb8b830a",
+      "jsonl_bytes": 116896,
+      "jsonl_sha256": "c343607bfe35c2484962538df3dd66f1f331e1da14f5d320e251ac84931bf8d9",
+      "path": "b029_cant/annotations.jsonl.gz",
+      "records": 214
+    },
+    {
+      "gzip_bytes": 32190,
+      "gzip_sha256": "a4d95232b19ce81fe0c631e5c9d8cc442c326b85583fa2f0964ca239517e1bb9",
+      "jsonl_bytes": 656731,
+      "jsonl_sha256": "88f1ad34264caacd608bf2da49005bd92d1dd481597dabc54fa1e7b8107bf196",
+      "path": "b029_cant/layout.jsonl.gz",
+      "records": 1157
+    },
+    {
+      "gzip_bytes": 141806,
+      "gzip_sha256": "dcbebf6dfaf3120882397003e290ba0e5c86c1fd408c41792bc447d7b8be9c42",
+      "jsonl_bytes": 629873,
+      "jsonl_sha256": "4080efdb66e3347cea432d65ced990b944c25703d3d500b00a78cd3a77f2677c",
+      "path": "b029_cant/nodes.jsonl.gz",
+      "records": 10863
+    },
+    {
+      "gzip_bytes": 225319,
+      "gzip_sha256": "ba9fe14071cbaf6216f2c18c563ba5894e3f1ecdbec013a788f12ff4af5352f3",
+      "jsonl_bytes": 2871520,
+      "jsonl_sha256": "b7da6191b50677413ba071a9a495c882775d63a5fc75d086f9ef7eaf2dd80827",
+      "path": "b029_cant/tokens.jsonl.gz",
+      "records": 2729
+    },
+    {
+      "gzip_bytes": 15733,
+      "gzip_sha256": "bdf07e316405f646d9018db8fcd29ada3792266ade06d585f98db3dfa8d508c8",
+      "jsonl_bytes": 182951,
+      "jsonl_sha256": "75b56c36c714a53fb9d82e5b2f6f0010afb08f35f5e497b07e4729347c27198a",
+      "path": "b029_cant/units.jsonl.gz",
+      "records": 118
+    },
+    {
+      "gzip_bytes": 38058,
+      "gzip_sha256": "8eb0a26db478a10a885cf2788dd3abc963a4089305679675d0ed01d5efbbe5f6",
+      "jsonl_bytes": 877570,
+      "jsonl_sha256": "5b17596192809ac74966cf288443be49d4494a1e7c3dc6977ee68e5a036a1f3f",
+      "path": "b030_wis/annotations.jsonl.gz",
+      "records": 1562
+    },
+    {
+      "gzip_bytes": 97979,
+      "gzip_sha256": "5dee4af3238f3f0795a6dd36d88a85e68d89208133469e3755c6703f30d44e06",
+      "jsonl_bytes": 2007848,
+      "jsonl_sha256": "70f3c3cbdcdd659d4a5dd40a48bcaf487f25552c79792ca475e14d882f8e3ecc",
+      "path": "b030_wis/layout.jsonl.gz",
+      "records": 3537
+    },
+    {
+      "gzip_bytes": 461874,
+      "gzip_sha256": "661b4f4f22e3b1a169b58b05cf99ced8afa73014fa8071bed368602a5d1cafa6",
+      "jsonl_bytes": 2033725,
+      "jsonl_sha256": "ff4518005af8f10322c5a6371d0c2b7ef9e4e2a0e52254747cc758453639f49f",
+      "path": "b030_wis/nodes.jsonl.gz",
+      "records": 35081
+    },
+    {
+      "gzip_bytes": 739960,
+      "gzip_sha256": "486ae2b11d533e101a0056f68dd7067ab118973b4187619625e737ac23ae574a",
+      "jsonl_bytes": 9563351,
+      "jsonl_sha256": "0e68a3d0186a5500515387156c43c7a35ecf308e9d4c90eacf151f94338b5da0",
+      "path": "b030_wis/tokens.jsonl.gz",
+      "records": 9010
+    },
+    {
+      "gzip_bytes": 57067,
+      "gzip_sha256": "ee627121f66932b8a0d4c7676950d5f8ed02de1281720bd3dfd26af4414c3f16",
+      "jsonl_bytes": 677988,
+      "jsonl_sha256": "c713e3f7fd85b65eb82234fad9f5b0eb035dad2b2752153726f90cdee106ceca",
+      "path": "b030_wis/units.jsonl.gz",
+      "records": 435
+    },
+    {
+      "gzip_bytes": 87154,
+      "gzip_sha256": "47a1349c5df50fa6a98b364e4f2b46f29179b1f5dcad36084b4ac63ef17abce2",
+      "jsonl_bytes": 1870856,
+      "jsonl_sha256": "759a4f9cbba87de1356e6695c574d7d33e3d02978d73b72f79d5146797cb5ca5",
+      "path": "b031_sir/annotations.jsonl.gz",
+      "records": 3348
+    },
+    {
+      "gzip_bytes": 274435,
+      "gzip_sha256": "8b4bb55a502985962f475c6075c20e5e0192e77276d4dc1ff1829bb37f4d0ffe",
+      "jsonl_bytes": 5617338,
+      "jsonl_sha256": "eb30ae72420494edd2469e0c45bbdc882da7245f44214109a2d9c678885d8837",
+      "path": "b031_sir/layout.jsonl.gz",
+      "records": 9898
+    },
+    {
+      "gzip_bytes": 1306037,
+      "gzip_sha256": "de72e51a5998301d4b7bb8ff9704e11ceedeb0e109b1463a18080d196e1bd243",
+      "jsonl_bytes": 5763155,
+      "jsonl_sha256": "48aa9d5eb3f8d56bc88fd7929cd1625227c6a54fd3fd08c647d34239bebe152f",
+      "path": "b031_sir/nodes.jsonl.gz",
+      "records": 100066
+    },
+    {
+      "gzip_bytes": 2086626,
+      "gzip_sha256": "e9d8736c5dc7c68ae26a44be9e777960625d3685ec7d45e8a28d551c08188039",
+      "jsonl_bytes": 27560603,
+      "jsonl_sha256": "2525e2daf752aa881c51b47ea4b3d1de2fe3efdb1843a9a9e3abecfac7eee7c8",
+      "path": "b031_sir/tokens.jsonl.gz",
+      "records": 25949
+    },
+    {
+      "gzip_bytes": 178288,
+      "gzip_sha256": "f16656f8313c8d64bfcd8cc3636b63364208e8751f7f9a04ab6634044514c39d",
+      "jsonl_bytes": 2175813,
+      "jsonl_sha256": "00178dc1cff508bc441196089de5eb0425804b6d3b2bc5ea9d047f12f36513e4",
+      "path": "b031_sir/units.jsonl.gz",
+      "records": 1404
+    },
+    {
+      "gzip_bytes": 55085,
+      "gzip_sha256": "3ce60862eccac4fa5ccd47402e10e4dab890fdb44fb091b32d10c9c43a40fc6e",
+      "jsonl_bytes": 1222885,
+      "jsonl_sha256": "72f479a3378120a3a853addd37be61bc07cb952eb3dcb88e922ce67cc5a71ac9",
+      "path": "b032_job/annotations.jsonl.gz",
+      "records": 2177
+    },
+    {
+      "gzip_bytes": 159392,
+      "gzip_sha256": "098c937d4b2687da250e9d76ea57aa7e36418f819ec3cc906adddbb40d563840",
+      "jsonl_bytes": 3240844,
+      "jsonl_sha256": "b8178bc1484883e6b9397beba2598b816e3288ecf9d580219c714dcfad027872",
+      "path": "b032_job/layout.jsonl.gz",
+      "records": 5714
+    },
+    {
+      "gzip_bytes": 785763,
+      "gzip_sha256": "0f893bb60c56e8344f557c44c8ce7d529efdef8b347b6e7d8952f502967b652f",
+      "jsonl_bytes": 3438221,
+      "jsonl_sha256": "a1962c97b481c9c7c6f036e15693b885870adcb57fee148f08706fdb6de2cf0b",
+      "path": "b032_job/nodes.jsonl.gz",
+      "records": 59527
+    },
+    {
+      "gzip_bytes": 1265686,
+      "gzip_sha256": "b172b8d7f867bd4c0699260db409231a9f50ccec2bab97a3dbdca561373c2efa",
+      "jsonl_bytes": 16416053,
+      "jsonl_sha256": "3149064ee49efb6b4de6e81da5c8c4c02922340d29ef204aeaa617b6084228fa",
+      "path": "b032_job/tokens.jsonl.gz",
+      "records": 15591
+    },
+    {
+      "gzip_bytes": 133236,
+      "gzip_sha256": "f09e431bf7723eaeee0288a7ad9fbdf212df724ca10db9214da2fc9a0b791ca9",
+      "jsonl_bytes": 1650786,
+      "jsonl_sha256": "dc83d540fb083e422ff7d492ff9d2ade4f0377b8bba40707ebc4901d1e9312d7",
+      "path": "b032_job/units.jsonl.gz",
+      "records": 1069
+    },
+    {
+      "gzip_bytes": 101804,
+      "gzip_sha256": "622e05e9a8e37662f0f37f7b3abdede91ffaa8e2b4f5c88a4a42bdaceea6e2cb",
+      "jsonl_bytes": 2145902,
+      "jsonl_sha256": "e0dda3b70308c6ccb0d7916b6a4f3a79021ebd1e4197c381cddcff44cc429423",
+      "path": "b033_matt/annotations.jsonl.gz",
+      "records": 3829
+    },
+    {
+      "gzip_bytes": 374794,
+      "gzip_sha256": "08ddd8eac5cb15e846ba45bcf3930c559f1e94657d82e36b1f17c3b1a20fc91e",
+      "jsonl_bytes": 7811437,
+      "jsonl_sha256": "6e7b0a77f6f8b495f0460793cd3fb9b1a81eb54b4faa74971ac60e10ed34ddb8",
+      "path": "b033_matt/layout.jsonl.gz",
+      "records": 14036
+    },
+    {
+      "gzip_bytes": 1295855,
+      "gzip_sha256": "ac81a7ba9b47c38afbf520702cce7a16b839e6d4b1b814fa0a6c386ad7053c6c",
+      "jsonl_bytes": 5734986,
+      "jsonl_sha256": "98285632919065c505b5e84310341e1f54dde4a43300c4ef48efa88fa9086c29",
+      "path": "b033_matt/nodes.jsonl.gz",
+      "records": 96230
+    },
+    {
+      "gzip_bytes": 1787904,
+      "gzip_sha256": "9b04ec2dfb9d63d3fdb9be263018743c9a5a2b5e490730cb4e914ba222bea093",
+      "jsonl_bytes": 23256287,
+      "jsonl_sha256": "1e310012a93e3c2a7dceb05b479f95168a2f9cfa89e26a4fe435783682ffd614",
+      "path": "b033_matt/tokens.jsonl.gz",
+      "records": 20294
+    },
+    {
+      "gzip_bytes": 144732,
+      "gzip_sha256": "9afa144c12ddadf24b5de6013351f88cc26930b109e8e70cb0c6e98bd507bd0b",
+      "jsonl_bytes": 1703323,
+      "jsonl_sha256": "13c4769ba187df4a19dbfd9b0b42c63d0640dc65abf51e3d827ce41fda0a6ccb",
+      "path": "b033_matt/units.jsonl.gz",
+      "records": 1069
+    },
+    {
+      "gzip_bytes": 52110,
+      "gzip_sha256": "870dab13f823f04409209d268a4e15c4c406f57fa83aabdbfa00678658a8dad0",
+      "jsonl_bytes": 1064772,
+      "jsonl_sha256": "b9390811647a58b3e7a9d2f6745217a362b9c6c4e68bfde45cced804c29e9774",
+      "path": "b034_mark/annotations.jsonl.gz",
+      "records": 1899
+    },
+    {
+      "gzip_bytes": 229659,
+      "gzip_sha256": "5b2fce73b7a7deebaeb1cb77f12c9b43b0f57b6adc1835fd25d7af735697d834",
+      "jsonl_bytes": 4796854,
+      "jsonl_sha256": "45676d9f03d9c6fa896b759af8089624af4dee6931f0825eb123b38777cf41d9",
+      "path": "b034_mark/layout.jsonl.gz",
+      "records": 8622
+    },
+    {
+      "gzip_bytes": 776335,
+      "gzip_sha256": "6271c440b4286c6b634a67ee8e91e75a1a51f80b79fbacad3469b36eecb05092",
+      "jsonl_bytes": 3460479,
+      "jsonl_sha256": "b0861db78876bfb80c8283a2f80e022ae38db8fbdcda778827393af9c4e59764",
+      "path": "b034_mark/nodes.jsonl.gz",
+      "records": 58042
+    },
+    {
+      "gzip_bytes": 1071397,
+      "gzip_sha256": "1e3c3e9a416eda0bc94ecc7d7958028940ad518ead1e25a1ed6a5f837443d189",
+      "jsonl_bytes": 14020967,
+      "jsonl_sha256": "a4fe024984c26896afb88829797ca0a5846b7873aba6dd76a347b14bc54092d6",
+      "path": "b034_mark/tokens.jsonl.gz",
+      "records": 12273
+    },
+    {
+      "gzip_bytes": 88686,
+      "gzip_sha256": "302e471bb0d8dd67f046cfd91ec085fb0361f8b8da3113269d63a9343389c444",
+      "jsonl_bytes": 1050379,
+      "jsonl_sha256": "953e47f2f0f57da304532a578aac63d0affa23adb0813f2ce3ff2c7275da23dc",
+      "path": "b034_mark/units.jsonl.gz",
+      "records": 662
+    },
+    {
+      "gzip_bytes": 90859,
+      "gzip_sha256": "4c4d08152b910e4d9546f02d0f86cb66d7308af44b106c7acbf9df419be49304",
+      "jsonl_bytes": 1962956,
+      "jsonl_sha256": "18a7311fec40dbc3398a6732b0beb0837885f7af6ffcf034f3f9a2445d7071a3",
+      "path": "b035_luke/annotations.jsonl.gz",
+      "records": 3521
+    },
+    {
+      "gzip_bytes": 398216,
+      "gzip_sha256": "7b2c9bdb817425d3f2ff01dfcd043889037bddac56a998025a6daff039de7dc9",
+      "jsonl_bytes": 8259596,
+      "jsonl_sha256": "99bbeecfe9d49fccefcf947842676643fae084e336f803183db0f5784e3fe64a",
+      "path": "b035_luke/layout.jsonl.gz",
+      "records": 14843
+    },
+    {
+      "gzip_bytes": 1329590,
+      "gzip_sha256": "3d095792b257c9c3d3f178465f6337a24891e37bada3bd90cd765296f83e9ef9",
+      "jsonl_bytes": 5942642,
+      "jsonl_sha256": "b718ee13adfdb33ea5b651b939cfa2f04943694e6f13bd6e5f6b097e3cb9cd93",
+      "path": "b035_luke/nodes.jsonl.gz",
+      "records": 99417
+    },
+    {
+      "gzip_bytes": 1871307,
+      "gzip_sha256": "e2418288573fce011b4b107b4ae61721e90a41d989a66371d94cba7100394201",
+      "jsonl_bytes": 24554114,
+      "jsonl_sha256": "18c3b6756cf8a3b4d42465550751fe51df05c8252f2ccb679a34bb7fca24658c",
+      "path": "b035_luke/tokens.jsonl.gz",
+      "records": 21375
+    },
+    {
+      "gzip_bytes": 153920,
+      "gzip_sha256": "b5397106365ea9874cd2e4ce8c54bb6bbf7b824514fe603e09e1d99813d16a27",
+      "jsonl_bytes": 1815838,
+      "jsonl_sha256": "f91c9d196a50079031db991343a63f2a4a88929b58030de1df8b765174c7f357",
+      "path": "b035_luke/units.jsonl.gz",
+      "records": 1151
+    },
+    {
+      "gzip_bytes": 93856,
+      "gzip_sha256": "f992fadae2d899a636322823e6ce5abc5205855610c6635d0a0ead8b6f02eaf3",
+      "jsonl_bytes": 2066569,
+      "jsonl_sha256": "42a2d3ee62eee3343a11700be2738f16f6683a1b797db9ea3706b4ac8f0ba61d",
+      "path": "b036_john/annotations.jsonl.gz",
+      "records": 3691
+    },
+    {
+      "gzip_bytes": 290774,
+      "gzip_sha256": "7c00ca066db01b482d5cf75a1e1dffa2eb8e74456f681a55d81e4436aec6eb6a",
+      "jsonl_bytes": 6034150,
+      "jsonl_sha256": "9fdddc1595db37db35903c7a01dcd3ce885df5136d3160d4f6fdcb51e1c4963a",
+      "path": "b036_john/layout.jsonl.gz",
+      "records": 10867
+    },
+    {
+      "gzip_bytes": 1132360,
+      "gzip_sha256": "17c158fc715ca305ac833a54cbd1e45a5f61d9d427e5cf13c9d8c294f47e0a82",
+      "jsonl_bytes": 5025920,
+      "jsonl_sha256": "5c64b3bd70a29f72981e38bbbd1d8b0d5e081cba4e5109485c87eaf41c2fbdd6",
+      "path": "b036_john/nodes.jsonl.gz",
+      "records": 86042
+    },
+    {
+      "gzip_bytes": 1653911,
+      "gzip_sha256": "397e85aa6e298dbc085a75310f64fc491fec72455ff59ca4f35d7d88bda9c773",
+      "jsonl_bytes": 21889610,
+      "jsonl_sha256": "b529061d5bf0f25bdb60ad25535b2c8a1aaa72ad90fc20fc33643651c717c3c7",
+      "path": "b036_john/tokens.jsonl.gz",
+      "records": 19481
+    },
+    {
+      "gzip_bytes": 117820,
+      "gzip_sha256": "132ce86dbcfc8d7b393d20b968f07f7a6f8dffe17caca3409e126abed700e6fd",
+      "jsonl_bytes": 1376897,
+      "jsonl_sha256": "a21572a3b9168717017aea453425e23168d0b2471fd8b10e8a24774efd923c94",
+      "path": "b036_john/units.jsonl.gz",
+      "records": 867
+    },
+    {
+      "gzip_bytes": 16415,
+      "gzip_sha256": "e92e12a702dbd84a13d25417a6a0b74ac6c2ab7834676b41197237aee29965f6",
+      "jsonl_bytes": 306060,
+      "jsonl_sha256": "3368f1f17761568b3bcbbd926b002e601de72808a8318594457d2d720f277795",
+      "path": "b037_rom/annotations.jsonl.gz",
+      "records": 565
+    },
+    {
+      "gzip_bytes": 141347,
+      "gzip_sha256": "0f99a23cccfa4039dfa0c0c0bed07404e0af337714ddf832e8211acf715f4c10",
+      "jsonl_bytes": 2927895,
+      "jsonl_sha256": "e327006c5b38115ce1bf4d052ae5615b0603d6120b133ac1359c920441ff79a0",
+      "path": "b037_rom/layout.jsonl.gz",
+      "records": 5244
+    },
+    {
+      "gzip_bytes": 483315,
+      "gzip_sha256": "a328542fc310cfa00aae2fbcaa5634b75f50b02e5bdd393f8d41677e929a855c",
+      "jsonl_bytes": 2168146,
+      "jsonl_sha256": "c8d53c63aa23f61bdf121af3fa20bccb58a162fe9308da5df0a36c013587a279",
+      "path": "b037_rom/nodes.jsonl.gz",
+      "records": 36647
+    },
+    {
+      "gzip_bytes": 710299,
+      "gzip_sha256": "d95597f27ae7ae2438f34a1263cdbef957aa886a997badd06ea2a5da600383d6",
+      "jsonl_bytes": 9253473,
+      "jsonl_sha256": "c935d72d6508f8b9fea617cc8066a5271e3b46148d0daa941d14acd9baf08f2b",
+      "path": "b037_rom/tokens.jsonl.gz",
+      "records": 8205
+    },
+    {
+      "gzip_bytes": 57442,
+      "gzip_sha256": "4850cc102fe72a64fb7b09ff419150844277a690b544784bcfd2930188fceba1",
+      "jsonl_bytes": 672952,
+      "jsonl_sha256": "5b5d5e56413c74de696fb93b8e7c5abf576c0708c4d1fbbd2852511fa00b4ed7",
+      "path": "b037_rom/units.jsonl.gz",
+      "records": 432
+    },
+    {
+      "gzip_bytes": 18894,
+      "gzip_sha256": "a41c276c79f7be0f00c41da679e16c9f351dacf01b24f78ae5d66e6e6787590d",
+      "jsonl_bytes": 373259,
+      "jsonl_sha256": "b6211969eedd185da73af203e220af29c4798f1fdc99002546f64754d61a21f8",
+      "path": "b038_1cor/annotations.jsonl.gz",
+      "records": 680
+    },
+    {
+      "gzip_bytes": 136519,
+      "gzip_sha256": "33ff70e6590b3ff518f957ea81269577ce91e6932d65cc1df9efb7694f3e256a",
+      "jsonl_bytes": 2826050,
+      "jsonl_sha256": "02d140dd77ad9d498a050d039315bf30ae750b109fa94530151eaef83c11c7fa",
+      "path": "b038_1cor/layout.jsonl.gz",
+      "records": 5070
+    },
+    {
+      "gzip_bytes": 444923,
+      "gzip_sha256": "bcb768789ec8a97262e81df6ad895714c69a6e0201043d6774b0eab71a18f5d8",
+      "jsonl_bytes": 1997709,
+      "jsonl_sha256": "8464279e517434b559ecbc9920a29371a18ed3a3fe8d97fac850daa4526d6a91",
+      "path": "b038_1cor/nodes.jsonl.gz",
+      "records": 33453
+    },
+    {
+      "gzip_bytes": 641399,
+      "gzip_sha256": "1dd62d5f72d1dcb1f2b25b1278436355a2a3eb563e799fbe7cfa9dfa2a03ee62",
+      "jsonl_bytes": 8314578,
+      "jsonl_sha256": "a2ba7a82056bbfe17b9d0615c9fe443d620554afcd28920dfd27fc54db20b8be",
+      "path": "b038_1cor/tokens.jsonl.gz",
+      "records": 7280
+    },
+    {
+      "gzip_bytes": 57474,
+      "gzip_sha256": "c7b49954c0fdb4b2994538928f60bd68b8b638a9e348ab07bc0360bd005162ea",
+      "jsonl_bytes": 682578,
+      "jsonl_sha256": "a5954ec6243b05e89c68daadf55cd0879abe0ff947323a9807ad43bcfb32c7fe",
+      "path": "b038_1cor/units.jsonl.gz",
+      "records": 437
+    },
+    {
+      "gzip_bytes": 11997,
+      "gzip_sha256": "83ad86265ec0d07b98961eb91448d6245e190020f2c9b710b80179e353b20c0b",
+      "jsonl_bytes": 238648,
+      "jsonl_sha256": "30b942875a2a09abec53f6248d0d8e19a182e0e3d626e457120a3850bda57c9a",
+      "path": "b039_2cor/annotations.jsonl.gz",
+      "records": 434
+    },
+    {
+      "gzip_bytes": 93424,
+      "gzip_sha256": "1119af9fadae133a05d6dadc2f6a5411031d8ed4ddbcec8e690e39ace893caa0",
+      "jsonl_bytes": 1932656,
+      "jsonl_sha256": "209826d940506c8127c4ad3926852bef89bdb5061644e73b4ea49ae86a557aff",
+      "path": "b039_2cor/layout.jsonl.gz",
+      "records": 3474
+    },
+    {
+      "gzip_bytes": 296417,
+      "gzip_sha256": "dd68c435ad34a5d28ec24bb07e329492c4427d3b68ba60af2fbe75f999d80a83",
+      "jsonl_bytes": 1331032,
+      "jsonl_sha256": "c2dd4571bd4c6bf3b3d54cedeb1fff8bb8310fd46a2d0842b77906dc5d5fece0",
+      "path": "b039_2cor/nodes.jsonl.gz",
+      "records": 22206
+    },
+    {
+      "gzip_bytes": 424716,
+      "gzip_sha256": "265e342f1bde528a086a7f7ab7516fddee38308586206137c5e87a74ad1fd6b1",
+      "jsonl_bytes": 5468942,
+      "jsonl_sha256": "859504fb859045bedb99b82ac0d4a3767d796c0e7b2f5944ca00af50a7f2581a",
+      "path": "b039_2cor/tokens.jsonl.gz",
+      "records": 4739
+    },
+    {
+      "gzip_bytes": 34231,
+      "gzip_sha256": "be59036f982408b9f4d9a693c171572536dc2b4e14badbeffe790d22bd43ca4d",
+      "jsonl_bytes": 400251,
+      "jsonl_sha256": "3cf553eefc02b102672388f18d768101cd09796e60cc45f1c10433159cdd1533",
+      "path": "b039_2cor/units.jsonl.gz",
+      "records": 256
+    },
+    {
+      "gzip_bytes": 5592,
+      "gzip_sha256": "d7a88e59eb6bfaf39ed9e25e6aef3770387edcfac9d8e6f7f4f7d9da44333d26",
+      "jsonl_bytes": 102312,
+      "jsonl_sha256": "c94bef86db8402a24e76d70d3c4fc6b8d696e2e85f91e41f366e40cccd3aa8a1",
+      "path": "b040_gal/annotations.jsonl.gz",
+      "records": 188
+    },
+    {
+      "gzip_bytes": 45148,
+      "gzip_sha256": "bc530ff0f53502fe812694adb74336f5e1416a5b8f8a82482cdb0315132a96be",
+      "jsonl_bytes": 932826,
+      "jsonl_sha256": "72e4c587d610b26b13d963c1518211d29108fb46b6204a565a38dfcc835c38ba",
+      "path": "b040_gal/layout.jsonl.gz",
+      "records": 1672
+    },
+    {
+      "gzip_bytes": 145234,
+      "gzip_sha256": "d36c91e0df7211649ea40bee0e4acbd79791770685ce1577377128ca9720ac32",
+      "jsonl_bytes": 649005,
+      "jsonl_sha256": "7916048309200ebf7030e7ffdcc06278978f50787a946ceee5eb0bc9d21c306d",
+      "path": "b040_gal/nodes.jsonl.gz",
+      "records": 10829
+    },
+    {
+      "gzip_bytes": 207287,
+      "gzip_sha256": "a1f1db9a03576cab4072bb86836c36c1090d173ee4a3d30a2de2aaf3e5a0530c",
+      "jsonl_bytes": 2642566,
+      "jsonl_sha256": "84260f9d8c48e7308b9388490ad5c3bcae6c0617dfdfa3b6b788e77e9c2af400",
+      "path": "b040_gal/tokens.jsonl.gz",
+      "records": 2317
+    },
+    {
+      "gzip_bytes": 19861,
+      "gzip_sha256": "670488cca72a6a937652643b12f04f1722a4f29961e6d4f509557569e4697d85",
+      "jsonl_bytes": 230799,
+      "jsonl_sha256": "cd112f4efebfd485ac3d105758e9c4e6717b4d1c06494999ba28a588fbdb9a08",
+      "path": "b040_gal/units.jsonl.gz",
+      "records": 149
+    },
+    {
+      "gzip_bytes": 7462,
+      "gzip_sha256": "37e226936ca95238c5da0f4e8a69c62fea1d9ec969dbf570ddad6c6914a62d17",
+      "jsonl_bytes": 146600,
+      "jsonl_sha256": "c12c9a518a348dd7b1fb0dc5ae911885c4f510e6eda1c51920bcfcbfcc89f9de",
+      "path": "b041_eph/annotations.jsonl.gz",
+      "records": 270
+    },
+    {
+      "gzip_bytes": 48576,
+      "gzip_sha256": "d8f87a639d02cd085eef431699e990dadffd713babf9ea6029c86d88789a2c59",
+      "jsonl_bytes": 998828,
+      "jsonl_sha256": "881bbd28608a2a691dfe7e065b9dc65c7a7e48fa9405061991bbe3563ebfb8a5",
+      "path": "b041_eph/layout.jsonl.gz",
+      "records": 1794
+    },
+    {
+      "gzip_bytes": 160979,
+      "gzip_sha256": "727b810fc8e61b481f006394cea855b8429107a145af2e214979cf6d5f3752c7",
+      "jsonl_bytes": 717810,
+      "jsonl_sha256": "cbb2b69067266422b3e8a245bf6335e6af3f6e0810669eab4fb07002ed713319",
+      "path": "b041_eph/nodes.jsonl.gz",
+      "records": 12024
+    },
+    {
+      "gzip_bytes": 231541,
+      "gzip_sha256": "b4fd38187d9ea7d1744d07514ac31f256e3e39253945059a845e88e8b13be9af",
+      "jsonl_bytes": 2986029,
+      "jsonl_sha256": "fc2b87d5fdbe6e15083e277ffa57a89a8d59b410ce50469a0c1cae1dd404a8f9",
+      "path": "b041_eph/tokens.jsonl.gz",
+      "records": 2588
+    },
+    {
+      "gzip_bytes": 20932,
+      "gzip_sha256": "cb74525fc873ab0960fdcb46675ff8cd54546efac6a3b154655f720f1d01bccb",
+      "jsonl_bytes": 240941,
+      "jsonl_sha256": "15daccc878ae82c7b24ed02d0dabda855d4dbc129ce076be0b70f7fa07225743",
+      "path": "b041_eph/units.jsonl.gz",
+      "records": 155
+    },
+    {
+      "gzip_bytes": 5721,
+      "gzip_sha256": "672da101735b09422fc5408b3ee35233df2bda05ee2735b748d73be87d33dd91",
+      "jsonl_bytes": 113171,
+      "jsonl_sha256": "a5097de467e836f0980800529ee9e07bcc7c611287b9f7f363dd3fb81c4a2d27",
+      "path": "b042_phil/annotations.jsonl.gz",
+      "records": 205
+    },
+    {
+      "gzip_bytes": 32766,
+      "gzip_sha256": "782169f4836ba8969f282996417f7223e4204d39d8bad83c699fb7d9e81f483a",
+      "jsonl_bytes": 671981,
+      "jsonl_sha256": "b37618e794ef4b902779d12e7fdc09f514e84f1d74d0e4776c3d13192d9d791b",
+      "path": "b042_phil/layout.jsonl.gz",
+      "records": 1206
+    },
+    {
+      "gzip_bytes": 107468,
+      "gzip_sha256": "cf782deef2e7cadc349c33f3b8a8528db443487dd74ba53cbe784b9c4609eb76",
+      "jsonl_bytes": 479663,
+      "jsonl_sha256": "c7485f3988e99d14677f12929b812b948e1dcb136379ef00fa82875d187b9529",
+      "path": "b042_phil/nodes.jsonl.gz",
+      "records": 8025
+    },
+    {
+      "gzip_bytes": 154428,
+      "gzip_sha256": "c32e6aa20d26a33b16091d9811dd4b6ccc7195572e34fb6e64361bfcfcccb48a",
+      "jsonl_bytes": 1976836,
+      "jsonl_sha256": "2c8a3bcd38b811c16ae3998f6111da05561b49da6aeede18523145f3d2549f9e",
+      "path": "b042_phil/tokens.jsonl.gz",
+      "records": 1735
+    },
+    {
+      "gzip_bytes": 14142,
+      "gzip_sha256": "d48cb3a3f6c9449422b2cc42dab69c69c5a127006974b2abcf717c05cfa226de",
+      "jsonl_bytes": 162615,
+      "jsonl_sha256": "af7576e0c895bacba5661aa49804e5de25784c904d58c498f02a94f69e22a518",
+      "path": "b042_phil/units.jsonl.gz",
+      "records": 104
+    },
+    {
+      "gzip_bytes": 7438,
+      "gzip_sha256": "7aed4dc9fda518e9ffd3e9dc280e3b01e3b0b191c6239572409be8db9678959a",
+      "jsonl_bytes": 151642,
+      "jsonl_sha256": "0a16696f81a59dbea1af626ec6306ff32f845b035dae0c820e14762458fb2ad4",
+      "path": "b043_col/annotations.jsonl.gz",
+      "records": 277
+    },
+    {
+      "gzip_bytes": 33053,
+      "gzip_sha256": "1e91ede86d6cc426d0a2dc6139fe53ec7f0d0e41de3f3e8122e767f979b614a1",
+      "jsonl_bytes": 677331,
+      "jsonl_sha256": "7e690ab0f8a2020d96a52aebc2a18f0b660726468859f90b63aa49cd2136fc89",
+      "path": "b043_col/layout.jsonl.gz",
+      "records": 1217
+    },
+    {
+      "gzip_bytes": 108691,
+      "gzip_sha256": "7485cdf568e75fedc2a787731d11d153a6a9ea5a8a54e7cb2b899c7114946e76",
+      "jsonl_bytes": 484060,
+      "jsonl_sha256": "3cd08572f8a4e22c69fd6d9b65cbc16697a7faeb9cf91d632e11bfe4f0ad0d9c",
+      "path": "b043_col/nodes.jsonl.gz",
+      "records": 8083
+    },
+    {
+      "gzip_bytes": 155411,
+      "gzip_sha256": "618537e279fde80950c23e83de56bb3f5236517ab0dfcdd881e601d28e21c9d0",
+      "jsonl_bytes": 1985681,
+      "jsonl_sha256": "f00f0c530f678aec4c91b37d6c952be2627b62aaf2e98e33d7a4f91523c05d5a",
+      "path": "b043_col/tokens.jsonl.gz",
+      "records": 1725
+    },
+    {
+      "gzip_bytes": 13326,
+      "gzip_sha256": "3c73dfeeda58a410885d6bce2fbe7775014f1142b925d3d1c922d8e702ee0eae",
+      "jsonl_bytes": 149181,
+      "jsonl_sha256": "ed125023a3552bf8e12687a00a556a775bc086b6aac6080047a3c708a055f135",
+      "path": "b043_col/units.jsonl.gz",
+      "records": 95
+    },
+    {
+      "gzip_bytes": 4049,
+      "gzip_sha256": "42fe49fe1889dfbb937212ddb215c306cdf07f779c3984df9286d22581cb5bb3",
+      "jsonl_bytes": 76307,
+      "jsonl_sha256": "86f36faa5cc184ae7181949a3eb7ab7164e56e5fc116fd99abeab2d8f14cb876",
+      "path": "b044_1thess/annotations.jsonl.gz",
+      "records": 138
+    },
+    {
+      "gzip_bytes": 30596,
+      "gzip_sha256": "2ad1664ebad26db264cbcf43bd42fe2e7295683af430be7a0914226d52260aaa",
+      "jsonl_bytes": 630286,
+      "jsonl_sha256": "eab77d7969dda8ccbea98e3cda80e95975e23e06d89382a65e661d87cbdfdf0f",
+      "path": "b044_1thess/layout.jsonl.gz",
+      "records": 1133
+    },
+    {
+      "gzip_bytes": 98767,
+      "gzip_sha256": "ad916fe3e6227ad6c7207982b2186a12fe0034c129e37b6602921d19e7f136a0",
+      "jsonl_bytes": 442502,
+      "jsonl_sha256": "ce6306cd12639639d23f274d7b616eb0f7f2e325c9ea4582ba1b9fd886930777",
+      "path": "b044_1thess/nodes.jsonl.gz",
+      "records": 7394
+    },
+    {
+      "gzip_bytes": 142556,
+      "gzip_sha256": "9c2d65b252ee4da506c1a3644f707303bbe9504d9e641e78e67b76dc8dd5316d",
+      "jsonl_bytes": 1836914,
+      "jsonl_sha256": "17ac9ef7f2bb4d9a70a2f54ea1c593900ac14e202853e275ec9bac92bf6f2003",
+      "path": "b044_1thess/tokens.jsonl.gz",
+      "records": 1591
+    },
+    {
+      "gzip_bytes": 12062,
+      "gzip_sha256": "a037e5291141ace5a87235f873288e3746884fd6ae1def3b5596bfcf1fb8f959",
+      "jsonl_bytes": 139084,
+      "jsonl_sha256": "ada5593e5474500db35e8e9e2d10264f69bdb6db15b46ea7fea383e3658a8479",
+      "path": "b044_1thess/units.jsonl.gz",
+      "records": 89
+    },
+    {
+      "gzip_bytes": 2770,
+      "gzip_sha256": "d71c5f81b50b1ce94b35b3ea7227285e559d440d6fce3566841572ac1443587c",
+      "jsonl_bytes": 49587,
+      "jsonl_sha256": "362845e00ad1f054ab43886b2f84053990bb868a224528084034bb21870772d8",
+      "path": "b045_2thess/annotations.jsonl.gz",
+      "records": 91
+    },
+    {
+      "gzip_bytes": 16498,
+      "gzip_sha256": "dbf02c841b6e31b66cb895d1dbfe6c10b0e37bdfce43c02dc75f52f1d53dc501",
+      "jsonl_bytes": 336563,
+      "jsonl_sha256": "a6fffd4a001edcd51369cdc8a305a67d1f1fc9053633de5642091d3ad26ca0dd",
+      "path": "b045_2thess/layout.jsonl.gz",
+      "records": 605
+    },
+    {
+      "gzip_bytes": 54711,
+      "gzip_sha256": "5bfb7ee782c667ff12d141d002ae2239e67fd5ecd2a430b31baa127995fe5cc0",
+      "jsonl_bytes": 243979,
+      "jsonl_sha256": "b8f12eb59c4d508a7f4a169dab02fea5d90eb0910de5ecde27cd49c6c2666439",
+      "path": "b045_2thess/nodes.jsonl.gz",
+      "records": 4092
+    },
+    {
+      "gzip_bytes": 78573,
+      "gzip_sha256": "24cf5ea79d8b241b30bf8ff8ff9202c415af04230482d9d0de0d7f6203b3527b",
+      "jsonl_bytes": 1009657,
+      "jsonl_sha256": "bfee7f7a2d4b233ab404900c017aee8b35f00853312e785c0a85ee42c1ac526f",
+      "path": "b045_2thess/tokens.jsonl.gz",
+      "records": 876
+    },
+    {
+      "gzip_bytes": 6669,
+      "gzip_sha256": "f58eff371e9c9d213570b855cc6117f1fa95a072b56d8358d9adfacfe570dd32",
+      "jsonl_bytes": 73971,
+      "jsonl_sha256": "4e1ef657db55efeba2f499fd8ce41c31f0d1ca255ae65925333abb1ea9f4aa2a",
+      "path": "b045_2thess/units.jsonl.gz",
+      "records": 47
+    },
+    {
+      "gzip_bytes": 12888,
+      "gzip_sha256": "f4b86ba6ff58c1b7cb6bc7bc570ae35eac4171d4fccbe8ea9990a2020b1dbaf5",
+      "jsonl_bytes": 254884,
+      "jsonl_sha256": "b49b41a694f007b24aecb4e85642f23504c01e79bb9c2338d7102999627a2f0b",
+      "path": "b046_heb/annotations.jsonl.gz",
+      "records": 467
+    },
+    {
+      "gzip_bytes": 107367,
+      "gzip_sha256": "8270329a4be51e323f20d56cf473f5d4cc8b9d2d7ed0ef64a68c7fde767d2f21",
+      "jsonl_bytes": 2226971,
+      "jsonl_sha256": "b5feb90bf7bd2442554031bf7336c6509fe1f8bce3f0dff03f4bb186317a99ad",
+      "path": "b046_heb/layout.jsonl.gz",
+      "records": 3998
+    },
+    {
+      "gzip_bytes": 336383,
+      "gzip_sha256": "abea1f2886e67016ae74c5a76221d59331e9ae441eb718b7bf157d661e989df1",
+      "jsonl_bytes": 1503371,
+      "jsonl_sha256": "c05f38fff8448f354ffa248aea53344eb99dc42924de2dac4bd9b4cb3d87955c",
+      "path": "b046_heb/nodes.jsonl.gz",
+      "records": 24932
+    },
+    {
+      "gzip_bytes": 476352,
+      "gzip_sha256": "6f9bfa5ea4df121519231e6c4586174ebfe4d891f726945fff737323363c0d22",
+      "jsonl_bytes": 6092103,
+      "jsonl_sha256": "7e83b0eb6e2913772c024d7d10123573855b03371ae6db7bea4086e019543da5",
+      "path": "b046_heb/tokens.jsonl.gz",
+      "records": 5251
+    },
+    {
+      "gzip_bytes": 39817,
+      "gzip_sha256": "558f4f417c9312fdfb6f08a1d81e73b0e3c275118dd04fbd1860d7f7bc3f1ecc",
+      "jsonl_bytes": 472036,
+      "jsonl_sha256": "8c21698640e5bf590cdc6a9bafcfea9d5ff444cd657fe103a182e7fabcbe6944",
+      "path": "b046_heb/units.jsonl.gz",
+      "records": 303
+    },
+    {
+      "gzip_bytes": 4615,
+      "gzip_sha256": "3db4dec39618b606755513b253391c6e5a55ea5b495cf3ed0007bcad9b2acacd",
+      "jsonl_bytes": 83685,
+      "jsonl_sha256": "1d6ac7d614b86de900cc2f56d3ec7e8371f42264bb34cf42cc1ea40381f7fa35",
+      "path": "b047_1tim/annotations.jsonl.gz",
+      "records": 154
+    },
+    {
+      "gzip_bytes": 36951,
+      "gzip_sha256": "bc53a22209228245932c2c4f64de661bec0d4ef55283ad79324572f2f0c694f4",
+      "jsonl_bytes": 762730,
+      "jsonl_sha256": "33ff60ac0878e42593a074a83dff4b2ccfa80d0d1c6e6e0be0a05d98342af1e8",
+      "path": "b047_1tim/layout.jsonl.gz",
+      "records": 1369
+    },
+    {
+      "gzip_bytes": 112713,
+      "gzip_sha256": "236f36f47b1549844a9ecf71bf093dc508f545a4d9261b7b007500132e0fd724",
+      "jsonl_bytes": 501282,
+      "jsonl_sha256": "147d77f162ae82fcd731379f1703c91008ca7029e0f42dc91ab6f16d85fd9701",
+      "path": "b047_1tim/nodes.jsonl.gz",
+      "records": 8260
+    },
+    {
+      "gzip_bytes": 156140,
+      "gzip_sha256": "6c2acdf81bf6023b77a736955523f4432234075012a6fa9877867c3f96e07d14",
+      "jsonl_bytes": 1989111,
+      "jsonl_sha256": "76233138ffad5e5967d202c4573ee241d8baefd71b66a283f8f3ed994840ee8d",
+      "path": "b047_1tim/tokens.jsonl.gz",
+      "records": 1697
+    },
+    {
+      "gzip_bytes": 15041,
+      "gzip_sha256": "eb798c6e4ccf43962a12cb406d5d6d3020068b2d70b66619d0c0356120261133",
+      "jsonl_bytes": 176016,
+      "jsonl_sha256": "f87c656ca40d4a13410e1725b09b985fe5346e82abd159834c02017ffd5741ce",
+      "path": "b047_1tim/units.jsonl.gz",
+      "records": 113
+    },
+    {
+      "gzip_bytes": 3612,
+      "gzip_sha256": "1acc5307c18347088c85f08a6f677a7f4ad6dfd0ed8835a32ab193679823de9d",
+      "jsonl_bytes": 65359,
+      "jsonl_sha256": "f1648b9a3d0601b99d6dd9ba5a5b9c58c3b22461a88a88c3e64fc1aa63cf446b",
+      "path": "b048_2tim/annotations.jsonl.gz",
+      "records": 120
+    },
+    {
+      "gzip_bytes": 27172,
+      "gzip_sha256": "5a47127007d3d6101d961bd6ac432905b99ea9cb478be1e3620a59b13fe36303",
+      "jsonl_bytes": 557043,
+      "jsonl_sha256": "9969f90b0039cdccba3021466486c7c2a7e096f30fc6316ba5243411bb6d3246",
+      "path": "b048_2tim/layout.jsonl.gz",
+      "records": 1000
+    },
+    {
+      "gzip_bytes": 85336,
+      "gzip_sha256": "c9808e312a2b9528ef60d5f4bdbe81640eaae07dd61a6574fa1063516c219f7e",
+      "jsonl_bytes": 379354,
+      "jsonl_sha256": "f42861700113a66c603a780f28ab0b26f49b42b78b13a0a162e52fa6d5bbc3e7",
+      "path": "b048_2tim/nodes.jsonl.gz",
+      "records": 6299
+    },
+    {
+      "gzip_bytes": 120650,
+      "gzip_sha256": "9717d51780a908e5b18686c068d8e23ec11b9a2a0d3e008f1de7a94107ad1639",
+      "jsonl_bytes": 1535656,
+      "jsonl_sha256": "8681546d5cdb60516bc7af64fa79572a4f0cc17b8d3cf17e2b42055fa825e42e",
+      "path": "b048_2tim/tokens.jsonl.gz",
+      "records": 1319
+    },
+    {
+      "gzip_bytes": 11303,
+      "gzip_sha256": "852c707f145a0333f255102c822b46e9bd8a5398175365d81c703840e72f08dc",
+      "jsonl_bytes": 129363,
+      "jsonl_sha256": "2b5d89db3dec79e17f8f4ebee77afe93d5d434f6892be3e8b094aa2f275480f8",
+      "path": "b048_2tim/units.jsonl.gz",
+      "records": 83
+    },
+    {
+      "gzip_bytes": 2825,
+      "gzip_sha256": "0a890ece33c6b198d94f87e884b19d5a39ad90a2e0613fd0511a2402b75bac77",
+      "jsonl_bytes": 51893,
+      "jsonl_sha256": "22fb5ecdce7469a9e25fabb59793ee1d987b43b57be7b21cf42f474dda61e582",
+      "path": "b049_titus/annotations.jsonl.gz",
+      "records": 94
+    },
+    {
+      "gzip_bytes": 15638,
+      "gzip_sha256": "58ba1fb7b12cc2974963130394694e4e594a7a35070b164fa740bf34403fe351",
+      "jsonl_bytes": 318746,
+      "jsonl_sha256": "269fb071569058931a7abad6b9321ccb5da28c3d1c4632e91a3744daae78b087",
+      "path": "b049_titus/layout.jsonl.gz",
+      "records": 572
+    },
+    {
+      "gzip_bytes": 48015,
+      "gzip_sha256": "c63809c005f854a8a60e13aa956cd9fd579af817ef27b53ebb7a485bbb35b4dd",
+      "jsonl_bytes": 212370,
+      "jsonl_sha256": "73bdd64cf4d25443c1222d94776bef27bc885335f93c8e59764bcd2c675311f2",
+      "path": "b049_titus/nodes.jsonl.gz",
+      "records": 3500
+    },
+    {
+      "gzip_bytes": 66311,
+      "gzip_sha256": "4f81c5b5097132d6a0af650d3918acf5040ad4820972cf9691aab504d339c7e4",
+      "jsonl_bytes": 838988,
+      "jsonl_sha256": "40dbb5fd43813ec933131c1f4ebdcadb2cdb1f948187765c2d6d520ecad1c391",
+      "path": "b049_titus/tokens.jsonl.gz",
+      "records": 715
+    },
+    {
+      "gzip_bytes": 6476,
+      "gzip_sha256": "39d26fd3ebeb15c2952514f8abc4f7f03eca37f7c7e38600b3c49fea3dbc948a",
+      "jsonl_bytes": 72043,
+      "jsonl_sha256": "b404e6d218d08a08ef24532bf1b990eb9c62e5e66bd2e34aa8341c9a29ab8fc9",
+      "path": "b049_titus/units.jsonl.gz",
+      "records": 46
+    },
+    {
+      "gzip_bytes": 1707,
+      "gzip_sha256": "b781e766b88923c4cff92a530b68f04fb333bacb977c9563fe6178e55ae276dd",
+      "jsonl_bytes": 27203,
+      "jsonl_sha256": "e13fecb2a4ab9926d307e2b9b15f7e98b7f5999e6204a26a698c51fa71f15c85",
+      "path": "b050_phlm/annotations.jsonl.gz",
+      "records": 51
+    },
+    {
+      "gzip_bytes": 7183,
+      "gzip_sha256": "de87423c73fc89c3891cc02dc7b9a84af76707c6d2772dd8856a92b631b47143",
+      "jsonl_bytes": 142035,
+      "jsonl_sha256": "34de9aa119ec9fc711ca1cf2a804545855cf62073779f965a7e94e0e0be7264b",
+      "path": "b050_phlm/layout.jsonl.gz",
+      "records": 255
+    },
+    {
+      "gzip_bytes": 23878,
+      "gzip_sha256": "dbcf4a187ede29b5b1fdb07cc5aafbf23ef7c23cda494f1a8825e114de091915",
+      "jsonl_bytes": 105316,
+      "jsonl_sha256": "9e990a46ac48896919f92650822a217559dcec7b9fab4b8c85b45828be9bda54",
+      "path": "b050_phlm/nodes.jsonl.gz",
+      "records": 1772
+    },
+    {
+      "gzip_bytes": 34058,
+      "gzip_sha256": "0b473d711e07d41d349bb74d86ee4d4a82eed78bdfc0d4a716ed6ff9e0856db9",
+      "jsonl_bytes": 434723,
+      "jsonl_sha256": "6fed3b55e64ab38c0f51dfd61063b83abf143f7c7fc1cf1f33f3cf1c129bb36a",
+      "path": "b050_phlm/tokens.jsonl.gz",
+      "records": 387
+    },
+    {
+      "gzip_bytes": 3862,
+      "gzip_sha256": "9398bd6d2e2da86a9e33867c3ad0a3ccdb191a5bfd9dd340e4bd459368d29301",
+      "jsonl_bytes": 38873,
+      "jsonl_sha256": "8fa700a578237297c6f77f9209e20abb6e1d16a009631a851377a96f9aae499b",
+      "path": "b050_phlm/units.jsonl.gz",
+      "records": 25
+    },
+    {
+      "gzip_bytes": 52873,
+      "gzip_sha256": "9da79e772b3c4fca8106d2a236d0dc6e32e77c732ea2ae36bcc84f871f544cce",
+      "jsonl_bytes": 1022605,
+      "jsonl_sha256": "8c1e47b544d694c7dcaccf8a86579bfad9fa78480f2991399c1aec5e4419e35b",
+      "path": "b051_acts/annotations.jsonl.gz",
+      "records": 1873
+    },
+    {
+      "gzip_bytes": 387218,
+      "gzip_sha256": "fdf862ae827c4d92ab8cff347c5befb38971fb56482a5fc4f0cbaf904378bf4f",
+      "jsonl_bytes": 8014519,
+      "jsonl_sha256": "8a8d4ad2be716fe2ce6b37794fc9b10095e3ad99568c71e838c3fffa501d4a21",
+      "path": "b051_acts/layout.jsonl.gz",
+      "records": 14420
+    },
+    {
+      "gzip_bytes": 1239958,
+      "gzip_sha256": "80b3b48308dca8c9529685f18bb9127b968b82abcf56dd19f04c4b4d8ad40739",
+      "jsonl_bytes": 5530248,
+      "jsonl_sha256": "45acc3c735b0a0ccb17d714071994c2ef547ed58337f06a3d89d71b830233bd5",
+      "path": "b051_acts/nodes.jsonl.gz",
+      "records": 92207
+    },
+    {
+      "gzip_bytes": 1768970,
+      "gzip_sha256": "09c426ba81d8b96ada317874afc783896735ec53a8451d1a825f003bf222a54e",
+      "jsonl_bytes": 22865907,
+      "jsonl_sha256": "c0d3a7f5d7606d2dd9b93a2c24cdc6419400697d45cc83c5f44b0560b726fe1b",
+      "path": "b051_acts/tokens.jsonl.gz",
+      "records": 19693
+    },
+    {
+      "gzip_bytes": 133600,
+      "gzip_sha256": "52b62cde9752bb8fdf27ba5250fb1d17eb32ac9ecb9c1a8d0788c2af67e37db5",
+      "jsonl_bytes": 1564409,
+      "jsonl_sha256": "d4084c8e9d13b114ef05213ececf18f0e4244195ec854a7a2b37216940d97324",
+      "path": "b051_acts/units.jsonl.gz",
+      "records": 1002
+    },
+    {
+      "gzip_bytes": 4103,
+      "gzip_sha256": "ef47f0bd595e360461381e24737fa9bc53864b4116a30621c248e19a9429cd84",
+      "jsonl_bytes": 75852,
+      "jsonl_sha256": "49c3795afff5796555266b9d8345e20105422599f13037475a9dc1d374c7ccf8",
+      "path": "b052_jas/annotations.jsonl.gz",
+      "records": 139
+    },
+    {
+      "gzip_bytes": 36451,
+      "gzip_sha256": "7f6bc1cd8013479174f64a17044ec91d25c3be1050159939a3174738025c4c92",
+      "jsonl_bytes": 749129,
+      "jsonl_sha256": "66fa494594a6967b5d47bbdeb3b4daf620b41d6cb6c38bc3126e6aac6cfe7c07",
+      "path": "b052_jas/layout.jsonl.gz",
+      "records": 1347
+    },
+    {
+      "gzip_bytes": 114742,
+      "gzip_sha256": "6ef4d0343bd0a42370f060a3b9d92d3d8355c6fa392226a4aeb3ab8ee5a713c9",
+      "jsonl_bytes": 512003,
+      "jsonl_sha256": "3caa947382f36bd184ee1295ce1e170d10cb6ca3c59409cfca79e747609300e8",
+      "path": "b052_jas/nodes.jsonl.gz",
+      "records": 8529
+    },
+    {
+      "gzip_bytes": 165845,
+      "gzip_sha256": "7cc440c8786db9d693c23dd50fac1fed8babee4f08dfac6fbf9989c8d6ca832a",
+      "jsonl_bytes": 2121202,
+      "jsonl_sha256": "bf289d8e5369ce3bf72ace0298daaed438c8025f375f526f0e966d6c0f334868",
+      "path": "b052_jas/tokens.jsonl.gz",
+      "records": 1849
+    },
+    {
+      "gzip_bytes": 14423,
+      "gzip_sha256": "e28a7bd19cd3287bcd9a1dee3ccb75cb5a351e59ef9a43beb61a005c6bf82a90",
+      "jsonl_bytes": 166227,
+      "jsonl_sha256": "c0c974b6dff92ded1feeda353f150afc0b2a470161530ca4663f4e161885be0e",
+      "path": "b052_jas/units.jsonl.gz",
+      "records": 108
+    },
+    {
+      "gzip_bytes": 7980,
+      "gzip_sha256": "1e73a959290d67f4ceb50d2cca7f15d8c31345796fb009a96184944048201b53",
+      "jsonl_bytes": 167743,
+      "jsonl_sha256": "83a0b89909b86b7d8fdcf986306b7e948b8002b38f460f81194a9a01aaf8dfd3",
+      "path": "b053_1pet/annotations.jsonl.gz",
+      "records": 303
+    },
+    {
+      "gzip_bytes": 37652,
+      "gzip_sha256": "50bf4d9afaa21090575ffcc28610479d9a2b904020f30ee311201f9aba929eaf",
+      "jsonl_bytes": 772031,
+      "jsonl_sha256": "53e078ebae261d539053c8f8cf789ba3c369c5c8bed19d66e3b8743534c862b5",
+      "path": "b053_1pet/layout.jsonl.gz",
+      "records": 1391
+    },
+    {
+      "gzip_bytes": 120665,
+      "gzip_sha256": "1129592402c0ca6d977f6706e30d59cfe24c588a98bb211827b3aaa5cde51ff7",
+      "jsonl_bytes": 535119,
+      "jsonl_sha256": "d8635636e89ec202d5ecfc487a7435f7ac7bf811d2cb9f083a02372ec2c7124c",
+      "path": "b053_1pet/nodes.jsonl.gz",
+      "records": 8887
+    },
+    {
+      "gzip_bytes": 169993,
+      "gzip_sha256": "380556f3f2ad4ffb5d48a83a0da269d0ae5a155b9d4ab9d31e26f0a4fde598bc",
+      "jsonl_bytes": 2167890,
+      "jsonl_sha256": "230ce0f21b50de5645135c1bc92431ab9322e0b9648865aac3d079297139d6c4",
+      "path": "b053_1pet/tokens.jsonl.gz",
+      "records": 1853
+    },
+    {
+      "gzip_bytes": 14643,
+      "gzip_sha256": "06efb1827407dc81b0aaf5f568ba66dc8ce444b950d577116fc4c899c2bfb43c",
+      "jsonl_bytes": 164282,
+      "jsonl_sha256": "d6007dad82ccd45566b27c0d207c9c5360544b031e19d5a85eb1068efe8f196c",
+      "path": "b053_1pet/units.jsonl.gz",
+      "records": 105
+    },
+    {
+      "gzip_bytes": 3650,
+      "gzip_sha256": "7b8794dc2c1b153b2f3f2690b57b6461aa45644e1e51d10cf45e41edd42eefc7",
+      "jsonl_bytes": 65206,
+      "jsonl_sha256": "680efd0d2c3a9502a5694c36d628875009200869cb29521786e9d5a944e573cf",
+      "path": "b054_2pet/annotations.jsonl.gz",
+      "records": 119
+    },
+    {
+      "gzip_bytes": 25126,
+      "gzip_sha256": "a40de7b757045b7b87ca151a6d1492b789424ac83a2cc61ea2e3188d8818a8ac",
+      "jsonl_bytes": 514755,
+      "jsonl_sha256": "b0e5ac98e386537980bdc1031a03eb4bb650eb66618c145cf6d52e43b5196986",
+      "path": "b054_2pet/layout.jsonl.gz",
+      "records": 928
+    },
+    {
+      "gzip_bytes": 76550,
+      "gzip_sha256": "82195b5af816af244176ab778f9d7e38692cc461a9422c74439e39d97cbcdd21",
+      "jsonl_bytes": 341374,
+      "jsonl_sha256": "7dc815926caab3c82c1b56fb838021a8905395c662b8cf7559f2308082ebf9bf",
+      "path": "b054_2pet/nodes.jsonl.gz",
+      "records": 5645
+    },
+    {
+      "gzip_bytes": 107158,
+      "gzip_sha256": "fa614b31a3f1e72a8c21eec17e89fb757e3ac4cb882f9066d37904ad6c6895c1",
+      "jsonl_bytes": 1380650,
+      "jsonl_sha256": "975043341f2b963b7a19bd78a37679e8c7e7fbed86db7149e4a24124288598b9",
+      "path": "b054_2pet/tokens.jsonl.gz",
+      "records": 1167
+    },
+    {
+      "gzip_bytes": 8689,
+      "gzip_sha256": "16a5e5f38a7a812c4797981f896c39d20e6328f5e3224a9e38cef803a7c12def",
+      "jsonl_bytes": 94799,
+      "jsonl_sha256": "6cfa93aab2fcfe63323d0ebc398e6e7716f23769d6c9952e9ba1c00e0c4f8773",
+      "path": "b054_2pet/units.jsonl.gz",
+      "records": 61
+    },
+    {
+      "gzip_bytes": 4035,
+      "gzip_sha256": "4595ce8542bb12433600d92768d73fce381b6741178aaa8cd1f081832ac81d4e",
+      "jsonl_bytes": 71296,
+      "jsonl_sha256": "bab251d8c3057296854ce6567d47d07916f16b67f90ef4c570abd3522749aced",
+      "path": "b055_1john/annotations.jsonl.gz",
+      "records": 132
+    },
+    {
+      "gzip_bytes": 40188,
+      "gzip_sha256": "8fdcd867fa3fb838611729ea0a22efb70d550624fac3c317f98e24d6c0d38864",
+      "jsonl_bytes": 823350,
+      "jsonl_sha256": "065f41a3d444fae93a048f49830bea227d7dee4e9fbdd2006c34e8047cd79aab",
+      "path": "b055_1john/layout.jsonl.gz",
+      "records": 1483
+    },
+    {
+      "gzip_bytes": 131767,
+      "gzip_sha256": "0b97ab0ff68d7d4747c0b9aabe5ff3d3d5d3bfd26af11672fe47142cc34e06f3",
+      "jsonl_bytes": 595210,
+      "jsonl_sha256": "c5a2de894c989650dcf36842fc0b2cfd37f85680f7defd967ab329fd7a5a3a0a",
+      "path": "b055_1john/nodes.jsonl.gz",
+      "records": 10048
+    },
+    {
+      "gzip_bytes": 192529,
+      "gzip_sha256": "d7f6141a5731e1ff8d32d6e2ef7c5f85b234917dcc3df8cce7e896892b80bc5e",
+      "jsonl_bytes": 2525810,
+      "jsonl_sha256": "ac2b1350c025758ab938b0e2d86409e8e190855b578fef2d6c82bae024da84eb",
+      "path": "b055_1john/tokens.jsonl.gz",
+      "records": 2218
+    },
+    {
+      "gzip_bytes": 14504,
+      "gzip_sha256": "2b428cce5914d7d678258d110b00429302155cca460d5c462370881c626eb3eb",
+      "jsonl_bytes": 163990,
+      "jsonl_sha256": "f63b6bec9bf535ed2c16c99caf2fe7d65aba862402110291c5497112f4c556c5",
+      "path": "b055_1john/units.jsonl.gz",
+      "records": 106
+    },
+    {
+      "gzip_bytes": 1275,
+      "gzip_sha256": "49930054ee7035d8f9fd36d6dd3783c6f7bb30092d1769fdf4e39fe1c47edf8b",
+      "jsonl_bytes": 20157,
+      "jsonl_sha256": "e8c4acb55d2efd357cb9ed03061ca2ff207f5baa383ac38dfa2bb9e6bd848d24",
+      "path": "b056_2john/annotations.jsonl.gz",
+      "records": 37
+    },
+    {
+      "gzip_bytes": 5193,
+      "gzip_sha256": "8d0cf624cc4ccce44dd5814fa0fa8f5cdf8805c3fc64ff97b836e2318276e209",
+      "jsonl_bytes": 101548,
+      "jsonl_sha256": "6c850146752aa87333f14e97abed0c5dc16129ef19857672c81bdebaf957085e",
+      "path": "b056_2john/layout.jsonl.gz",
+      "records": 184
+    },
+    {
+      "gzip_bytes": 16508,
+      "gzip_sha256": "b03f29c05f5686f942589ac0102ac9bf6e64f35574a63b0f380a8edc930ba323",
+      "jsonl_bytes": 72716,
+      "jsonl_sha256": "12ba81acead1d176b9fc7d769b0e34945baf8ace675849afcfc52fd478d86d65",
+      "path": "b056_2john/nodes.jsonl.gz",
+      "records": 1219
+    },
+    {
+      "gzip_bytes": 24080,
+      "gzip_sha256": "4d43ab3096bc99c7c1dc18b1a7577bc37e5c2c99e42cc39f0aa7693d4e418d05",
+      "jsonl_bytes": 300356,
+      "jsonl_sha256": "6e545b519c669641b79099002aec89a687a682317a63c0ff9ccc88fa46378fd2",
+      "path": "b056_2john/tokens.jsonl.gz",
+      "records": 267
+    },
+    {
+      "gzip_bytes": 2456,
+      "gzip_sha256": "cf42617a56f40c859a91c39559882bff8719665cf8266c05690cad145a00d8e7",
+      "jsonl_bytes": 21520,
+      "jsonl_sha256": "8f40d6dc71dfcb69592d3bb448c5f234fdc5a1cd8b88532d3277aa69032eb5c6",
+      "path": "b056_2john/units.jsonl.gz",
+      "records": 14
+    },
+    {
+      "gzip_bytes": 813,
+      "gzip_sha256": "79f9a91f6718d22f1f45798ce3853413c4275f9b28491121f4aa60e648894030",
+      "jsonl_bytes": 10097,
+      "jsonl_sha256": "cc0919e7f4530bf8ae0f732b4f25f3246898ff9b279cd8b74cc434cba1a151ad",
+      "path": "b057_3john/annotations.jsonl.gz",
+      "records": 19
+    },
+    {
+      "gzip_bytes": 5079,
+      "gzip_sha256": "d3982f4c8c08ca4671dedb07785185dc9d47792879464a5a0c9b642db41e51df",
+      "jsonl_bytes": 101032,
+      "jsonl_sha256": "67d85af5f109299ce061e979d12c038ddba43e090d91ab865809037811a79171",
+      "path": "b057_3john/layout.jsonl.gz",
+      "records": 182
+    },
+    {
+      "gzip_bytes": 15105,
+      "gzip_sha256": "6588f3c4dacd6841a6f62e97c1df51c8ae4f291997d7aa3ee3d6abbaa37a889a",
+      "jsonl_bytes": 66196,
+      "jsonl_sha256": "36d28502951ad8cd2b46711c1acacba85ad05b39da2cce77072d2dbb9454a095",
+      "path": "b057_3john/nodes.jsonl.gz",
+      "records": 1093
+    },
+    {
+      "gzip_bytes": 21309,
+      "gzip_sha256": "821e29e727f06988e673869d4c19fdc92c1954a426446a4573fd6837ade43a58",
+      "jsonl_bytes": 266481,
+      "jsonl_sha256": "e0a363471cd713a5d90411331a3c69e0cc43bed5b6bf72191d1787e948bb3544",
+      "path": "b057_3john/tokens.jsonl.gz",
+      "records": 227
+    },
+    {
+      "gzip_bytes": 2563,
+      "gzip_sha256": "1423b2a2b55a8c89e5f3a8fc868a8c5bc48778a05039ca69d765e3666039d55c",
+      "jsonl_bytes": 24317,
+      "jsonl_sha256": "a0d883d8f2e01a1d5953ab7354fbde0d9ace63bf6f32700c690ff657d21f847f",
+      "path": "b057_3john/units.jsonl.gz",
+      "records": 16
+    },
+    {
+      "gzip_bytes": 1673,
+      "gzip_sha256": "d51372482cbabc78c89aabf72000c356a88b3df723d2e624d5d3e140690aa710",
+      "jsonl_bytes": 24652,
+      "jsonl_sha256": "ab9f7901b5d8470426bad6121b26ec1e9b37b1415c8c799d22497ddbecf95858",
+      "path": "b058_jude/annotations.jsonl.gz",
+      "records": 48
+    },
+    {
+      "gzip_bytes": 11300,
+      "gzip_sha256": "5c3b390acc39ecb374dcbdff590ae90fd0363bd8c718fc1d3489bdb15f7c5086",
+      "jsonl_bytes": 227570,
+      "jsonl_sha256": "326c3026543d4302deb21f4045f40e060f33500f3cf47a51a3d644c46f3ab989",
+      "path": "b058_jude/layout.jsonl.gz",
+      "records": 411
+    },
+    {
+      "gzip_bytes": 34257,
+      "gzip_sha256": "95b4e1fdec80f9dcfb5f0473a91412e969d12bd739aa59fc09b0416e11cca72d",
+      "jsonl_bytes": 150783,
+      "jsonl_sha256": "7144e852b66396b0d62f6513b41e314ea1ff1b948d9253c7b9eee37e4b742f0b",
+      "path": "b058_jude/nodes.jsonl.gz",
+      "records": 2488
+    },
+    {
+      "gzip_bytes": 47369,
+      "gzip_sha256": "11ffa8344cb16a4fd4f8618842ede51b753d8b2a3c5a5977d000a10241a997fc",
+      "jsonl_bytes": 598447,
+      "jsonl_sha256": "52085cddf57f36dcc0fba36a3cb03d11146a925f51583a3d801606241837e511",
+      "path": "b058_jude/tokens.jsonl.gz",
+      "records": 510
+    },
+    {
+      "gzip_bytes": 4051,
+      "gzip_sha256": "b8b0079a258b064e7605cee6718d1eefb1aef79802f4a9216b5626c55604be4a",
+      "jsonl_bytes": 39902,
+      "jsonl_sha256": "5889396b06132bfb4ca2762d5d1c763a8a5ad8c8446d44a83fd85b3904a89c7b",
+      "path": "b058_jude/units.jsonl.gz",
+      "records": 26
+    },
+    {
+      "gzip_bytes": 38931,
+      "gzip_sha256": "42c477012948a42cbec06adbf90e6ec6c01dde4998d8a9dc52b89c2a70fd9f3f",
+      "jsonl_bytes": 816922,
+      "jsonl_sha256": "7375e91725eb8dcc1aca5cb59e93bd1018c1d38787ec2d28590e2c56d58abed1",
+      "path": "b059_rev/annotations.jsonl.gz",
+      "records": 1482
+    },
+    {
+      "gzip_bytes": 180473,
+      "gzip_sha256": "2cc466afb019fd72811d62740733b70170952f148307e4514ef81f0326455709",
+      "jsonl_bytes": 3738907,
+      "jsonl_sha256": "9f351c8c1ae131bfe2a4c4e7e2dd25e30debd73bf17d7b3e22d7f203ee2c5d7b",
+      "path": "b059_rev/layout.jsonl.gz",
+      "records": 6742
+    },
+    {
+      "gzip_bytes": 620456,
+      "gzip_sha256": "3da2b7ecf1e465371cedad3d202ef53bb34d0dd1b34a85f10b7b3b00cd3a9511",
+      "jsonl_bytes": 2779851,
+      "jsonl_sha256": "6549532abc406d0f270f8017600e338b8638d3e8e68eeb698fe26b19db56134b",
+      "path": "b059_rev/nodes.jsonl.gz",
+      "records": 46854
+    },
+    {
+      "gzip_bytes": 917636,
+      "gzip_sha256": "c0cc53de225f143f695b5fb0211bd4549907deac4323df7ba9f0ddf036d1e4d7",
+      "jsonl_bytes": 11866964,
+      "jsonl_sha256": "23ddebc7fc7282d14cc4ad5fc7d218260b8c1b9f79edace6e0f215e33a653bb2",
+      "path": "b059_rev/tokens.jsonl.gz",
+      "records": 10501
+    },
+    {
+      "gzip_bytes": 55376,
+      "gzip_sha256": "c62cb677ad2d023ac391a60271b4e91da31a5aa0481aea3ee543572eff27e75b",
+      "jsonl_bytes": 635070,
+      "jsonl_sha256": "f7477c1c37e4d6b65fb0fd82159dba0d01276c17e9a8ca4235488bad835ae71c",
+      "path": "b059_rev/units.jsonl.gz",
+      "records": 405
+    },
+    {
+      "gzip_bytes": 16779,
+      "gzip_sha256": "93867179a51b18d93db49c0b689ef796d36775918a9a6e37574707f6c64089eb",
+      "jsonl_bytes": 340163,
+      "jsonl_sha256": "b9626675fa4b74268f1571640ad868c8eabce751204bbc379825f431719c59d6",
+      "path": "b060_barn/annotations.jsonl.gz",
+      "records": 622
+    },
+    {
+      "gzip_bytes": 140316,
+      "gzip_sha256": "8a65abb49c946a4d43e1e41388d78ebfc90f1b682612822f66ffa5777be16254",
+      "jsonl_bytes": 2919722,
+      "jsonl_sha256": "cf4be65d5c5664c7d60b6c30f46becc622d3cd335a4e0b08e93c2ca1ac96106a",
+      "path": "b060_barn/layout.jsonl.gz",
+      "records": 5279
+    },
+    {
+      "gzip_bytes": 444604,
+      "gzip_sha256": "0afc5e5108d2b8a33f53bac155cda08818cd33ad887a48a25d52e00ccf5f80e9",
+      "jsonl_bytes": 1991846,
+      "jsonl_sha256": "cd8e8fbd8554e8a07c6d536a5c1a859768c48e4559cf70a3f147739cabd73853",
+      "path": "b060_barn/nodes.jsonl.gz",
+      "records": 33332
+    },
+    {
+      "gzip_bytes": 646748,
+      "gzip_sha256": "5774007becdbdd7d8e289ec57237b3b324fa99aac12554b671bcbc341b1341d2",
+      "jsonl_bytes": 8298797,
+      "jsonl_sha256": "f3e4db1f3b6ff82674ac38b754d6eb047c10702e8d0410dbc643227994df077c",
+      "path": "b060_barn/tokens.jsonl.gz",
+      "records": 7164
+    },
+    {
+      "gzip_bytes": 27676,
+      "gzip_sha256": "b715c906329f85f2dda06e5d7b9215158173b1925e8254c78794c7b171235feb",
+      "jsonl_bytes": 304199,
+      "jsonl_sha256": "7bb26a5f3c837fded43932a75ebb295fbce91d6805d3f8cfe5cd15761f56fb34",
+      "path": "b060_barn/units.jsonl.gz",
+      "records": 194
+    },
+    {
+      "gzip_bytes": 68050,
+      "gzip_sha256": "65a227f9f9e872ecd910182a07f2ee106f6efbdbd24d74437115808dcceb555a",
+      "jsonl_bytes": 1647419,
+      "jsonl_sha256": "f219bc0d7fbfa12013ee3903751e0c89bf8b08759ff62aa4b3b5e2253926ebc9",
+      "path": "b061_herm/annotations.jsonl.gz",
+      "records": 2916
+    },
+    {
+      "gzip_bytes": 177804,
+      "gzip_sha256": "b49b711910edf63dfa83568ae7464ce7ea483cd8e28d4b3a48a821001b49ecda",
+      "jsonl_bytes": 3699956,
+      "jsonl_sha256": "cb95eb7808298a4386e3933158d383735a7625c9610433fb046d6984888c529f",
+      "path": "b061_herm/layout.jsonl.gz",
+      "records": 6651
+    },
+    {
+      "gzip_bytes": 632282,
+      "gzip_sha256": "73b502fac97ad99d7481428e548147579492d99f32e65c448adc719e356ff027",
+      "jsonl_bytes": 2796724,
+      "jsonl_sha256": "ab7d5c1c0aab0e34aa7b387331ce8b9a9cc9ca688cdcfaa73a977cc1da3a4947",
+      "path": "b061_herm/nodes.jsonl.gz",
+      "records": 47060
+    },
+    {
+      "gzip_bytes": 910640,
+      "gzip_sha256": "0a72a33492962c28c3f66c50d82ecf2df7a56ffde1750a5c6052037438c846c6",
+      "jsonl_bytes": 11788230,
+      "jsonl_sha256": "4593007aff35e2d04e22e65884c8a5d06aab885b0828a91a44dda8e8c645f772",
+      "path": "b061_herm/tokens.jsonl.gz",
+      "records": 10165
+    },
+    {
+      "gzip_bytes": 36734,
+      "gzip_sha256": "864b3ed8368c728af5a120fae52758e52dce05f5ea416dedfbc710615c9a512e",
+      "jsonl_bytes": 396801,
+      "jsonl_sha256": "a3b6fc2db6961cbe3ad9f3a3ce2bd02e894d6db92a7efba795c929b09577ac05",
+      "path": "b061_herm/units.jsonl.gz",
+      "records": 248
+    },
+    {
+      "gzip_bytes": 6902,
+      "gzip_sha256": "ef4589a06e7b267096cdbb0fe979b162d72905677ad002ca479028e912906de1",
+      "jsonl_bytes": 167975,
+      "jsonl_sha256": "a39c7e611fb3b8f848869e43a700403b9ec5da0242de613529cecc3202764963",
+      "path": "b070_1chr/annotations.jsonl.gz",
+      "records": 312
+    },
+    {
+      "gzip_bytes": 6888,
+      "gzip_sha256": "e6eb986de677d7ec73353a126d12c9bbc69d1217b08011138dac86f633879560",
+      "jsonl_bytes": 132586,
+      "jsonl_sha256": "d1c3576df3513fc108d33bff30cd4fa512788ab10689d43a57e81778504985b0",
+      "path": "b070_1chr/layout.jsonl.gz",
+      "records": 247
+    },
+    {
+      "gzip_bytes": 25331,
+      "gzip_sha256": "77fb3f4b26b6bec8b1456b92594b03780e6ba807e1e3c95fda1bf86c40559d44",
+      "jsonl_bytes": 100745,
+      "jsonl_sha256": "c0419420adbd75aac159a1ae39851edbbea347c5346c444b2397ebaa445bc92f",
+      "path": "b070_1chr/nodes.jsonl.gz",
+      "records": 1943
+    },
+    {
+      "gzip_bytes": 30581,
+      "gzip_sha256": "f7ad7a0372b88e79b4e1c84953e7d58ecc20ff7d6bb076bad9cc67848eb6b0f6",
+      "jsonl_bytes": 376114,
+      "jsonl_sha256": "578bc6cf7ebdb403ccda47f42fb05414c5e2f18e50b904ff11ccf71486a5ab2f",
+      "path": "b070_1chr/tokens.jsonl.gz",
+      "records": 335
+    },
+    {
+      "gzip_bytes": 3068,
+      "gzip_sha256": "6e91c39e96f43ba2bb9323c148878538aab401370e14e9ece7b9ac8c6210cdfd",
+      "jsonl_bytes": 27852,
+      "jsonl_sha256": "c001c637c12db5b777c371e175b5f80cbfd4530f6f3cfe65afab90a4c63a6c64",
+      "path": "b070_1chr/units.jsonl.gz",
+      "records": 18
+    }
+  ],
+  "attribute_inventory": {
+    "bytes": 63596152,
+    "path": "attributes.json",
+    "sha256": "537a796cf88ff8726123c2a085eb25c6ca68ffe6207ab2212eca1ef530cccd0a"
+  },
+  "book_sections": [
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B0K0V0-00-FRAG"
+        ],
+        [
+          "n",
+          "0"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Fragments"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1,
+        "element_nodes": 1193,
+        "tag:ab": 1,
+        "tag:cb": 2,
+        "tag:div": 2,
+        "tag:lb": 297,
+        "tag:pb": 2,
+        "tag:w": 889,
+        "text_nodes": 1766,
+        "unnumbered_layout_markers": 35,
+        "w_reading:outside_rdg": 889,
+        "w_records": 889,
+        "w_scope:unidentified_fragment_editorial": 889,
+        "w_with_combining_dot_below": 1
+      },
+      "key": "b000_frag",
+      "node": 297,
+      "source_bytes": [
+        6953,
+        31402
+      ],
+      "source_fragment_sha256": "e6d33bfba043961858963e070449d138789f358968f9fe3864a91beb03467c43",
+      "source_id": "B-B0K0V0-00-FRAG",
+      "source_number": "0",
+      "source_title": "Fragments"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B1K21V26-01-GEN"
+        ],
+        [
+          "n",
+          "1"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Γένεϲιϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 73,
+        "element_nodes": 3056,
+        "empty_w_records": 12,
+        "tag:ab": 73,
+        "tag:app": 10,
+        "tag:cb": 32,
+        "tag:div": 6,
+        "tag:g": 1,
+        "tag:gap": 14,
+        "tag:hi": 199,
+        "tag:lb": 862,
+        "tag:margin": 5,
+        "tag:note": 3,
+        "tag:pb": 8,
+        "tag:rdg": 21,
+        "tag:supplied": 434,
+        "tag:w": 1388,
+        "text_nodes": 3612,
+        "w_reading:corr": 13,
+        "w_reading:main-corr": 10,
+        "w_reading:outside_rdg": 1365,
+        "w_records": 1388,
+        "w_scope:transcription": 1388,
+        "w_with_combining_dot_below": 137
+      },
+      "key": "b001_gen",
+      "node": 3257,
+      "source_bytes": [
+        31407,
+        126327
+      ],
+      "source_fragment_sha256": "ba783c285b051cf4a05792162c08cbec12e63bcbd820a0abe58ee504ef22e17c",
+      "source_id": "B-B1K21V26-01-GEN",
+      "source_number": "1",
+      "source_title": "Γένεϲιϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B2K20V27-02-LEV"
+        ],
+        [
+          "n",
+          "2"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Λευϊτικόν"
+        ]
+      ],
+      "counts": {
+        "ab_records": 55,
+        "element_nodes": 2635,
+        "empty_w_records": 42,
+        "tag:ab": 55,
+        "tag:app": 73,
+        "tag:cb": 16,
+        "tag:div": 4,
+        "tag:gap": 3,
+        "tag:hi": 270,
+        "tag:lb": 771,
+        "tag:margin": 10,
+        "tag:note": 5,
+        "tag:pb": 4,
+        "tag:ptr": 4,
+        "tag:rdg": 156,
+        "tag:supplied": 42,
+        "tag:w": 1222,
+        "text_nodes": 3009,
+        "unnumbered_layout_markers": 3,
+        "w_reading:corr": 109,
+        "w_reading:main-corr": 86,
+        "w_reading:outside_rdg": 1027,
+        "w_records": 1222,
+        "w_scope:transcription": 1222,
+        "w_with_combining_dot_below": 67
+      },
+      "key": "b002_lev",
+      "node": 9926,
+      "source_bytes": [
+        126332,
+        211574
+      ],
+      "source_fragment_sha256": "11c708ef442ee1aebca8b79fbc7cc3fa4ad30ec432c8d7f1a8291db529ea1d3a",
+      "source_id": "B-B2K20V27-02-LEV",
+      "source_number": "2",
+      "source_title": "Λευϊτικόν"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B3K16V7-03-NUM"
+        ],
+        [
+          "n",
+          "3"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἀριθμοί"
+        ]
+      ],
+      "counts": {
+        "ab_records": 216,
+        "element_nodes": 10991,
+        "empty_w_records": 124,
+        "tag:ab": 216,
+        "tag:app": 279,
+        "tag:cb": 80,
+        "tag:div": 13,
+        "tag:gap": 20,
+        "tag:hi": 1043,
+        "tag:lb": 3320,
+        "tag:margin": 24,
+        "tag:note": 7,
+        "tag:pb": 20,
+        "tag:ptr": 9,
+        "tag:rdg": 613,
+        "tag:supplied": 169,
+        "tag:w": 5178,
+        "text_nodes": 12769,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 481,
+        "w_reading:main-corr": 357,
+        "w_reading:outside_rdg": 4340,
+        "w_records": 5178,
+        "w_scope:transcription": 5178,
+        "w_with_combining_dot_below": 103
+      },
+      "key": "b003_num",
+      "node": 15570,
+      "source_bytes": [
+        211574,
+        570393
+      ],
+      "source_fragment_sha256": "283b5479bc9bb73c613f6ad20a68d266d097af20a08e8085baddf320c3740e6e",
+      "source_id": "B-B3K16V7-03-NUM",
+      "source_number": "3",
+      "source_title": "Ἀριθμοί"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B4K3V8-04-DEUT"
+        ],
+        [
+          "n",
+          "4"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Δευτερονόμιον"
+        ]
+      ],
+      "counts": {
+        "ab_records": 87,
+        "element_nodes": 5639,
+        "empty_w_records": 67,
+        "tag:ab": 87,
+        "tag:app": 161,
+        "tag:cb": 32,
+        "tag:div": 6,
+        "tag:gap": 10,
+        "tag:hi": 508,
+        "tag:lb": 1487,
+        "tag:margin": 5,
+        "tag:note": 5,
+        "tag:pb": 8,
+        "tag:ptr": 2,
+        "tag:rdg": 341,
+        "tag:supplied": 437,
+        "tag:w": 2550,
+        "text_nodes": 6387,
+        "unnumbered_layout_markers": 1,
+        "w_reading:corr": 302,
+        "w_reading:main-corr": 248,
+        "w_reading:outside_rdg": 2000,
+        "w_records": 2550,
+        "w_scope:transcription": 2550,
+        "w_with_combining_dot_below": 290
+      },
+      "key": "b004_deut",
+      "node": 39330,
+      "source_bytes": [
+        570393,
+        746051
+      ],
+      "source_fragment_sha256": "000ceb15bed7805d7a7abcea89d7601822fb912e2ba2c7aff2a7043269943c46",
+      "source_id": "B-B4K3V8-04-DEUT",
+      "source_number": "4",
+      "source_title": "Δευτερονόμιον"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B5K12V2-05-JOSH"
+        ],
+        [
+          "n",
+          "5"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰηϲοῦϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 55,
+        "element_nodes": 2452,
+        "empty_w_records": 12,
+        "tag:ab": 55,
+        "tag:app": 12,
+        "tag:cb": 16,
+        "tag:div": 4,
+        "tag:gap": 9,
+        "tag:hi": 144,
+        "tag:lb": 595,
+        "tag:margin": 4,
+        "tag:note": 153,
+        "tag:pb": 4,
+        "tag:ptr": 2,
+        "tag:rdg": 26,
+        "tag:supplied": 568,
+        "tag:w": 860,
+        "text_nodes": 2704,
+        "unnumbered_layout_markers": 5,
+        "w_reading:corr": 45,
+        "w_reading:main-corr": 12,
+        "w_reading:outside_rdg": 803,
+        "w_records": 860,
+        "w_scope:transcription": 860,
+        "w_with_combining_dot_below": 257
+      },
+      "key": "b005_josh",
+      "node": 51357,
+      "source_bytes": [
+        746053,
+        845574
+      ],
+      "source_fragment_sha256": "c74b5f225fa6a6c4d3e77a4804aaa45b161bc2d6ac097f3a769fb47d09ce9a42",
+      "source_id": "B-B5K12V2-05-JOSH",
+      "source_number": "5",
+      "source_title": "Ἰηϲοῦϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B6K2V20-06-JUDG"
+        ],
+        [
+          "n",
+          "6"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Κρίται"
+        ]
+      ],
+      "counts": {
+        "ab_records": 228,
+        "element_nodes": 12027,
+        "empty_w_records": 65,
+        "tag:ab": 228,
+        "tag:app": 187,
+        "tag:cb": 96,
+        "tag:div": 10,
+        "tag:gap": 4,
+        "tag:hi": 1185,
+        "tag:lb": 3877,
+        "tag:margin": 47,
+        "tag:note": 21,
+        "tag:pb": 23,
+        "tag:ptr": 16,
+        "tag:rdg": 395,
+        "tag:supplied": 45,
+        "tag:w": 5893,
+        "text_nodes": 14789,
+        "unnumbered_layout_markers": 19,
+        "w_reading:corr": 386,
+        "w_reading:main-corr": 240,
+        "w_reading:outside_rdg": 5267,
+        "w_records": 5893,
+        "w_scope:transcription": 5893,
+        "w_with_combining_dot_below": 129
+      },
+      "key": "b006_judg",
+      "node": 56513,
+      "source_bytes": [
+        845574,
+        1248218
+      ],
+      "source_fragment_sha256": "84593c83bf91a78303c51467ac88d9dfd7257a58366ae677747c8319b4476cbd",
+      "source_id": "B-B6K2V20-06-JUDG",
+      "source_number": "6",
+      "source_title": "Κρίται"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B70K17V14-07-1CHR"
+        ],
+        [
+          "n",
+          "70"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Παραλειπομένων Α"
+        ]
+      ],
+      "counts": {
+        "ab_records": 18,
+        "element_nodes": 995,
+        "tag:ab": 18,
+        "tag:app": 8,
+        "tag:cb": 11,
+        "tag:div": 3,
+        "tag:gap": 4,
+        "tag:hi": 80,
+        "tag:lb": 233,
+        "tag:pb": 3,
+        "tag:rdg": 16,
+        "tag:supplied": 284,
+        "tag:w": 335,
+        "text_nodes": 948,
+        "w_reading:corr": 8,
+        "w_reading:main-corr": 8,
+        "w_reading:outside_rdg": 319,
+        "w_records": 335,
+        "w_scope:transcription": 335,
+        "w_with_combining_dot_below": 43
+      },
+      "key": "b070_1chr",
+      "node": 83341,
+      "source_bytes": [
+        1248631,
+        1278574
+      ],
+      "source_fragment_sha256": "10efcdb779aac59a12ff9c9e1f7aa4f6d2910261f7e1f39ac47d434d708917f5",
+      "source_id": "B-B70K17V14-07-1CHR",
+      "source_number": "70",
+      "source_title": "Παραλειπομένων Α"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B7K9V27-07-1CHR"
+        ],
+        [
+          "n",
+          "7"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Παραλειπομένων Α"
+        ]
+      ],
+      "counts": {
+        "ab_records": 283,
+        "element_nodes": 11297,
+        "empty_w_records": 36,
+        "tag:ab": 283,
+        "tag:app": 99,
+        "tag:cb": 79,
+        "tag:div": 12,
+        "tag:g": 4,
+        "tag:hi": 1251,
+        "tag:lb": 3800,
+        "tag:margin": 25,
+        "tag:note": 12,
+        "tag:pb": 19,
+        "tag:ptr": 1,
+        "tag:rdg": 198,
+        "tag:supplied": 1,
+        "tag:w": 5513,
+        "text_nodes": 14222,
+        "unnumbered_layout_markers": 5,
+        "w_reading:corr": 136,
+        "w_reading:main-corr": 112,
+        "w_reading:outside_rdg": 5265,
+        "w_records": 5513,
+        "w_scope:transcription": 5513,
+        "w_with_combining_dot_below": 1
+      },
+      "key": "b007_1chr",
+      "node": 85285,
+      "source_bytes": [
+        1278578,
+        1656370
+      ],
+      "source_fragment_sha256": "614fc338a735cd9b75b569b1b48ade03cbd38728f761e92d916d9c7ed2521e40",
+      "source_id": "B-B7K9V27-07-1CHR",
+      "source_number": "7",
+      "source_title": "Παραλειπομένων Α"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B8K9V9-08-2ESD"
+        ],
+        [
+          "n",
+          "8"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἔϲδραϲ β"
+        ]
+      ],
+      "counts": {
+        "ab_records": 456,
+        "element_nodes": 22362,
+        "empty_w_records": 287,
+        "tag:ab": 456,
+        "tag:app": 560,
+        "tag:cb": 135,
+        "tag:div": 16,
+        "tag:g": 8,
+        "tag:gap": 12,
+        "tag:hi": 1810,
+        "tag:lb": 6572,
+        "tag:margin": 106,
+        "tag:note": 17,
+        "tag:pb": 34,
+        "tag:ptr": 61,
+        "tag:rdg": 1237,
+        "tag:supplied": 2,
+        "tag:w": 11336,
+        "text_nodes": 27104,
+        "unnumbered_layout_markers": 105,
+        "w_reading:corr": 1607,
+        "w_reading:main-corr": 705,
+        "w_reading:outside_rdg": 9024,
+        "w_records": 11336,
+        "w_scope:paratext": 41,
+        "w_scope:transcription": 11295,
+        "w_with_combining_dot_below": 24,
+        "w_with_nested_w": 4
+      },
+      "key": "b008_2esd",
+      "node": 110805,
+      "source_bytes": [
+        1656372,
+        2372621
+      ],
+      "source_fragment_sha256": "02e06b9e09ccc5723536f9c0070eb600221ea4954783a584114af9f0c140f70e",
+      "source_id": "B-B8K9V9-08-2ESD",
+      "source_number": "8",
+      "source_title": "Ἔϲδραϲ β"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B9K0V0-09-EST"
+        ],
+        [
+          "n",
+          "9"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἐϲθήρ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 254,
+        "element_nodes": 15803,
+        "empty_w_records": 253,
+        "tag:ab": 254,
+        "tag:app": 530,
+        "tag:cb": 94,
+        "tag:div": 12,
+        "tag:g": 6,
+        "tag:gap": 6,
+        "tag:hi": 1362,
+        "tag:lb": 4492,
+        "tag:margin": 83,
+        "tag:note": 12,
+        "tag:pb": 24,
+        "tag:ptr": 34,
+        "tag:rdg": 1125,
+        "tag:supplied": 1,
+        "tag:w": 7768,
+        "text_nodes": 18388,
+        "unnumbered_layout_markers": 66,
+        "w_reading:corr": 1166,
+        "w_reading:main-corr": 632,
+        "w_reading:outside_rdg": 5970,
+        "w_records": 7768,
+        "w_scope:paratext": 119,
+        "w_scope:transcription": 7649,
+        "w_with_combining_dot_below": 16
+      },
+      "key": "b009_est",
+      "node": 160271,
+      "source_bytes": [
+        2372621,
+        2875907
+      ],
+      "source_fragment_sha256": "4c1f4523b4b06202caff176f523ecac3f8f1308394d0ebcfeec86310678e05be",
+      "source_id": "B-B9K0V0-09-EST",
+      "source_number": "9",
+      "source_title": "Ἐϲθήρ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B10K0V0-10-TOB"
+        ],
+        [
+          "n",
+          "10"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Τωβείθ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 235,
+        "element_nodes": 14900,
+        "empty_w_records": 18,
+        "tag:ab": 235,
+        "tag:app": 65,
+        "tag:cb": 110,
+        "tag:div": 16,
+        "tag:g": 1,
+        "tag:gap": 6,
+        "tag:handShift": 1,
+        "tag:hi": 1440,
+        "tag:lb": 5195,
+        "tag:margin": 37,
+        "tag:note": 15,
+        "tag:pb": 28,
+        "tag:ptr": 2,
+        "tag:rdg": 136,
+        "tag:w": 7613,
+        "text_nodes": 19320,
+        "unnumbered_layout_markers": 1,
+        "w_reading:corr": 132,
+        "w_reading:main-corr": 77,
+        "w_reading:outside_rdg": 7404,
+        "w_records": 7613,
+        "w_scope:paratext": 3,
+        "w_scope:transcription": 7610,
+        "w_with_combining_dot_below": 3,
+        "w_with_nested_w": 1
+      },
+      "key": "b010_tob",
+      "node": 194463,
+      "source_bytes": [
+        2875909,
+        3378823
+      ],
+      "source_fragment_sha256": "b703445d95f0de6f536f0dfeebcfe489fe5251079f2fde70895b207075930b8f",
+      "source_id": "B-B10K0V0-10-TOB",
+      "source_number": "10",
+      "source_title": "Τωβείθ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B11K0V0-11-JDT"
+        ],
+        [
+          "n",
+          "11"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰουδίθ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 328,
+        "element_nodes": 18685,
+        "empty_w_records": 63,
+        "tag:ab": 328,
+        "tag:app": 155,
+        "tag:cb": 142,
+        "tag:div": 18,
+        "tag:gap": 21,
+        "tag:hi": 1848,
+        "tag:lb": 6393,
+        "tag:margin": 54,
+        "tag:note": 17,
+        "tag:pb": 35,
+        "tag:ptr": 12,
+        "tag:rdg": 324,
+        "tag:supplied": 215,
+        "tag:w": 9123,
+        "text_nodes": 23277,
+        "unnumbered_layout_markers": 9,
+        "w_reading:corr": 315,
+        "w_reading:main-corr": 201,
+        "w_reading:outside_rdg": 8607,
+        "w_records": 9123,
+        "w_scope:paratext": 3,
+        "w_scope:transcription": 9120,
+        "w_with_combining_dot_below": 93,
+        "w_with_nested_w": 1
+      },
+      "key": "b011_jdt",
+      "node": 228684,
+      "source_bytes": [
+        3378825,
+        4007694
+      ],
+      "source_fragment_sha256": "26f7c4b6e30c1c4eb30b21fc91210eedfe43b7d5713467476e0cd6f2eccd730c",
+      "source_id": "B-B11K0V0-11-JDT",
+      "source_number": "11",
+      "source_title": "Ἰουδίθ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B12K0V0-12-1MACC"
+        ],
+        [
+          "n",
+          "12"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Μακκαβαίων Α"
+        ]
+      ],
+      "counts": {
+        "ab_records": 925,
+        "element_nodes": 42598,
+        "empty_w_records": 193,
+        "tag:ab": 925,
+        "tag:app": 981,
+        "tag:cb": 288,
+        "tag:div": 18,
+        "tag:gap": 2,
+        "tag:hi": 4607,
+        "tag:lb": 13692,
+        "tag:margin": 83,
+        "tag:note": 24,
+        "tag:pb": 72,
+        "tag:ptr": 18,
+        "tag:rdg": 2072,
+        "tag:supplied": 1,
+        "tag:w": 19815,
+        "text_nodes": 50136,
+        "unnumbered_layout_markers": 14,
+        "w_reading:corr": 1311,
+        "w_reading:main-corr": 1076,
+        "w_reading:outside_rdg": 17428,
+        "w_records": 19815,
+        "w_scope:transcription": 19815,
+        "w_with_combining_dot_below": 17,
+        "w_with_nested_w": 5
+      },
+      "key": "b012_1macc",
+      "node": 270646,
+      "source_bytes": [
+        4007694,
+        5421998
+      ],
+      "source_fragment_sha256": "ce7f65300259d08cf4d432ff3bb12d6c19fecb87e04621e73ffb2e07865a7ccb",
+      "source_id": "B-B12K0V0-12-1MACC",
+      "source_number": "12",
+      "source_title": "Μακκαβαίων Α"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B13K0V0-13-4MACC"
+        ],
+        [
+          "n",
+          "13"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Μακκαβαίων Δ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 480,
+        "element_nodes": 19688,
+        "empty_w_records": 92,
+        "tag:ab": 480,
+        "tag:app": 474,
+        "tag:cb": 128,
+        "tag:div": 20,
+        "tag:gap": 6,
+        "tag:hi": 2081,
+        "tag:lb": 6218,
+        "tag:margin": 46,
+        "tag:note": 13,
+        "tag:pb": 32,
+        "tag:ptr": 8,
+        "tag:rdg": 986,
+        "tag:supplied": 8,
+        "tag:w": 9188,
+        "text_nodes": 23100,
+        "unnumbered_layout_markers": 10,
+        "w_reading:corr": 623,
+        "w_reading:main-corr": 512,
+        "w_reading:outside_rdg": 8053,
+        "w_records": 9188,
+        "w_scope:transcription": 9188,
+        "w_with_combining_dot_below": 15,
+        "w_with_nested_w": 4
+      },
+      "key": "b013_4macc",
+      "node": 363381,
+      "source_bytes": [
+        5422000,
+        6075397
+      ],
+      "source_fragment_sha256": "514e379d94e03ca1499f013527172896887b41d0a954d4869de163d3f56cba34",
+      "source_id": "B-B13K0V0-13-4MACC",
+      "source_number": "13",
+      "source_title": "Μακκαβαίων Δ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B14K1V1-14-ISA"
+        ],
+        [
+          "n",
+          "14"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἠϲαΐαϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1289,
+        "element_nodes": 82197,
+        "empty_w_records": 527,
+        "tag:ab": 1289,
+        "tag:app": 3846,
+        "tag:cb": 422,
+        "tag:div": 67,
+        "tag:gap": 84,
+        "tag:hi": 7692,
+        "tag:lb": 20184,
+        "tag:margin": 638,
+        "tag:note": 511,
+        "tag:pb": 105,
+        "tag:ptr": 28,
+        "tag:rdg": 8693,
+        "tag:supplied": 25,
+        "tag:w": 38613,
+        "text_nodes": 89373,
+        "unnumbered_layout_markers": 16,
+        "w_containing_apparatus": 1,
+        "w_reading:corr": 5873,
+        "w_reading:main-corr": 4335,
+        "w_reading:outside_rdg": 28405,
+        "w_records": 38613,
+        "w_scope:transcription": 38613,
+        "w_with_combining_dot_below": 126,
+        "w_with_nested_w": 17
+      },
+      "key": "b014_isa",
+      "node": 406170,
+      "source_bytes": [
+        6075399,
+        8608768
+      ],
+      "source_fragment_sha256": "b7379fb5244e1dc5b8e0d1387d1c376983ccf0955abb1e41c631b1588f2cf1f8",
+      "source_id": "B-B14K1V1-14-ISA",
+      "source_number": "14",
+      "source_title": "Ἠϲαΐαϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B15K0V0-15-JER"
+        ],
+        [
+          "n",
+          "15"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ιερεμίαϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1297,
+        "element_nodes": 80220,
+        "empty_w_records": 330,
+        "tag:ab": 1297,
+        "tag:app": 3290,
+        "tag:cb": 452,
+        "tag:div": 53,
+        "tag:g": 23,
+        "tag:gap": 39,
+        "tag:hi": 7159,
+        "tag:lb": 21688,
+        "tag:margin": 424,
+        "tag:note": 48,
+        "tag:pb": 114,
+        "tag:ptr": 67,
+        "tag:rdg": 7164,
+        "tag:supplied": 13,
+        "tag:w": 38389,
+        "text_nodes": 90577,
+        "unnumbered_layout_markers": 48,
+        "w_reading:corr": 4818,
+        "w_reading:main-corr": 3554,
+        "w_reading:outside_rdg": 30017,
+        "w_records": 38389,
+        "w_scope:transcription": 38389,
+        "w_with_combining_dot_below": 109,
+        "w_with_nested_w": 30
+      },
+      "key": "b015_jer",
+      "node": 577740,
+      "source_bytes": [
+        8608768,
+        11121248
+      ],
+      "source_fragment_sha256": "3e69dd3c1748437c6f527c9f05e8eff513d71290a43aa225e9df593f4ec4df55",
+      "source_id": "B-B15K0V0-15-JER",
+      "source_number": "15",
+      "source_title": "Ιερεμίαϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B16K0V0-16-LAM"
+        ],
+        [
+          "n",
+          "16"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Θρῆνοι Ἰερεμίου"
+        ]
+      ],
+      "counts": {
+        "ab_records": 43,
+        "element_nodes": 3670,
+        "empty_w_records": 18,
+        "tag:ab": 43,
+        "tag:app": 154,
+        "tag:cb": 22,
+        "tag:div": 3,
+        "tag:g": 2,
+        "tag:hi": 365,
+        "tag:lb": 1058,
+        "tag:margin": 36,
+        "tag:note": 2,
+        "tag:pb": 5,
+        "tag:ptr": 1,
+        "tag:rdg": 322,
+        "tag:w": 1657,
+        "text_nodes": 4014,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 194,
+        "w_reading:main-corr": 166,
+        "w_reading:outside_rdg": 1297,
+        "w_records": 1657,
+        "w_scope:transcription": 1657,
+        "w_with_combining_dot_below": 4
+      },
+      "key": "b016_lam",
+      "node": 748538,
+      "source_bytes": [
+        11121250,
+        11238365
+      ],
+      "source_fragment_sha256": "7f7fe13282159503fe32bb59496c01efa11684c8c98a737cfb61986e69a23dc1",
+      "source_id": "B-B16K0V0-16-LAM",
+      "source_number": "16",
+      "source_title": "Θρῆνοι Ἰερεμίου"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B17K0V0-17-JOEL"
+        ],
+        [
+          "n",
+          "17"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰωήλ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 74,
+        "element_nodes": 4850,
+        "empty_w_records": 13,
+        "tag:ab": 74,
+        "tag:app": 231,
+        "tag:cb": 26,
+        "tag:div": 6,
+        "tag:gap": 4,
+        "tag:hi": 516,
+        "tag:lb": 1192,
+        "tag:margin": 16,
+        "tag:note": 5,
+        "tag:pb": 7,
+        "tag:ptr": 2,
+        "tag:rdg": 532,
+        "tag:w": 2239,
+        "text_nodes": 5257,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 377,
+        "w_reading:main-corr": 253,
+        "w_reading:outside_rdg": 1609,
+        "w_records": 2239,
+        "w_scope:transcription": 2239,
+        "w_with_combining_dot_below": 7,
+        "w_with_nested_w": 2
+      },
+      "key": "b017_joel",
+      "node": 756223,
+      "source_bytes": [
+        11238367,
+        11387001
+      ],
+      "source_fragment_sha256": "3a061c94b5ee982763040d3576d4f2b8262965377fc6d1aa8ff8119b0e8582fd",
+      "source_id": "B-B17K0V0-17-JOEL",
+      "source_number": "17",
+      "source_title": "Ἰωήλ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B18K0V0-18-OBAD"
+        ],
+        [
+          "n",
+          "18"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ὀβδιού"
+        ]
+      ],
+      "counts": {
+        "ab_records": 22,
+        "element_nodes": 1433,
+        "empty_w_records": 10,
+        "tag:ab": 22,
+        "tag:app": 71,
+        "tag:cb": 8,
+        "tag:div": 3,
+        "tag:gap": 2,
+        "tag:hi": 137,
+        "tag:lb": 348,
+        "tag:margin": 9,
+        "tag:note": 3,
+        "tag:pb": 2,
+        "tag:ptr": 1,
+        "tag:rdg": 163,
+        "tag:w": 664,
+        "text_nodes": 1550,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 112,
+        "w_reading:main-corr": 86,
+        "w_reading:outside_rdg": 466,
+        "w_records": 664,
+        "w_scope:transcription": 664,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b018_obad",
+      "node": 766331,
+      "source_bytes": [
+        11387003,
+        11431018
+      ],
+      "source_fragment_sha256": "d1b8c94fe6d27249f3088167ed3a526e0c1c967842b6edee86cd75e951b0d1b5",
+      "source_id": "B-B18K0V0-18-OBAD",
+      "source_number": "18",
+      "source_title": "Ὀβδιού"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B19K0V0-19-JONAH"
+        ],
+        [
+          "n",
+          "19"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰωνᾶϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 49,
+        "element_nodes": 3123,
+        "empty_w_records": 32,
+        "tag:ab": 49,
+        "tag:app": 133,
+        "tag:cb": 16,
+        "tag:div": 6,
+        "tag:gap": 5,
+        "tag:hi": 266,
+        "tag:lb": 770,
+        "tag:margin": 12,
+        "tag:note": 3,
+        "tag:pb": 4,
+        "tag:ptr": 4,
+        "tag:rdg": 325,
+        "tag:supplied": 2,
+        "tag:w": 1528,
+        "text_nodes": 3468,
+        "unnumbered_layout_markers": 8,
+        "w_reading:corr": 311,
+        "w_reading:main-corr": 147,
+        "w_reading:outside_rdg": 1070,
+        "w_records": 1528,
+        "w_scope:transcription": 1528,
+        "w_with_combining_dot_below": 7
+      },
+      "key": "b019_jonah",
+      "node": 769315,
+      "source_bytes": [
+        11431020,
+        11526055
+      ],
+      "source_fragment_sha256": "8f4936799d1bc4fd2d5509590706ca753b5e7947dbb0c7144a0b815835fd70ad",
+      "source_id": "B-B19K0V0-19-JONAH",
+      "source_number": "19",
+      "source_title": "Ἰωνᾶϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B20K0V0-20-NAH"
+        ],
+        [
+          "n",
+          "20"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ναούμ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 48,
+        "element_nodes": 2962,
+        "empty_w_records": 26,
+        "tag:ab": 48,
+        "tag:app": 146,
+        "tag:cb": 16,
+        "tag:div": 5,
+        "tag:gap": 1,
+        "tag:hi": 278,
+        "tag:lb": 707,
+        "tag:margin": 18,
+        "tag:note": 3,
+        "tag:pb": 4,
+        "tag:ptr": 5,
+        "tag:rdg": 352,
+        "tag:supplied": 4,
+        "tag:w": 1375,
+        "text_nodes": 3154,
+        "unnumbered_layout_markers": 7,
+        "w_reading:corr": 288,
+        "w_reading:main-corr": 160,
+        "w_reading:outside_rdg": 927,
+        "w_records": 1375,
+        "w_scope:transcription": 1375,
+        "w_with_combining_dot_below": 10,
+        "w_with_nested_w": 1
+      },
+      "key": "b020_nah",
+      "node": 775907,
+      "source_bytes": [
+        11526057,
+        11616839
+      ],
+      "source_fragment_sha256": "4c402996d69d4de540971c144c12c745e1baa6c219668d149924ee1bfa4d0fad",
+      "source_id": "B-B20K0V0-20-NAH",
+      "source_number": "20",
+      "source_title": "Ναούμ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B21K0V0-21-HAB"
+        ],
+        [
+          "n",
+          "21"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἀμβακούμ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 57,
+        "element_nodes": 3392,
+        "empty_w_records": 26,
+        "tag:ab": 57,
+        "tag:app": 175,
+        "tag:cb": 18,
+        "tag:div": 5,
+        "tag:gap": 1,
+        "tag:hi": 304,
+        "tag:lb": 816,
+        "tag:margin": 14,
+        "tag:note": 3,
+        "tag:pb": 4,
+        "tag:ptr": 3,
+        "tag:rdg": 417,
+        "tag:w": 1575,
+        "text_nodes": 3598,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 289,
+        "w_reading:main-corr": 193,
+        "w_reading:outside_rdg": 1093,
+        "w_records": 1575,
+        "w_scope:transcription": 1575,
+        "w_with_combining_dot_below": 4,
+        "w_with_nested_w": 1
+      },
+      "key": "b021_hab",
+      "node": 782024,
+      "source_bytes": [
+        11616841,
+        11720848
+      ],
+      "source_fragment_sha256": "c608fbbe5c988daea23f0dc3a0f306c7d9ecca9f7cad75a748fe43096cc01205",
+      "source_id": "B-B21K0V0-21-HAB",
+      "source_number": "21",
+      "source_title": "Ἀμβακούμ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B22K0V0-22-ZEPH"
+        ],
+        [
+          "n",
+          "22"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Σοφονίασ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 54,
+        "element_nodes": 3758,
+        "empty_w_records": 17,
+        "tag:ab": 54,
+        "tag:app": 185,
+        "tag:cb": 20,
+        "tag:div": 5,
+        "tag:gap": 3,
+        "tag:hi": 375,
+        "tag:lb": 902,
+        "tag:margin": 11,
+        "tag:note": 3,
+        "tag:pb": 5,
+        "tag:ptr": 2,
+        "tag:rdg": 441,
+        "tag:w": 1752,
+        "text_nodes": 4034,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 310,
+        "w_reading:main-corr": 209,
+        "w_reading:outside_rdg": 1233,
+        "w_records": 1752,
+        "w_scope:transcription": 1752,
+        "w_with_combining_dot_below": 7
+      },
+      "key": "b022_zeph",
+      "node": 789015,
+      "source_bytes": [
+        11720850,
+        11835529
+      ],
+      "source_fragment_sha256": "bd6a53850011f701f10c464211933f170bd05d33a592b5c9022bc1a09e36029b",
+      "source_id": "B-B22K0V0-22-ZEPH",
+      "source_number": "22",
+      "source_title": "Σοφονίασ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B23K0V0-23-HAG"
+        ],
+        [
+          "n",
+          "23"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἀγγαῖοϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 39,
+        "element_nodes": 2598,
+        "empty_w_records": 23,
+        "tag:ab": 39,
+        "tag:app": 104,
+        "tag:cb": 16,
+        "tag:div": 4,
+        "tag:hi": 244,
+        "tag:lb": 676,
+        "tag:margin": 7,
+        "tag:note": 3,
+        "tag:pb": 4,
+        "tag:rdg": 235,
+        "tag:supplied": 3,
+        "tag:w": 1263,
+        "text_nodes": 2942,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 157,
+        "w_reading:main-corr": 116,
+        "w_reading:outside_rdg": 990,
+        "w_records": 1263,
+        "w_scope:transcription": 1263,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b023_hag",
+      "node": 796808,
+      "source_bytes": [
+        11835531,
+        11915055
+      ],
+      "source_fragment_sha256": "c443a4e1eba0e8802a0063ec3b07579b0a83b1f5161d72b41d968d018871b5ce",
+      "source_id": "B-B23K0V0-23-HAG",
+      "source_number": "23",
+      "source_title": "Ἀγγαῖοϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B24K0V0-24-ZECH"
+        ],
+        [
+          "n",
+          "24"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ζαχαρίαϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 212,
+        "element_nodes": 14995,
+        "empty_w_records": 89,
+        "tag:ab": 212,
+        "tag:app": 703,
+        "tag:cb": 78,
+        "tag:div": 16,
+        "tag:gap": 13,
+        "tag:hi": 1387,
+        "tag:lb": 3738,
+        "tag:margin": 49,
+        "tag:note": 13,
+        "tag:pb": 19,
+        "tag:ptr": 13,
+        "tag:rdg": 1680,
+        "tag:supplied": 1,
+        "tag:w": 7073,
+        "text_nodes": 16252,
+        "unnumbered_layout_markers": 14,
+        "w_containing_apparatus": 1,
+        "w_reading:corr": 1241,
+        "w_reading:main-corr": 788,
+        "w_reading:outside_rdg": 5044,
+        "w_records": 7073,
+        "w_scope:paratext": 1,
+        "w_scope:transcription": 7072,
+        "w_with_combining_dot_below": 31,
+        "w_with_nested_w": 2
+      },
+      "key": "b024_zech",
+      "node": 802349,
+      "source_bytes": [
+        11915057,
+        12375110
+      ],
+      "source_fragment_sha256": "13da3c5bc50ab0fe8222abc77949ac2b16476d78ed0b0a1c29a75a7a863f014e",
+      "source_id": "B-B24K0V0-24-ZECH",
+      "source_number": "24",
+      "source_title": "Ζαχαρίαϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B25K0V0-25-MAL"
+        ],
+        [
+          "n",
+          "25"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Μαλαχίαϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 56,
+        "element_nodes": 4151,
+        "empty_w_records": 24,
+        "tag:ab": 56,
+        "tag:app": 168,
+        "tag:cb": 24,
+        "tag:div": 5,
+        "tag:gap": 3,
+        "tag:hi": 424,
+        "tag:lb": 1101,
+        "tag:margin": 13,
+        "tag:note": 5,
+        "tag:pb": 7,
+        "tag:ptr": 1,
+        "tag:rdg": 398,
+        "tag:w": 1946,
+        "text_nodes": 4584,
+        "unnumbered_layout_markers": 5,
+        "w_reading:corr": 297,
+        "w_reading:main-corr": 198,
+        "w_reading:outside_rdg": 1451,
+        "w_records": 1946,
+        "w_scope:transcription": 1946,
+        "w_with_combining_dot_below": 3
+      },
+      "key": "b025_mal",
+      "node": 833597,
+      "source_bytes": [
+        12375112,
+        12503962
+      ],
+      "source_fragment_sha256": "9269ab86fecbfece0dc7f08a8cbfd175af05045118761c7b3c4d68dada808500",
+      "source_id": "B-B25K0V0-25-MAL",
+      "source_number": "25",
+      "source_title": "Μαλαχίαϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B26K0V0-26-PS"
+        ],
+        [
+          "n",
+          "26"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ψαλμοί"
+        ]
+      ],
+      "counts": {
+        "ab_records": 2532,
+        "element_nodes": 66105,
+        "empty_w_records": 588,
+        "tag:ab": 2532,
+        "tag:app": 1450,
+        "tag:cb": 324,
+        "tag:div": 152,
+        "tag:gap": 9,
+        "tag:hi": 4607,
+        "tag:lb": 15581,
+        "tag:margin": 427,
+        "tag:note": 200,
+        "tag:pb": 162,
+        "tag:ptr": 37,
+        "tag:rdg": 3042,
+        "tag:supplied": 7,
+        "tag:w": 37575,
+        "text_nodes": 84779,
+        "unnumbered_layout_markers": 14,
+        "w_reading:corr": 2480,
+        "w_reading:main-corr": 2114,
+        "w_reading:outside_rdg": 32981,
+        "w_records": 37575,
+        "w_scope:paratext": 54,
+        "w_scope:transcription": 37521,
+        "w_with_combining_dot_below": 12,
+        "w_with_nested_w": 27
+      },
+      "key": "b026_ps",
+      "node": 842333,
+      "source_bytes": [
+        12503964,
+        14619806
+      ],
+      "source_fragment_sha256": "9ac7fda9e90eea1bbee11daa45ce65fb468d767895a61cc2db99a6caaae5e7b8",
+      "source_id": "B-B26K0V0-26-PS",
+      "source_number": "26",
+      "source_title": "Ψαλμοί"
+    },
+    {
+      "attributes": [
+        [
+          "type",
+          "book"
+        ],
+        [
+          "id",
+          "B-B27K1V1-27-PROV"
+        ],
+        [
+          "n",
+          "27"
+        ],
+        [
+          "title",
+          "Παροιμίαι"
+        ]
+      ],
+      "counts": {
+        "ab_records": 893,
+        "element_nodes": 22510,
+        "empty_w_records": 120,
+        "tag:ab": 893,
+        "tag:app": 419,
+        "tag:cb": 116,
+        "tag:div": 35,
+        "tag:gap": 5,
+        "tag:hi": 642,
+        "tag:lb": 5536,
+        "tag:margin": 147,
+        "tag:note": 25,
+        "tag:pb": 58,
+        "tag:ptr": 15,
+        "tag:rdg": 893,
+        "tag:supplied": 2,
+        "tag:w": 13724,
+        "text_nodes": 30859,
+        "unnumbered_layout_markers": 10,
+        "w_reading:corr": 750,
+        "w_reading:main-corr": 497,
+        "w_reading:outside_rdg": 12477,
+        "w_records": 13724,
+        "w_scope:transcription": 13724,
+        "w_with_combining_dot_below": 6,
+        "w_with_nested_w": 3
+      },
+      "key": "b027_prov",
+      "node": 993218,
+      "source_bytes": [
+        14619808,
+        15354113
+      ],
+      "source_fragment_sha256": "6a4731b294f845a841cb92dc9a6e7a737b2747fb20c853161381923245d41bfe",
+      "source_id": "B-B27K1V1-27-PROV",
+      "source_number": "27",
+      "source_title": "Παροιμίαι"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B28K1V1-28-ECCL"
+        ],
+        [
+          "n",
+          "28"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἐκκληϲιαϲτήϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 222,
+        "element_nodes": 8807,
+        "empty_w_records": 67,
+        "tag:ab": 222,
+        "tag:app": 175,
+        "tag:cb": 42,
+        "tag:div": 13,
+        "tag:hi": 392,
+        "tag:lb": 1978,
+        "tag:margin": 37,
+        "tag:note": 16,
+        "tag:pb": 21,
+        "tag:ptr": 2,
+        "tag:rdg": 360,
+        "tag:w": 5549,
+        "text_nodes": 12797,
+        "unnumbered_layout_markers": 6,
+        "w_reading:corr": 275,
+        "w_reading:main-corr": 215,
+        "w_reading:outside_rdg": 5059,
+        "w_records": 5549,
+        "w_scope:transcription": 5549,
+        "w_with_combining_dot_below": 1,
+        "w_with_nested_w": 1
+      },
+      "key": "b028_eccl",
+      "node": 1046587,
+      "source_bytes": [
+        15354113,
+        15635192
+      ],
+      "source_fragment_sha256": "cf0f352897d4afb097ecc2d161efb957df07789b69d849cc23aeda5bea52a3f5",
+      "source_id": "B-B28K1V1-28-ECCL",
+      "source_number": "28",
+      "source_title": "Ἐκκληϲιαϲτήϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B29K0V0-29-CANT"
+        ],
+        [
+          "n",
+          "29"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἄϲμα"
+        ]
+      ],
+      "counts": {
+        "ab_records": 118,
+        "element_nodes": 4614,
+        "empty_w_records": 21,
+        "tag:ab": 118,
+        "tag:app": 57,
+        "tag:cb": 24,
+        "tag:div": 10,
+        "tag:gap": 1,
+        "tag:hi": 386,
+        "tag:lb": 1121,
+        "tag:margin": 23,
+        "tag:note": 12,
+        "tag:pb": 12,
+        "tag:rdg": 119,
+        "tag:supplied": 2,
+        "tag:w": 2729,
+        "text_nodes": 6249,
+        "unnumbered_layout_markers": 3,
+        "w_reading:corr": 76,
+        "w_reading:main-corr": 64,
+        "w_reading:outside_rdg": 2589,
+        "w_records": 2729,
+        "w_scope:transcription": 2729,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b029_cant",
+      "node": 1068192,
+      "source_bytes": [
+        15635196,
+        15781046
+      ],
+      "source_fragment_sha256": "3488a48561a0452883b977a6298b663e2408ec96d86d4a5aa9eb5d2655f468ae",
+      "source_id": "B-B29K0V0-29-CANT",
+      "source_number": "29",
+      "source_title": "Ἄϲμα"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B30K1V1-30-WIS"
+        ],
+        [
+          "n",
+          "30"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Σοφία Σαλoμῶντοϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 435,
+        "element_nodes": 15056,
+        "empty_w_records": 93,
+        "tag:ab": 435,
+        "tag:app": 484,
+        "tag:cb": 72,
+        "tag:div": 20,
+        "tag:gap": 1,
+        "tag:hi": 492,
+        "tag:lb": 3429,
+        "tag:margin": 40,
+        "tag:note": 20,
+        "tag:pb": 36,
+        "tag:rdg": 1017,
+        "tag:w": 9010,
+        "text_nodes": 20025,
+        "unnumbered_layout_markers": 7,
+        "w_reading:corr": 648,
+        "w_reading:main-corr": 574,
+        "w_reading:outside_rdg": 7788,
+        "w_records": 9010,
+        "w_scope:transcription": 9010,
+        "w_with_combining_dot_below": 6
+      },
+      "key": "b030_wis",
+      "node": 1079056,
+      "source_bytes": [
+        15781048,
+        16258329
+      ],
+      "source_fragment_sha256": "17ee8bc2f56de9be09a3db4092f123205fdf90e86592bf77afaf7506952a19fc",
+      "source_id": "B-B30K1V1-30-WIS",
+      "source_number": "30",
+      "source_title": "Σοφία Σαλoμῶντοϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B31K0V0-31-SIR"
+        ],
+        [
+          "n",
+          "31"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Σοφία Σειράχ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1404,
+        "element_nodes": 42215,
+        "empty_w_records": 247,
+        "tag:ab": 1404,
+        "tag:app": 943,
+        "tag:cb": 202,
+        "tag:div": 56,
+        "tag:gap": 5,
+        "tag:hi": 1560,
+        "tag:lb": 9595,
+        "tag:margin": 341,
+        "tag:note": 48,
+        "tag:pb": 101,
+        "tag:ptr": 16,
+        "tag:rdg": 1979,
+        "tag:supplied": 16,
+        "tag:w": 25949,
+        "text_nodes": 57851,
+        "unnumbered_layout_markers": 33,
+        "w_reading:corr": 1517,
+        "w_reading:main-corr": 1155,
+        "w_reading:outside_rdg": 23277,
+        "w_records": 25949,
+        "w_scope:transcription": 25949,
+        "w_with_combining_dot_below": 8,
+        "w_with_nested_w": 5
+      },
+      "key": "b031_sir",
+      "node": 1114138,
+      "source_bytes": [
+        16258333,
+        17567766
+      ],
+      "source_fragment_sha256": "8fddcc5866503d5007abf70d838ea4a4a4a1c2aa978c66146dea2035e272cc9c",
+      "source_id": "B-B31K0V0-31-SIR",
+      "source_number": "31",
+      "source_title": "Σοφία Σειράχ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B32K1V1-32-JOB"
+        ],
+        [
+          "n",
+          "32"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰώβ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1069,
+        "element_nodes": 25376,
+        "empty_w_records": 249,
+        "tag:ab": 1069,
+        "tag:app": 618,
+        "tag:cb": 116,
+        "tag:div": 43,
+        "tag:gap": 3,
+        "tag:hi": 782,
+        "tag:lb": 5540,
+        "tag:margin": 112,
+        "tag:note": 26,
+        "tag:pb": 58,
+        "tag:ptr": 23,
+        "tag:rdg": 1395,
+        "tag:w": 15591,
+        "text_nodes": 34151,
+        "unnumbered_layout_markers": 14,
+        "w_reading:corr": 1191,
+        "w_reading:main-corr": 693,
+        "w_reading:outside_rdg": 13707,
+        "w_records": 15591,
+        "w_scope:transcription": 15591,
+        "w_with_combining_dot_below": 11,
+        "w_with_nested_w": 1
+      },
+      "key": "b032_job",
+      "node": 1214205,
+      "source_bytes": [
+        17567768,
+        18364224
+      ],
+      "source_fragment_sha256": "4ee605e9b704f270ac534a8dd96993d0a0544caaa38d0edff3ea7115b59ffffb",
+      "source_id": "B-B32K1V1-32-JOB",
+      "source_number": "32",
+      "source_title": "Ἰώβ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B33K0V0-33-MATT"
+        ],
+        [
+          "n",
+          "33"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Κατὰ Μαθθαῖον"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1069,
+        "element_nodes": 44700,
+        "empty_w_records": 241,
+        "tag:ab": 1069,
+        "tag:app": 896,
+        "tag:cb": 280,
+        "tag:div": 30,
+        "tag:gap": 24,
+        "tag:hi": 5442,
+        "tag:lb": 13686,
+        "tag:margin": 585,
+        "tag:note": 379,
+        "tag:pb": 70,
+        "tag:ptr": 21,
+        "tag:rdg": 1924,
+        "tag:w": 20294,
+        "text_nodes": 51530,
+        "unnumbered_layout_markers": 338,
+        "w_reading:corr": 1404,
+        "w_reading:main-corr": 1051,
+        "w_reading:outside_rdg": 17839,
+        "w_records": 20294,
+        "w_scope:paratext": 52,
+        "w_scope:transcription": 20242,
+        "w_with_combining_dot_below": 26,
+        "w_with_nested_w": 46
+      },
+      "key": "b033_matt",
+      "node": 1273733,
+      "source_bytes": [
+        18364228,
+        19832822
+      ],
+      "source_fragment_sha256": "ac5ba0c6b8679870cf68adcee79949778e9f42d81174474e3ad7a927cfb68dcd",
+      "source_id": "B-B33K0V0-33-MATT",
+      "source_number": "33",
+      "source_title": "Κατὰ Μαθθαῖον"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B34K0V0-34-MARK"
+        ],
+        [
+          "n",
+          "34"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Κατὰ Μάρκον"
+        ]
+      ],
+      "counts": {
+        "ab_records": 662,
+        "element_nodes": 26753,
+        "empty_w_records": 127,
+        "tag:ab": 662,
+        "tag:app": 422,
+        "tag:cb": 172,
+        "tag:div": 18,
+        "tag:gap": 13,
+        "tag:hi": 3279,
+        "tag:lb": 8407,
+        "tag:margin": 297,
+        "tag:note": 248,
+        "tag:pb": 43,
+        "tag:ptr": 18,
+        "tag:rdg": 901,
+        "tag:w": 12273,
+        "text_nodes": 31289,
+        "unnumbered_layout_markers": 237,
+        "w_reading:corr": 697,
+        "w_reading:main-corr": 480,
+        "w_reading:outside_rdg": 11096,
+        "w_records": 12273,
+        "w_scope:paratext": 6,
+        "w_scope:transcription": 12267,
+        "w_with_combining_dot_below": 4,
+        "w_with_nested_w": 2
+      },
+      "key": "b034_mark",
+      "node": 1369963,
+      "source_bytes": [
+        19832822,
+        20716281
+      ],
+      "source_fragment_sha256": "fb6f5f937e1428d021d7ba5790c6d76ef7ca32a693508211b66856e4f9d71e4c",
+      "source_id": "B-B34K0V0-34-MARK",
+      "source_number": "34",
+      "source_title": "Κατὰ Μάρκον"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B35K0V0-35-LUKE"
+        ],
+        [
+          "n",
+          "35"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Κατὰ Λουκᾶν"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1151,
+        "element_nodes": 45878,
+        "empty_w_records": 366,
+        "tag:ab": 1151,
+        "tag:app": 960,
+        "tag:cb": 300,
+        "tag:div": 26,
+        "tag:gap": 92,
+        "tag:hi": 4962,
+        "tag:lb": 14469,
+        "tag:margin": 224,
+        "tag:note": 147,
+        "tag:pb": 74,
+        "tag:ptr": 14,
+        "tag:rdg": 2084,
+        "tag:w": 21375,
+        "text_nodes": 53539,
+        "unnumbered_layout_markers": 115,
+        "w_reading:corr": 1538,
+        "w_reading:main-corr": 1124,
+        "w_reading:outside_rdg": 18713,
+        "w_records": 21375,
+        "w_scope:paratext": 5,
+        "w_scope:transcription": 21370,
+        "w_with_combining_dot_below": 29,
+        "w_with_nested_w": 8
+      },
+      "key": "b035_luke",
+      "node": 1428006,
+      "source_bytes": [
+        20716283,
+        22240654
+      ],
+      "source_fragment_sha256": "84f071334c9a34493c0be46a68138d444a7d9f5023d05be2fbdcb7bd41b67b63",
+      "source_id": "B-B35K0V0-35-LUKE",
+      "source_number": "35",
+      "source_title": "Κατὰ Λουκᾶν"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B36K0V0-36-JOHN"
+        ],
+        [
+          "n",
+          "36"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Κατὰ Ἰωάννην"
+        ]
+      ],
+      "counts": {
+        "ab_records": 867,
+        "element_nodes": 39338,
+        "empty_w_records": 279,
+        "tag:ab": 867,
+        "tag:app": 977,
+        "tag:cb": 216,
+        "tag:div": 23,
+        "tag:gap": 11,
+        "tag:hi": 4409,
+        "tag:lb": 10595,
+        "tag:margin": 342,
+        "tag:note": 264,
+        "tag:pb": 56,
+        "tag:ptr": 29,
+        "tag:rdg": 2067,
+        "tag:supplied": 1,
+        "tag:w": 19481,
+        "text_nodes": 46704,
+        "unnumbered_layout_markers": 251,
+        "w_reading:corr": 1604,
+        "w_reading:main-corr": 1132,
+        "w_reading:outside_rdg": 16745,
+        "w_records": 19481,
+        "w_scope:paratext": 5,
+        "w_scope:transcription": 19476,
+        "w_with_combining_dot_below": 2,
+        "w_with_nested_w": 8
+      },
+      "key": "b036_john",
+      "node": 1527425,
+      "source_bytes": [
+        22240696,
+        23460100
+      ],
+      "source_fragment_sha256": "fd6089d176779374b720a7577738d535fda25025896fbec42daf1933bf50b76b",
+      "source_id": "B-B36K0V0-36-JOHN",
+      "source_number": "36",
+      "source_title": "Κατὰ Ἰωάννην"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B37K1V1-37-ROM"
+        ],
+        [
+          "n",
+          "37"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Προϲ Ρωμαίουϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 432,
+        "element_nodes": 16121,
+        "empty_w_records": 66,
+        "tag:ab": 432,
+        "tag:app": 137,
+        "tag:cb": 108,
+        "tag:div": 17,
+        "tag:gap": 6,
+        "tag:hi": 1658,
+        "tag:lb": 5109,
+        "tag:margin": 107,
+        "tag:note": 22,
+        "tag:pb": 27,
+        "tag:ptr": 6,
+        "tag:rdg": 287,
+        "tag:w": 8205,
+        "text_nodes": 20526,
+        "unnumbered_layout_markers": 7,
+        "w_reading:corr": 294,
+        "w_reading:main-corr": 167,
+        "w_reading:outside_rdg": 7744,
+        "w_records": 8205,
+        "w_scope:transcription": 8205,
+        "w_with_combining_dot_below": 11,
+        "w_with_nested_w": 24
+      },
+      "key": "b037_rom",
+      "node": 1613467,
+      "source_bytes": [
+        23460100,
+        23993732
+      ],
+      "source_fragment_sha256": "74aad2b27d49be24f6e02962312c16ac8d829cb5dc030d2ac774699e2fc29eb8",
+      "source_id": "B-B37K1V1-37-ROM",
+      "source_number": "37",
+      "source_title": "Προϲ Ρωμαίουϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B38K1V1-38-1COR"
+        ],
+        [
+          "n",
+          "38"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Προϲ Κορινθίουϲ Α"
+        ]
+      ],
+      "counts": {
+        "ab_records": 437,
+        "element_nodes": 15056,
+        "empty_w_records": 92,
+        "tag:ab": 437,
+        "tag:app": 192,
+        "tag:cb": 104,
+        "tag:div": 17,
+        "tag:gap": 4,
+        "tag:hi": 1572,
+        "tag:lb": 4940,
+        "tag:margin": 63,
+        "tag:note": 17,
+        "tag:pb": 26,
+        "tag:ptr": 9,
+        "tag:rdg": 395,
+        "tag:w": 7280,
+        "text_nodes": 18397,
+        "unnumbered_layout_markers": 18,
+        "w_reading:corr": 338,
+        "w_reading:main-corr": 248,
+        "w_reading:outside_rdg": 6694,
+        "w_records": 7280,
+        "w_scope:transcription": 7280,
+        "w_with_combining_dot_below": 2,
+        "w_with_nested_w": 3
+      },
+      "key": "b038_1cor",
+      "node": 1650115,
+      "source_bytes": [
+        23993734,
+        24499770
+      ],
+      "source_fragment_sha256": "c965d648c522016e775d6430646ec2f32966edf02f8ea5a8ac80e074207f37c8",
+      "source_id": "B-B38K1V1-38-1COR",
+      "source_number": "38",
+      "source_title": "Προϲ Κορινθίουϲ Α"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B39K1V1-39-2COR"
+        ],
+        [
+          "n",
+          "39"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Προϲ Κορινθίουϲ Β"
+        ]
+      ],
+      "counts": {
+        "ab_records": 256,
+        "element_nodes": 10052,
+        "empty_w_records": 61,
+        "tag:ab": 256,
+        "tag:app": 130,
+        "tag:cb": 72,
+        "tag:div": 14,
+        "tag:gap": 1,
+        "tag:hi": 1135,
+        "tag:lb": 3384,
+        "tag:margin": 20,
+        "tag:note": 11,
+        "tag:pb": 18,
+        "tag:ptr": 1,
+        "tag:rdg": 271,
+        "tag:w": 4739,
+        "text_nodes": 12154,
+        "unnumbered_layout_markers": 10,
+        "w_reading:corr": 179,
+        "w_reading:main-corr": 153,
+        "w_reading:outside_rdg": 4407,
+        "w_records": 4739,
+        "w_scope:transcription": 4739,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b039_2cor",
+      "node": 1683568,
+      "source_bytes": [
+        24499770,
+        24840354
+      ],
+      "source_fragment_sha256": "23cc3906a8019e38ab76de74a3305b92c49e1e804d27c05b4f0f28ef41d69d43",
+      "source_id": "B-B39K1V1-39-2COR",
+      "source_number": "39",
+      "source_title": "Προϲ Κορινθίουϲ Β"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B40K1V1-40-GAL"
+        ],
+        [
+          "n",
+          "40"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Γαλατάϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 149,
+        "element_nodes": 4886,
+        "empty_w_records": 21,
+        "tag:ab": 149,
+        "tag:app": 52,
+        "tag:cb": 34,
+        "tag:div": 7,
+        "tag:gap": 5,
+        "tag:hi": 553,
+        "tag:lb": 1630,
+        "tag:margin": 16,
+        "tag:note": 7,
+        "tag:pb": 8,
+        "tag:ptr": 1,
+        "tag:rdg": 107,
+        "tag:w": 2317,
+        "text_nodes": 5943,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 79,
+        "w_reading:main-corr": 60,
+        "w_reading:outside_rdg": 2178,
+        "w_records": 2317,
+        "w_scope:transcription": 2317
+      },
+      "key": "b040_gal",
+      "node": 1705775,
+      "source_bytes": [
+        24840356,
+        25006203
+      ],
+      "source_fragment_sha256": "1b2f8182a88dc01f1a65fbaadffec40464226886e9a208858554bbfbac32c2c1",
+      "source_id": "B-B40K1V1-40-GAL",
+      "source_number": "40",
+      "source_title": "Πρὸϲ Γαλατάϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B41K1V1-41-EPH"
+        ],
+        [
+          "n",
+          "41"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Εφεϲίουϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 155,
+        "element_nodes": 5461,
+        "empty_w_records": 41,
+        "tag:ab": 155,
+        "tag:app": 76,
+        "tag:cb": 38,
+        "tag:div": 7,
+        "tag:hi": 647,
+        "tag:lb": 1746,
+        "tag:margin": 23,
+        "tag:note": 7,
+        "tag:pb": 10,
+        "tag:ptr": 4,
+        "tag:rdg": 160,
+        "tag:w": 2588,
+        "text_nodes": 6563,
+        "unnumbered_layout_markers": 6,
+        "w_reading:corr": 153,
+        "w_reading:main-corr": 107,
+        "w_reading:outside_rdg": 2328,
+        "w_records": 2588,
+        "w_scope:transcription": 2588,
+        "w_with_combining_dot_below": 6
+      },
+      "key": "b041_eph",
+      "node": 1716604,
+      "source_bytes": [
+        25006203,
+        25188504
+      ],
+      "source_fragment_sha256": "04bcf6b898f19cd122a4ad12f80dbe2bd7ddad4b48708c21a8c28b026b222347",
+      "source_id": "B-B41K1V1-41-EPH",
+      "source_number": "41",
+      "source_title": "Πρὸϲ Εφεϲίουϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B42K1V1-42-PHIL"
+        ],
+        [
+          "n",
+          "42"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Φιλιππηϲίουϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 104,
+        "element_nodes": 3668,
+        "empty_w_records": 34,
+        "tag:ab": 104,
+        "tag:app": 61,
+        "tag:cb": 26,
+        "tag:div": 5,
+        "tag:gap": 2,
+        "tag:hi": 413,
+        "tag:lb": 1174,
+        "tag:margin": 10,
+        "tag:note": 5,
+        "tag:pb": 6,
+        "tag:ptr": 1,
+        "tag:rdg": 126,
+        "tag:w": 1735,
+        "text_nodes": 4357,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 84,
+        "w_reading:main-corr": 70,
+        "w_reading:outside_rdg": 1581,
+        "w_records": 1735,
+        "w_scope:transcription": 1735,
+        "w_with_combining_dot_below": 1
+      },
+      "key": "b042_phil",
+      "node": 1728629,
+      "source_bytes": [
+        25188508,
+        25310934
+      ],
+      "source_fragment_sha256": "77184cb7f1e77d54598cf9e65eb16b692e252733cd14970809638e47091307c6",
+      "source_id": "B-B42K1V1-42-PHIL",
+      "source_number": "42",
+      "source_title": "Πρὸϲ Φιλιππηϲίουϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B43K1V1-43-COL"
+        ],
+        [
+          "n",
+          "43"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Κολοϲϲαεῖϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 95,
+        "element_nodes": 3732,
+        "empty_w_records": 36,
+        "tag:ab": 95,
+        "tag:app": 80,
+        "tag:cb": 26,
+        "tag:div": 5,
+        "tag:gap": 5,
+        "tag:hi": 413,
+        "tag:lb": 1184,
+        "tag:margin": 14,
+        "tag:note": 8,
+        "tag:pb": 7,
+        "tag:ptr": 1,
+        "tag:rdg": 169,
+        "tag:w": 1725,
+        "text_nodes": 4351,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 120,
+        "w_reading:main-corr": 83,
+        "w_reading:outside_rdg": 1522,
+        "w_records": 1725,
+        "w_scope:transcription": 1725,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b043_col",
+      "node": 1736655,
+      "source_bytes": [
+        25310938,
+        25435532
+      ],
+      "source_fragment_sha256": "e0318ae905930e742e54252608acdb923147ddf4437a7790cf2e9d6515e6de4c",
+      "source_id": "B-B43K1V1-43-COL",
+      "source_number": "43",
+      "source_title": "Πρὸϲ Κολοϲϲαεῖϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B44K1V1-44-1THESS"
+        ],
+        [
+          "n",
+          "44"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Θεϲϲαλονικεῖϲ Α'"
+        ]
+      ],
+      "counts": {
+        "ab_records": 89,
+        "element_nodes": 3355,
+        "empty_w_records": 23,
+        "tag:ab": 89,
+        "tag:app": 42,
+        "tag:cb": 24,
+        "tag:div": 6,
+        "tag:hi": 398,
+        "tag:lb": 1103,
+        "tag:margin": 7,
+        "tag:note": 3,
+        "tag:pb": 6,
+        "tag:rdg": 86,
+        "tag:w": 1591,
+        "text_nodes": 4039,
+        "unnumbered_layout_markers": 3,
+        "w_reading:corr": 50,
+        "w_reading:main-corr": 69,
+        "w_reading:outside_rdg": 1472,
+        "w_records": 1591,
+        "w_scope:transcription": 1591
+      },
+      "key": "b044_1thess",
+      "node": 1744739,
+      "source_bytes": [
+        25435536,
+        25548617
+      ],
+      "source_fragment_sha256": "de6ee06f42cc42b25cd18a2d1837efb00b4fcafc8334f0dc738d62521b16f983",
+      "source_id": "B-B44K1V1-44-1THESS",
+      "source_number": "44",
+      "source_title": "Πρὸϲ Θεϲϲαλονικεῖϲ Α'"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B45K1V1-45-2THESS"
+        ],
+        [
+          "n",
+          "45"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Θεϲϲαλονικεῖϲ Β'"
+        ]
+      ],
+      "counts": {
+        "ab_records": 47,
+        "element_nodes": 1859,
+        "empty_w_records": 15,
+        "tag:ab": 47,
+        "tag:app": 25,
+        "tag:cb": 14,
+        "tag:div": 4,
+        "tag:gap": 1,
+        "tag:hi": 236,
+        "tag:lb": 588,
+        "tag:margin": 9,
+        "tag:note": 3,
+        "tag:pb": 3,
+        "tag:rdg": 53,
+        "tag:w": 876,
+        "text_nodes": 2233,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 41,
+        "w_reading:main-corr": 31,
+        "w_reading:outside_rdg": 804,
+        "w_records": 876,
+        "w_scope:transcription": 876
+      },
+      "key": "b045_2thess",
+      "node": 1752134,
+      "source_bytes": [
+        25548621,
+        25610442
+      ],
+      "source_fragment_sha256": "f69b0c99920539578c9c23d9b55a924b0fe405cb780eb878578cc56cee213607",
+      "source_id": "B-B45K1V1-45-2THESS",
+      "source_number": "45",
+      "source_title": "Πρὸϲ Θεϲϲαλονικεῖϲ Β'"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B46K1V1-46-HEB"
+        ],
+        [
+          "n",
+          "46"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Ἑβραίουϲ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 303,
+        "element_nodes": 11268,
+        "empty_w_records": 52,
+        "tag:ab": 303,
+        "tag:app": 134,
+        "tag:cb": 82,
+        "tag:div": 14,
+        "tag:gap": 3,
+        "tag:hi": 1235,
+        "tag:lb": 3895,
+        "tag:margin": 29,
+        "tag:note": 12,
+        "tag:pb": 21,
+        "tag:ptr": 4,
+        "tag:rdg": 285,
+        "tag:w": 5251,
+        "text_nodes": 13664,
+        "unnumbered_layout_markers": 5,
+        "w_reading:corr": 219,
+        "w_reading:main-corr": 159,
+        "w_reading:outside_rdg": 4873,
+        "w_records": 5251,
+        "w_scope:transcription": 5251,
+        "w_with_combining_dot_below": 5
+      },
+      "key": "b046_heb",
+      "node": 1756227,
+      "source_bytes": [
+        25610446,
+        26000607
+      ],
+      "source_fragment_sha256": "b16fb569a62cb8cd7989f49cdb7066ab8c11491ce9d61bc29897d98a3a8f392b",
+      "source_id": "B-B46K1V1-46-HEB",
+      "source_number": "46",
+      "source_title": "Πρὸϲ Ἑβραίουϲ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B47K1V1-47-1TIM"
+        ],
+        [
+          "n",
+          "47"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Τιμόθεον Α'"
+        ]
+      ],
+      "counts": {
+        "ab_records": 113,
+        "element_nodes": 3771,
+        "empty_w_records": 21,
+        "tag:ab": 113,
+        "tag:app": 42,
+        "tag:cb": 28,
+        "tag:div": 7,
+        "tag:gap": 5,
+        "tag:hi": 431,
+        "tag:lb": 1334,
+        "tag:margin": 13,
+        "tag:note": 6,
+        "tag:pb": 7,
+        "tag:ptr": 1,
+        "tag:rdg": 86,
+        "tag:supplied": 1,
+        "tag:w": 1697,
+        "text_nodes": 4489,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 56,
+        "w_reading:main-corr": 48,
+        "w_reading:outside_rdg": 1593,
+        "w_records": 1697,
+        "w_scope:transcription": 1697,
+        "w_with_combining_dot_below": 4
+      },
+      "key": "b047_1tim",
+      "node": 1781160,
+      "source_bytes": [
+        26000614,
+        26132897
+      ],
+      "source_fragment_sha256": "3c998ec12f06df80bf4cda9d55c898f72a8b2624b5427b76596f9fc57e1afd84",
+      "source_id": "B-B47K1V1-47-1TIM",
+      "source_number": "47",
+      "source_title": "Πρὸϲ Τιμόθεον Α'"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B48K1V1-48-2TIM"
+        ],
+        [
+          "n",
+          "48"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Τιμόθεον Β'"
+        ]
+      ],
+      "counts": {
+        "ab_records": 83,
+        "element_nodes": 2863,
+        "empty_w_records": 13,
+        "tag:ab": 83,
+        "tag:app": 34,
+        "tag:cb": 22,
+        "tag:div": 5,
+        "tag:hi": 336,
+        "tag:lb": 972,
+        "tag:margin": 11,
+        "tag:note": 4,
+        "tag:pb": 6,
+        "tag:rdg": 71,
+        "tag:w": 1319,
+        "text_nodes": 3436,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 47,
+        "w_reading:main-corr": 40,
+        "w_reading:outside_rdg": 1232,
+        "w_records": 1319,
+        "w_scope:transcription": 1319
+      },
+      "key": "b048_2tim",
+      "node": 1789421,
+      "source_bytes": [
+        26132901,
+        26231180
+      ],
+      "source_fragment_sha256": "9bc7054a6190d64fad6be33c8fbe6d1fdf84da07ace5ea32636a9e075688f203",
+      "source_id": "B-B48K1V1-48-2TIM",
+      "source_number": "48",
+      "source_title": "Πρὸϲ Τιμόθεον Β'"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B49K1V1-49-TITUS"
+        ],
+        [
+          "n",
+          "49"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Τίτον"
+        ]
+      ],
+      "counts": {
+        "ab_records": 46,
+        "element_nodes": 1614,
+        "empty_w_records": 10,
+        "tag:ab": 46,
+        "tag:app": 27,
+        "tag:cb": 12,
+        "tag:div": 4,
+        "tag:gap": 2,
+        "tag:hi": 183,
+        "tag:lb": 558,
+        "tag:margin": 7,
+        "tag:note": 2,
+        "tag:pb": 2,
+        "tag:rdg": 56,
+        "tag:w": 715,
+        "text_nodes": 1886,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 34,
+        "w_reading:main-corr": 31,
+        "w_reading:outside_rdg": 650,
+        "w_records": 715,
+        "w_scope:transcription": 715
+      },
+      "key": "b049_titus",
+      "node": 1795721,
+      "source_bytes": [
+        26231186,
+        26287468
+      ],
+      "source_fragment_sha256": "c772a8af944f514a98af8dd766b91e4ef705a2d096853cc60ff283efc330963d",
+      "source_id": "B-B49K1V1-49-TITUS",
+      "source_number": "49",
+      "source_title": "Πρὸϲ Τίτον"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B50K1V1-50-PHLM"
+        ],
+        [
+          "n",
+          "50"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πρὸϲ Φιλήμονα"
+        ]
+      ],
+      "counts": {
+        "ab_records": 25,
+        "element_nodes": 799,
+        "empty_w_records": 5,
+        "tag:ab": 25,
+        "tag:app": 12,
+        "tag:cb": 6,
+        "tag:div": 2,
+        "tag:gap": 1,
+        "tag:hi": 79,
+        "tag:lb": 244,
+        "tag:margin": 7,
+        "tag:note": 5,
+        "tag:pb": 5,
+        "tag:rdg": 26,
+        "tag:w": 387,
+        "text_nodes": 973,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 16,
+        "w_reading:main-corr": 11,
+        "w_reading:outside_rdg": 360,
+        "w_records": 387,
+        "w_scope:transcription": 387,
+        "w_with_combining_dot_below": 1
+      },
+      "key": "b050_phlm",
+      "node": 1799222,
+      "source_bytes": [
+        26287470,
+        26313900
+      ],
+      "source_fragment_sha256": "ae67e7a47ee8fe7a15eefa4ab965b69e76897302c9d84919783657a2fae144f1",
+      "source_id": "B-B50K1V1-50-PHLM",
+      "source_number": "50",
+      "source_title": "Πρὸϲ Φιλήμονα"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B51K1V1-51-ACTS"
+        ],
+        [
+          "n",
+          "51"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πράξειϲ Ἀποϲτόλων"
+        ]
+      ],
+      "counts": {
+        "ab_records": 1002,
+        "element_nodes": 41559,
+        "empty_w_records": 188,
+        "tag:ab": 1002,
+        "tag:app": 439,
+        "tag:cb": 296,
+        "tag:div": 29,
+        "tag:gap": 16,
+        "tag:hi": 4542,
+        "tag:lb": 14050,
+        "tag:margin": 379,
+        "tag:note": 108,
+        "tag:pb": 74,
+        "tag:ptr": 8,
+        "tag:rdg": 922,
+        "tag:supplied": 1,
+        "tag:w": 19693,
+        "text_nodes": 50648,
+        "unnumbered_layout_markers": 12,
+        "w_containing_apparatus": 1,
+        "w_reading:corr": 613,
+        "w_reading:main-corr": 507,
+        "w_reading:outside_rdg": 18573,
+        "w_records": 19693,
+        "w_scope:transcription": 19693,
+        "w_with_combining_dot_below": 13,
+        "w_with_nested_w": 103
+      },
+      "key": "b051_acts",
+      "node": 1800995,
+      "source_bytes": [
+        26313902,
+        27733804
+      ],
+      "source_fragment_sha256": "1b40d183288ef1d0b0e986f6999f915eb69ee3f92544cb4a45820d31f3d5c492",
+      "source_id": "B-B51K1V1-51-ACTS",
+      "source_number": "51",
+      "source_title": "Πράξειϲ Ἀποϲτόλων"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B52K1V1-52-JAS"
+        ],
+        [
+          "n",
+          "52"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰακώβου"
+        ]
+      ],
+      "counts": {
+        "ab_records": 108,
+        "element_nodes": 3829,
+        "empty_w_records": 18,
+        "tag:ab": 108,
+        "tag:app": 39,
+        "tag:cb": 28,
+        "tag:div": 6,
+        "tag:gap": 1,
+        "tag:hi": 380,
+        "tag:lb": 1312,
+        "tag:margin": 12,
+        "tag:note": 3,
+        "tag:pb": 7,
+        "tag:ptr": 2,
+        "tag:rdg": 82,
+        "tag:w": 1849,
+        "text_nodes": 4700,
+        "w_reading:corr": 46,
+        "w_reading:main-corr": 40,
+        "w_reading:outside_rdg": 1763,
+        "w_records": 1849,
+        "w_scope:transcription": 1849
+      },
+      "key": "b052_jas",
+      "node": 1893202,
+      "source_bytes": [
+        27733804,
+        27864964
+      ],
+      "source_fragment_sha256": "7dcf6539828445c498b284ddead226f8ff4d6935db6974c8226d043fc823368b",
+      "source_id": "B-B52K1V1-52-JAS",
+      "source_number": "52",
+      "source_title": "Ἰακώβου"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B53K1V1-53-1PET"
+        ],
+        [
+          "n",
+          "53"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πέτρου α´"
+        ]
+      ],
+      "counts": {
+        "ab_records": 105,
+        "element_nodes": 4149,
+        "empty_w_records": 28,
+        "tag:ab": 105,
+        "tag:app": 89,
+        "tag:cb": 30,
+        "tag:div": 6,
+        "tag:gap": 2,
+        "tag:hi": 491,
+        "tag:lb": 1353,
+        "tag:margin": 22,
+        "tag:note": 7,
+        "tag:pb": 8,
+        "tag:rdg": 183,
+        "tag:w": 1853,
+        "text_nodes": 4738,
+        "unnumbered_layout_markers": 3,
+        "w_reading:corr": 108,
+        "w_reading:main-corr": 100,
+        "w_reading:outside_rdg": 1645,
+        "w_records": 1853,
+        "w_scope:transcription": 1853,
+        "w_with_combining_dot_below": 4,
+        "w_with_nested_w": 4
+      },
+      "key": "b053_1pet",
+      "node": 1901731,
+      "source_bytes": [
+        27864964,
+        28005137
+      ],
+      "source_fragment_sha256": "ac623679eeca76ef84b88e7c273d2b89e804f97b8bbedbf46a130e806194bb4b",
+      "source_id": "B-B53K1V1-53-1PET",
+      "source_number": "53",
+      "source_title": "Πέτρου α´"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B54K1V1-54-2PET"
+        ],
+        [
+          "n",
+          "54"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Πέτρου β´"
+        ]
+      ],
+      "counts": {
+        "ab_records": 61,
+        "element_nodes": 2595,
+        "empty_w_records": 12,
+        "tag:ab": 61,
+        "tag:app": 31,
+        "tag:cb": 20,
+        "tag:div": 4,
+        "tag:hi": 316,
+        "tag:lb": 904,
+        "tag:margin": 17,
+        "tag:note": 3,
+        "tag:pb": 4,
+        "tag:ptr": 2,
+        "tag:rdg": 66,
+        "tag:w": 1167,
+        "text_nodes": 3050,
+        "unnumbered_layout_markers": 4,
+        "w_reading:corr": 55,
+        "w_reading:main-corr": 36,
+        "w_reading:outside_rdg": 1076,
+        "w_records": 1167,
+        "w_scope:transcription": 1167,
+        "w_with_combining_dot_below": 2
+      },
+      "key": "b054_2pet",
+      "node": 1910619,
+      "source_bytes": [
+        28005141,
+        28094878
+      ],
+      "source_fragment_sha256": "35446052a89e7a06b2ad819942ce0363e4f5269a6b937f9f92b7eb6cc2685613",
+      "source_id": "B-B54K1V1-54-2PET",
+      "source_number": "54",
+      "source_title": "Πέτρου β´"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B55K0V0-55-1JOHN"
+        ],
+        [
+          "n",
+          "55"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰωάννου α"
+        ]
+      ],
+      "counts": {
+        "ab_records": 106,
+        "element_nodes": 4457,
+        "empty_w_records": 15,
+        "tag:ab": 106,
+        "tag:app": 36,
+        "tag:cb": 32,
+        "tag:div": 7,
+        "tag:hi": 511,
+        "tag:lb": 1443,
+        "tag:margin": 14,
+        "tag:note": 5,
+        "tag:pb": 8,
+        "tag:ptr": 2,
+        "tag:rdg": 75,
+        "tag:w": 2218,
+        "text_nodes": 5591,
+        "unnumbered_layout_markers": 3,
+        "w_reading:corr": 52,
+        "w_reading:main-corr": 38,
+        "w_reading:outside_rdg": 2128,
+        "w_records": 2218,
+        "w_scope:transcription": 2218
+      },
+      "key": "b055_1john",
+      "node": 1916265,
+      "source_bytes": [
+        28094880,
+        28241987
+      ],
+      "source_fragment_sha256": "c35642225e9486f1e7caf532e29e6c2f07b8089371376ef3408d4c9c5a4d281e",
+      "source_id": "B-B55K0V0-55-1JOHN",
+      "source_number": "55",
+      "source_title": "Ἰωάννου α"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B56K0V0-56-2JOHN"
+        ],
+        [
+          "n",
+          "56"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰωάννου β"
+        ]
+      ],
+      "counts": {
+        "ab_records": 14,
+        "element_nodes": 557,
+        "empty_w_records": 5,
+        "tag:ab": 14,
+        "tag:app": 10,
+        "tag:cb": 4,
+        "tag:div": 3,
+        "tag:hi": 52,
+        "tag:lb": 178,
+        "tag:margin": 5,
+        "tag:note": 2,
+        "tag:pb": 2,
+        "tag:rdg": 20,
+        "tag:w": 267,
+        "text_nodes": 662,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 10,
+        "w_reading:main-corr": 12,
+        "w_reading:outside_rdg": 245,
+        "w_records": 267,
+        "w_scope:transcription": 267
+      },
+      "key": "b056_2john",
+      "node": 1926314,
+      "source_bytes": [
+        28241991,
+        28260508
+      ],
+      "source_fragment_sha256": "5950a0025558fd1702e654b3e389ede3a6f0a1d278be9b00c4621d16528b4e39",
+      "source_id": "B-B56K0V0-56-2JOHN",
+      "source_number": "56",
+      "source_title": "Ἰωάννου β"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B57K0V0-57-3JOHN"
+        ],
+        [
+          "n",
+          "57"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰωάννου γ"
+        ]
+      ],
+      "counts": {
+        "ab_records": 16,
+        "element_nodes": 499,
+        "empty_w_records": 2,
+        "tag:ab": 16,
+        "tag:app": 4,
+        "tag:cb": 4,
+        "tag:div": 3,
+        "tag:hi": 52,
+        "tag:lb": 178,
+        "tag:margin": 5,
+        "tag:note": 2,
+        "tag:rdg": 8,
+        "tag:w": 227,
+        "text_nodes": 594,
+        "unnumbered_layout_markers": 2,
+        "w_reading:corr": 4,
+        "w_reading:main-corr": 4,
+        "w_reading:outside_rdg": 219,
+        "w_records": 227,
+        "w_scope:transcription": 227
+      },
+      "key": "b057_3john",
+      "node": 1927533,
+      "source_bytes": [
+        28260508,
+        28277917
+      ],
+      "source_fragment_sha256": "2cea034178f3b04ff25bb76c8140f03b9409c361ec8fbfc1004bb4b7cc4591f0",
+      "source_id": "B-B57K0V0-57-3JOHN",
+      "source_number": "57",
+      "source_title": "Ἰωάννου γ"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B58K0V0-58-JUDE"
+        ],
+        [
+          "n",
+          "58"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἰούδα"
+        ]
+      ],
+      "counts": {
+        "ab_records": 26,
+        "element_nodes": 1137,
+        "empty_w_records": 3,
+        "tag:ab": 26,
+        "tag:app": 10,
+        "tag:cb": 10,
+        "tag:div": 3,
+        "tag:hi": 139,
+        "tag:lb": 398,
+        "tag:margin": 9,
+        "tag:note": 6,
+        "tag:pb": 3,
+        "tag:rdg": 23,
+        "tag:w": 510,
+        "text_nodes": 1351,
+        "w_reading:corr": 24,
+        "w_reading:main-corr": 17,
+        "w_reading:outside_rdg": 469,
+        "w_records": 510,
+        "w_scope:transcription": 510,
+        "w_with_combining_dot_below": 3
+      },
+      "key": "b058_jude",
+      "node": 1928626,
+      "source_bytes": [
+        28277917,
+        28317700
+      ],
+      "source_fragment_sha256": "ef3b01e76482287c663412ed54d0e5f8f890ab06b8c7eae4dc8697fdb05e3afb",
+      "source_id": "B-B58K0V0-58-JUDE",
+      "source_number": "58",
+      "source_title": "Ἰούδα"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B59K1V1-59-REV"
+        ],
+        [
+          "n",
+          "59"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ἀποκάλυψιϲ Ἰωάννου"
+        ]
+      ],
+      "counts": {
+        "ab_records": 405,
+        "element_nodes": 21145,
+        "empty_w_records": 162,
+        "tag:ab": 405,
+        "tag:app": 434,
+        "tag:cb": 138,
+        "tag:div": 23,
+        "tag:gap": 3,
+        "tag:handShift": 1,
+        "tag:hi": 1992,
+        "tag:lb": 6568,
+        "tag:margin": 85,
+        "tag:note": 30,
+        "tag:pb": 35,
+        "tag:ptr": 20,
+        "tag:rdg": 909,
+        "tag:supplied": 1,
+        "tag:w": 10501,
+        "text_nodes": 25709,
+        "unnumbered_layout_markers": 14,
+        "w_reading:corr": 706,
+        "w_reading:main-corr": 531,
+        "w_reading:outside_rdg": 9264,
+        "w_records": 10501,
+        "w_scope:transcription": 10501,
+        "w_with_combining_dot_below": 12,
+        "w_with_nested_w": 3
+      },
+      "key": "b059_rev",
+      "node": 1931114,
+      "source_bytes": [
+        28317700,
+        29014409
+      ],
+      "source_fragment_sha256": "a6ed2f0ea52da50c8cefa9ec1312001f5c85f15b79b6227687bf829d79e977f5",
+      "source_id": "B-B59K1V1-59-REV",
+      "source_number": "59",
+      "source_title": "Ἀποκάλυψιϲ Ἰωάννου"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B60K1V1-60-BARN"
+        ],
+        [
+          "n",
+          "60"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "βαρναβα επιϲτολη"
+        ]
+      ],
+      "counts": {
+        "ab_records": 194,
+        "element_nodes": 15006,
+        "empty_w_records": 76,
+        "tag:ab": 194,
+        "tag:app": 172,
+        "tag:cb": 110,
+        "tag:div": 22,
+        "tag:gap": 3,
+        "tag:hi": 1725,
+        "tag:lb": 5142,
+        "tag:margin": 44,
+        "tag:note": 14,
+        "tag:pb": 27,
+        "tag:ptr": 10,
+        "tag:rdg": 369,
+        "tag:supplied": 10,
+        "tag:w": 7164,
+        "text_nodes": 18326,
+        "unnumbered_layout_markers": 16,
+        "w_reading:corr": 314,
+        "w_reading:main-corr": 191,
+        "w_reading:outside_rdg": 6659,
+        "w_records": 7164,
+        "w_scope:transcription": 7164,
+        "w_with_combining_dot_below": 18
+      },
+      "key": "b060_barn",
+      "node": 1977969,
+      "source_bytes": [
+        29014411,
+        29520265
+      ],
+      "source_fragment_sha256": "2c1a3ad33ae388c676312215e559b32d424ad0cf5b6ba9c79162916b31ee1667",
+      "source_id": "B-B60K1V1-60-BARN",
+      "source_number": "60",
+      "source_title": "βαρναβα επιϲτολη"
+    },
+    {
+      "attributes": [
+        [
+          "id",
+          "B-B61K1V1-61-HERM"
+        ],
+        [
+          "n",
+          "61"
+        ],
+        [
+          "type",
+          "book"
+        ],
+        [
+          "title",
+          "Ὁ Ποιμήν του Ἑρμά"
+        ]
+      ],
+      "counts": {
+        "ab_records": 248,
+        "element_nodes": 22084,
+        "empty_w_records": 110,
+        "tag:ab": 248,
+        "tag:app": 722,
+        "tag:cb": 144,
+        "tag:div": 42,
+        "tag:gap": 26,
+        "tag:hi": 2062,
+        "tag:lb": 6471,
+        "tag:margin": 54,
+        "tag:note": 31,
+        "tag:pb": 36,
+        "tag:ptr": 11,
+        "tag:rdg": 1551,
+        "tag:supplied": 521,
+        "tag:w": 10165,
+        "text_nodes": 24976,
+        "unnumbered_layout_markers": 11,
+        "w_reading:corr": 1337,
+        "w_reading:main-corr": 1036,
+        "w_reading:outside_rdg": 7792,
+        "w_records": 10165,
+        "w_scope:transcription": 10165,
+        "w_with_combining_dot_below": 299
+      },
+      "key": "b061_herm",
+      "node": 2011301,
+      "source_bytes": [
+        29520265,
+        30239121
+      ],
+      "source_fragment_sha256": "127be161c5153626de29d58f1edec5a717f1408c86f33777bb24fecab34efad7",
+      "source_id": "B-B61K1V1-61-HERM",
+      "source_number": "61",
+      "source_title": "Ὁ Ποιμήν του Ἑρμά"
+    }
+  ],
+  "counts": {
+    "ab_records": 21975,
+    "comment_nodes": 1,
+    "element_nodes": 934670,
+    "empty_w_records": 5906,
+    "tag:TEI": 1,
+    "tag:ab": 21975,
+    "tag:additional": 1,
+    "tag:altIdentifier": 3,
+    "tag:app": 23231,
+    "tag:availability": 1,
+    "tag:body": 1,
+    "tag:cb": 5660,
+    "tag:change": 9,
+    "tag:condition": 1,
+    "tag:country": 4,
+    "tag:date": 2,
+    "tag:decoDesc": 1,
+    "tag:div": 1027,
+    "tag:edition": 1,
+    "tag:editionStmt": 1,
+    "tag:editorialDecl": 1,
+    "tag:encodingDesc": 1,
+    "tag:fileDesc": 1,
+    "tag:g": 45,
+    "tag:gap": 522,
+    "tag:handDesc": 1,
+    "tag:handShift": 2,
+    "tag:hi": 85479,
+    "tag:history": 1,
+    "tag:idno": 8,
+    "tag:layout": 2,
+    "tag:layoutDesc": 1,
+    "tag:lb": 266780,
+    "tag:locus": 1,
+    "tag:margin": 5333,
+    "tag:material": 3,
+    "tag:msContents": 1,
+    "tag:msDesc": 1,
+    "tag:msIdentifier": 1,
+    "tag:msItem": 1,
+    "tag:msName": 1,
+    "tag:name": 11,
+    "tag:note": 2614,
+    "tag:objectDesc": 1,
+    "tag:origDate": 1,
+    "tag:origPlace": 1,
+    "tag:origin": 1,
+    "tag:p": 12,
+    "tag:pb": 1646,
+    "tag:physDesc": 1,
+    "tag:projectDesc": 1,
+    "tag:ptr": 554,
+    "tag:publicationStmt": 1,
+    "tag:publisher": 1,
+    "tag:rdg": 50535,
+    "tag:ref": 1,
+    "tag:repository": 4,
+    "tag:resp": 6,
+    "tag:respStmt": 6,
+    "tag:revisionDesc": 1,
+    "tag:settlement": 4,
+    "tag:sourceDesc": 1,
+    "tag:supplied": 2817,
+    "tag:support": 1,
+    "tag:supportDesc": 1,
+    "tag:surrogates": 1,
+    "tag:teiHeader": 1,
+    "tag:term": 1,
+    "tag:text": 1,
+    "tag:textLang": 1,
+    "tag:title": 3,
+    "tag:titleStmt": 1,
+    "tag:w": 466334,
+    "text_nodes": 1123692,
+    "unnumbered_layout_markers": 1557,
+    "w_containing_apparatus": 3,
+    "w_reading:corr": 38060,
+    "w_reading:main-corr": 27369,
+    "w_reading:outside_rdg": 400905,
+    "w_records": 466334,
+    "w_scope:paratext": 289,
+    "w_scope:transcription": 465156,
+    "w_scope:unidentified_fragment_editorial": 889,
+    "w_with_combining_dot_below": 2000,
+    "w_with_nested_w": 306
+  },
+  "coverage": {
+    "all_ab_elements_indexed": true,
+    "all_meaning_formalized": false,
+    "all_w_elements_indexed": true,
+    "all_xml_character_data_indexed": true,
+    "all_xml_elements_indexed": true,
+    "canonical_reading_selected": false,
+    "kernel_source_projection_proven": false,
+    "unrepresented_books_imply_noncanonical": false
+  },
+  "decoding_policy": {
+    "character_data": "XML 1.0 line-end and entity decoding only",
+    "layout_context": "source S-/E- markers; unnamed markers remain explicitly unnamed",
+    "missing_material": "source gap/supplied/combining-dot markers are preserved; absent unmarked material is not reconstructed",
+    "original_bytes_preserved": true,
+    "unicode_normalization": "none",
+    "unit_definition": "one source ab element, including titles and nonnumeric verse labels",
+    "word_definition": "one source w element, including nested, empty, punctuation and editorial w elements",
+    "xml_descendant_text": "all descendant character data; may concatenate alternative branches; never a selected reading"
+  },
+  "duplicate_xml_ids": [
+    {
+      "first_node": 1800947,
+      "other_node": 1800971,
+      "source_id": "S-86-6r-2-24"
+    },
+    {
+      "first_node": 1800969,
+      "other_node": 1800974,
+      "source_id": "E-86-6r-2-25"
+    }
+  ],
+  "element_counts": {
+    "TEI": 1,
+    "ab": 21975,
+    "additional": 1,
+    "altIdentifier": 3,
+    "app": 23231,
+    "availability": 1,
+    "body": 1,
+    "cb": 5660,
+    "change": 9,
+    "condition": 1,
+    "country": 4,
+    "date": 2,
+    "decoDesc": 1,
+    "div": 1027,
+    "edition": 1,
+    "editionStmt": 1,
+    "editorialDecl": 1,
+    "encodingDesc": 1,
+    "fileDesc": 1,
+    "g": 45,
+    "gap": 522,
+    "handDesc": 1,
+    "handShift": 2,
+    "hi": 85479,
+    "history": 1,
+    "idno": 8,
+    "layout": 2,
+    "layoutDesc": 1,
+    "lb": 266780,
+    "locus": 1,
+    "margin": 5333,
+    "material": 3,
+    "msContents": 1,
+    "msDesc": 1,
+    "msIdentifier": 1,
+    "msItem": 1,
+    "msName": 1,
+    "name": 11,
+    "note": 2614,
+    "objectDesc": 1,
+    "origDate": 1,
+    "origPlace": 1,
+    "origin": 1,
+    "p": 12,
+    "pb": 1646,
+    "physDesc": 1,
+    "projectDesc": 1,
+    "ptr": 554,
+    "publicationStmt": 1,
+    "publisher": 1,
+    "rdg": 50535,
+    "ref": 1,
+    "repository": 4,
+    "resp": 6,
+    "respStmt": 6,
+    "revisionDesc": 1,
+    "settlement": 4,
+    "sourceDesc": 1,
+    "supplied": 2817,
+    "support": 1,
+    "supportDesc": 1,
+    "surrogates": 1,
+    "teiHeader": 1,
+    "term": 1,
+    "text": 1,
+    "textLang": 1,
+    "title": 3,
+    "titleStmt": 1,
+    "w": 466334
+  },
+  "format_version": 1,
+  "note_type_counts": {
+    "ECN": 877,
+    "booktitle": 99,
+    "colophon": 3,
+    "editorial": 206,
+    "folionum": 394,
+    "gloss": 53,
+    "lectionary": 5,
+    "quireSig": 77,
+    "rt": 248,
+    "section": 652
+  },
+  "reading_type_counts": {
+    "corr": 27305,
+    "main-corr": 23230
+  },
+  "record_layer": "external_xml_source_index",
+  "source": {
+    "bytes": 30239153,
+    "edition": "1.05",
+    "edition_date": "2023-01-14",
+    "path": "sources/codex-sinaiticus/itsee-v105-2023.xml",
+    "sha256": "4452ffa4b397f4d97fe2ae871c4322779ea47ebc309d2b26617af765b5e9f9d7"
+  },
+  "total_index_nodes": 2058363,
+  "unresolved_margin_pointers": [
+    {
+      "attributes": [
+        [
+          "type",
+          "appmargin"
+        ],
+        [
+          "n",
+          "AM-AM-B15K40V4-15-JER-1"
+        ]
+      ],
+      "book": "b015_jer",
+      "node": 709873
+    },
+    {
+      "attributes": [
+        [
+          "type",
+          "appmargin"
+        ],
+        [
+          "n",
+          "AM-B32K17V6-32-JOB-1"
+        ]
+      ],
+      "book": "b032_job",
+      "node": 1238147
+    }
+  ],
+  "witness_id": "codex_sinaiticus_v105_20230114",
+  "xml_character_data_sha256": "72986d7051461239f04552fe01d5ba9595c461b2af17ebc9bf8a92cf04d2faee"
+}

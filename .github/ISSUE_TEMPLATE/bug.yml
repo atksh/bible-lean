@@ -1,0 +1,27 @@
+name: Reproduction or verification failure
+description: Report a reproducible failure in this work-in-progress research project.
+title: '[Bug] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is a work in progress. A build or focused check does not establish full proof acceptance.
+        Write the report in English. Replace personal names, emails, device names, and home paths in logs with neutral placeholders before posting.
+  - type: input
+    id: revision
+    attributes:
+      label: Commit and platform
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Command, expected result, and actual result
+      description: Include relevant log excerpts without credentials or personal paths.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence scope
+      description: Fresh checkout or reused cache? Focused gate or full controller? Which input hash?

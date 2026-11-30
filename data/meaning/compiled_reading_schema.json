@@ -1,0 +1,322 @@
+{
+  "format_version": 1,
+  "scope": "Accepted authored-reading JSON; distinct from candidate proposal graphs",
+  "sorts": [
+    "entity",
+    "event",
+    "number",
+    "time"
+  ],
+  "speech_forces": [
+    "assertion",
+    "blessing",
+    "command",
+    "grant",
+    "intention",
+    "naming",
+    "permission",
+    "prohibition",
+    "promise",
+    "proposal",
+    "question",
+    "warning",
+    "wish"
+  ],
+  "terms": [
+    "declared constant",
+    "typed de Bruijn variable",
+    "natural-number literal"
+  ],
+  "function_applications": "Present in Lean Term, not yet accepted by this JSON compiler",
+  "formula_operations": {
+    "true": {
+      "required": [],
+      "optional": []
+    },
+    "truth": {
+      "required": [],
+      "optional": []
+    },
+    "false": {
+      "required": [],
+      "optional": []
+    },
+    "falsity": {
+      "required": [],
+      "optional": []
+    },
+    "equal": {
+      "required": [
+        "left",
+        "right"
+      ],
+      "optional": []
+    },
+    "eq": {
+      "required": [
+        "left",
+        "right"
+      ],
+      "optional": []
+    },
+    "atom": {
+      "required": [
+        "args",
+        "predicate"
+      ],
+      "optional": []
+    },
+    "not": {
+      "required": [
+        "body"
+      ],
+      "optional": []
+    },
+    "neg": {
+      "required": [
+        "body"
+      ],
+      "optional": []
+    },
+    "and": {
+      "required": [
+        "args"
+      ],
+      "optional": []
+    },
+    "conj": {
+      "required": [
+        "args"
+      ],
+      "optional": []
+    },
+    "or": {
+      "required": [
+        "args"
+      ],
+      "optional": []
+    },
+    "disj": {
+      "required": [
+        "args"
+      ],
+      "optional": []
+    },
+    "imp": {
+      "required": [
+        "antecedent",
+        "consequent"
+      ],
+      "optional": []
+    },
+    "forall": {
+      "required": [
+        "body",
+        "sort"
+      ],
+      "optional": []
+    },
+    "all": {
+      "required": [
+        "body",
+        "sort"
+      ],
+      "optional": []
+    },
+    "exists": {
+      "required": [
+        "body",
+        "sort"
+      ],
+      "optional": []
+    },
+    "ex": {
+      "required": [
+        "body",
+        "sort"
+      ],
+      "optional": []
+    },
+    "at": {
+      "required": [
+        "body",
+        "time"
+      ],
+      "optional": []
+    },
+    "before": {
+      "required": [
+        "left",
+        "right"
+      ],
+      "optional": []
+    },
+    "uttered": {
+      "required": [
+        "content",
+        "event",
+        "force",
+        "speaker"
+      ],
+      "optional": [
+        "listener",
+        "time"
+      ]
+    },
+    "asks_wh": {
+      "required": [
+        "body",
+        "event",
+        "sort",
+        "speaker"
+      ],
+      "optional": [
+        "listener",
+        "time"
+      ]
+    },
+    "heard": {
+      "required": [
+        "content",
+        "event",
+        "hearer"
+      ],
+      "optional": [
+        "time"
+      ]
+    },
+    "purpose": {
+      "required": [
+        "content",
+        "event"
+      ],
+      "optional": []
+    },
+    "for_purpose": {
+      "required": [
+        "conduct",
+        "goal",
+        "holder"
+      ],
+      "optional": []
+    },
+    "intends": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "knows": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "believes": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "hopes": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "wants": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "possibly": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "obliged": {
+      "required": [
+        "content",
+        "holder",
+        "profile"
+      ],
+      "optional": []
+    },
+    "perceives": {
+      "required": [
+        "content",
+        "holder"
+      ],
+      "optional": []
+    },
+    "compares": {
+      "required": [
+        "body",
+        "holder"
+      ],
+      "optional": []
+    },
+    "generic": {
+      "required": [
+        "body",
+        "restrictor",
+        "sort"
+      ],
+      "optional": []
+    }
+  },
+  "binder_scopes": {
+    "forall/exists/all/ex": "body binds the declared sort",
+    "generic": "restrictor and body each bind the same declared sort",
+    "asks_wh": "body binds the answer sort; other fields use the outer context",
+    "compares": "body binds one entity; holder uses the outer context"
+  },
+  "factive_operations": [
+    "knows",
+    "perceives"
+  ],
+  "partially_factive_operations": {
+    "for_purpose": {
+      "asserted_at_current_site": "conduct",
+      "nonfactive_intension": "goal"
+    }
+  },
+  "nonfactive_operations": [
+    "uttered",
+    "asks_wh",
+    "heard",
+    "believes",
+    "hopes",
+    "wants",
+    "possibly",
+    "intends",
+    "purpose",
+    "compares",
+    "obliged"
+  ],
+  "obligation_profiles": {
+    "allow_empty": "All holder-relative ideal worlds satisfy the content at the same time and assignment; empty access is vacuous.",
+    "require_nonempty": "The same universal content condition, plus at least one accessible ideal world."
+  },
+  "obligation_profile_is_required": true,
+  "possibility_semantics": "Agent-relative epistemic accessibility to a world satisfying the content at the current time; neither reflexivity nor actual truth is assumed.",
+  "for_purpose_semantics": "The conduct holds and has a holder-relative purposive relation to the goal intension. Goal realization is not asserted; no event token is invented for a negative attitude.",
+  "faithfulness_guarantee": false,
+  "semantic_definition": "BibleLean/Meaning/Logic.lean: Holds",
+  "verified_variadic_lowering": {
+    "implementation": "BibleLean/Meaning/Variadic.lean",
+    "conjunction": "Variadic.conjoin_correct: exactly every ordered input operand holds",
+    "disjunction": "Variadic.disjoin_correct: at least one input operand holds",
+    "assumptions": "Same vocabulary, typed context, model and evaluation site; at least two input operands",
+    "scope": "Meaning-AST connective lowering only; source-language faithfulness is separate"
+  },
+  "reference_guarantee": "Compiled AST equality is checked separately by verify_meaning_readings.py"
+}

@@ -1,0 +1,464 @@
+{
+  "tables": {
+    "Language": {
+      "H": {
+        "constructor": "hebrew",
+        "source_label": "Hebrew"
+      },
+      "A": {
+        "constructor": "aramaic",
+        "source_label": "Aramaic"
+      }
+    },
+    "Gender": {
+      "b": {
+        "constructor": "both",
+        "source_label": "both"
+      },
+      "c": {
+        "constructor": "common",
+        "source_label": "common"
+      },
+      "f": {
+        "constructor": "feminine",
+        "source_label": "feminine"
+      },
+      "m": {
+        "constructor": "masculine",
+        "source_label": "masculine"
+      }
+    },
+    "GrammaticalNumber": {
+      "d": {
+        "constructor": "dual",
+        "source_label": "dual"
+      },
+      "p": {
+        "constructor": "plural",
+        "source_label": "plural"
+      },
+      "s": {
+        "constructor": "singular",
+        "source_label": "singular"
+      }
+    },
+    "NominalState": {
+      "a": {
+        "constructor": "absolute",
+        "source_label": "absolute"
+      },
+      "c": {
+        "constructor": "construct",
+        "source_label": "construct"
+      },
+      "d": {
+        "constructor": "determined",
+        "source_label": "determined"
+      }
+    },
+    "Person": {
+      "1": {
+        "constructor": "first",
+        "source_label": "first person"
+      },
+      "2": {
+        "constructor": "second",
+        "source_label": "second person"
+      },
+      "3": {
+        "constructor": "third",
+        "source_label": "third person"
+      }
+    },
+    "AdjectiveKind": {
+      "a": {
+        "constructor": "adjective",
+        "source_label": "adjective"
+      },
+      "c": {
+        "constructor": "cardinal",
+        "source_label": "cardinal number"
+      },
+      "g": {
+        "constructor": "gentilic",
+        "source_label": "gentilic"
+      },
+      "o": {
+        "constructor": "ordinal",
+        "source_label": "ordinal number"
+      }
+    },
+    "NounKind": {
+      "c": {
+        "constructor": "common",
+        "source_label": "common"
+      },
+      "g": {
+        "constructor": "gentilic",
+        "source_label": "gentilic"
+      },
+      "p": {
+        "constructor": "properName",
+        "source_label": "proper name"
+      }
+    },
+    "PronounKind": {
+      "d": {
+        "constructor": "demonstrative",
+        "source_label": "demonstrative"
+      },
+      "f": {
+        "constructor": "indefinite",
+        "source_label": "indefinite"
+      },
+      "i": {
+        "constructor": "interrogative",
+        "source_label": "interrogative"
+      },
+      "p": {
+        "constructor": "personal",
+        "source_label": "personal"
+      },
+      "r": {
+        "constructor": "relative",
+        "source_label": "relative"
+      }
+    },
+    "SuffixKind": {
+      "d": {
+        "constructor": "directionalHe",
+        "source_label": "directional he"
+      },
+      "h": {
+        "constructor": "paragogicHe",
+        "source_label": "paragogic he"
+      },
+      "n": {
+        "constructor": "paragogicNun",
+        "source_label": "paragogic nun"
+      },
+      "p": {
+        "constructor": "pronominal",
+        "source_label": "pronominal"
+      }
+    },
+    "ParticleKind": {
+      "a": {
+        "constructor": "affirmation",
+        "source_label": "affirmation"
+      },
+      "d": {
+        "constructor": "definiteArticle",
+        "source_label": "definite article"
+      },
+      "e": {
+        "constructor": "exhortation",
+        "source_label": "exhortation"
+      },
+      "i": {
+        "constructor": "interrogative",
+        "source_label": "interrogative"
+      },
+      "j": {
+        "constructor": "interjection",
+        "source_label": "interjection"
+      },
+      "m": {
+        "constructor": "demonstrative",
+        "source_label": "demonstrative"
+      },
+      "n": {
+        "constructor": "negative",
+        "source_label": "negative"
+      },
+      "o": {
+        "constructor": "directObjectMarker",
+        "source_label": "direct object marker"
+      },
+      "p": {
+        "constructor": "legacyArticleWithPreposition",
+        "source_label": "definite article with inseparable preposition"
+      },
+      "r": {
+        "constructor": "relative",
+        "source_label": "relative"
+      }
+    },
+    "HebrewStem": {
+      "q": {
+        "constructor": "qal",
+        "source_label": "qal"
+      },
+      "N": {
+        "constructor": "niphal",
+        "source_label": "niphal"
+      },
+      "p": {
+        "constructor": "piel",
+        "source_label": "piel"
+      },
+      "P": {
+        "constructor": "pual",
+        "source_label": "pual"
+      },
+      "h": {
+        "constructor": "hiphil",
+        "source_label": "hiphil"
+      },
+      "H": {
+        "constructor": "hophal",
+        "source_label": "hophal"
+      },
+      "t": {
+        "constructor": "hithpael",
+        "source_label": "hithpael"
+      },
+      "o": {
+        "constructor": "polel",
+        "source_label": "polel"
+      },
+      "O": {
+        "constructor": "polal",
+        "source_label": "polal"
+      },
+      "r": {
+        "constructor": "hithpolel",
+        "source_label": "hithpolel"
+      },
+      "m": {
+        "constructor": "poel",
+        "source_label": "poel"
+      },
+      "M": {
+        "constructor": "poal",
+        "source_label": "poal"
+      },
+      "k": {
+        "constructor": "palel",
+        "source_label": "palel"
+      },
+      "K": {
+        "constructor": "pulal",
+        "source_label": "pulal"
+      },
+      "Q": {
+        "constructor": "qalPassive",
+        "source_label": "qal passive"
+      },
+      "l": {
+        "constructor": "pilpel",
+        "source_label": "pilpel"
+      },
+      "L": {
+        "constructor": "polpal",
+        "source_label": "polpal"
+      },
+      "f": {
+        "constructor": "hithpalpel",
+        "source_label": "hithpalpel"
+      },
+      "D": {
+        "constructor": "nithpael",
+        "source_label": "nithpael"
+      },
+      "j": {
+        "constructor": "pealal",
+        "source_label": "pealal"
+      },
+      "i": {
+        "constructor": "pilel",
+        "source_label": "pilel"
+      },
+      "u": {
+        "constructor": "hothpaal",
+        "source_label": "hothpaal"
+      },
+      "c": {
+        "constructor": "tiphil",
+        "source_label": "tiphil"
+      },
+      "v": {
+        "constructor": "hishtaphel",
+        "source_label": "hishtaphel"
+      },
+      "w": {
+        "constructor": "nithpalel",
+        "source_label": "nithpalel"
+      },
+      "y": {
+        "constructor": "nithpoel",
+        "source_label": "nithpoel"
+      },
+      "z": {
+        "constructor": "hithpoel",
+        "source_label": "hithpoel"
+      }
+    },
+    "AramaicStem": {
+      "q": {
+        "constructor": "peal",
+        "source_label": "peal"
+      },
+      "Q": {
+        "constructor": "peil",
+        "source_label": "peil"
+      },
+      "u": {
+        "constructor": "hithpeel",
+        "source_label": "hithpeel"
+      },
+      "N": {
+        "constructor": "niphal",
+        "source_label": "niphal"
+      },
+      "p": {
+        "constructor": "pael",
+        "source_label": "pael"
+      },
+      "P": {
+        "constructor": "ithpaal",
+        "source_label": "ithpaal"
+      },
+      "M": {
+        "constructor": "hithpaal",
+        "source_label": "hithpaal"
+      },
+      "a": {
+        "constructor": "aphel",
+        "source_label": "aphel"
+      },
+      "h": {
+        "constructor": "haphel",
+        "source_label": "haphel"
+      },
+      "s": {
+        "constructor": "saphel",
+        "source_label": "saphel"
+      },
+      "e": {
+        "constructor": "shaphel",
+        "source_label": "shaphel"
+      },
+      "H": {
+        "constructor": "hophal",
+        "source_label": "hophal"
+      },
+      "i": {
+        "constructor": "ithpeel",
+        "source_label": "ithpeel"
+      },
+      "t": {
+        "constructor": "hishtaphel",
+        "source_label": "hishtaphel"
+      },
+      "v": {
+        "constructor": "ishtaphel",
+        "source_label": "ishtaphel"
+      },
+      "w": {
+        "constructor": "hithaphel",
+        "source_label": "hithaphel"
+      },
+      "o": {
+        "constructor": "polel",
+        "source_label": "polel"
+      },
+      "z": {
+        "constructor": "ithpoel",
+        "source_label": "ithpoel"
+      },
+      "r": {
+        "constructor": "hithpolel",
+        "source_label": "hithpolel"
+      },
+      "f": {
+        "constructor": "hithpalpel",
+        "source_label": "hithpalpel"
+      },
+      "b": {
+        "constructor": "hephal",
+        "source_label": "hephal"
+      },
+      "c": {
+        "constructor": "tiphel",
+        "source_label": "tiphel"
+      },
+      "m": {
+        "constructor": "poel",
+        "source_label": "poel"
+      },
+      "l": {
+        "constructor": "palpel",
+        "source_label": "palpel"
+      },
+      "L": {
+        "constructor": "ithpalpel",
+        "source_label": "ithpalpel"
+      },
+      "O": {
+        "constructor": "ithpolel",
+        "source_label": "ithpolel"
+      },
+      "G": {
+        "constructor": "ittaphal",
+        "source_label": "ittaphal"
+      }
+    },
+    "FiniteConjugation": {
+      "p": {
+        "constructor": "perfect",
+        "source_label": "perfect"
+      },
+      "q": {
+        "constructor": "sequentialPerfect",
+        "source_label": "sequential perfect"
+      },
+      "i": {
+        "constructor": "imperfect",
+        "source_label": "imperfect"
+      },
+      "w": {
+        "constructor": "sequentialImperfect",
+        "source_label": "sequential imperfect"
+      },
+      "h": {
+        "constructor": "cohortative",
+        "source_label": "cohortative"
+      },
+      "j": {
+        "constructor": "jussive",
+        "source_label": "jussive"
+      },
+      "v": {
+        "constructor": "imperative",
+        "source_label": "imperative"
+      }
+    },
+    "ParticipleVoice": {
+      "r": {
+        "constructor": "active",
+        "source_label": "participle active"
+      },
+      "s": {
+        "constructor": "passive",
+        "source_label": "participle passive"
+      }
+    },
+    "InfinitiveKind": {
+      "a": {
+        "constructor": "absolute",
+        "source_label": "infinitive absolute"
+      },
+      "c": {
+        "constructor": "construct",
+        "source_label": "infinitive construct"
+      }
+    }
+  },
+  "field_statuses": [
+    "known",
+    "explicitUnspecified",
+    "notEncoded"
+  ],
+  "meaning_limit": "Decoding of the source grammatical annotations. Not sentence parsing, a dictionary translation, or historical identity resolution."
+}

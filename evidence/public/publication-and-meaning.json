@@ -1,0 +1,124 @@
+{
+  "format_version": 1,
+  "status": "PASS_FOR_PUBLICATION_AND_SCOPED_MEANING_ONLY",
+  "full_acceptance": false,
+  "scope": "The inspected source tree passed publication checks and the registered-meaning gate. No complete corpus, natural-language fidelity, or independent human-review completion is asserted.",
+  "inspected_tree_sha": "47d39a7903843a9fbb8029cd964b2f9719d4ef5d",
+  "publication": {
+    "status": "PASS_FOR_PUBLICATION_SURFACE_ONLY",
+    "owner_specific_patterns_supplied": true,
+    "counts": {
+      "files_checked": 5561,
+      "payload_occurrences": 9025,
+      "metadata_fields": 14963,
+      "unique_payloads": 8691,
+      "text_payloads": 7276,
+      "json_strings_inspected": 178053690,
+      "gzip_containers": 1411,
+      "tar_archives": 1,
+      "duplicate_payloads": 334,
+      "base64_containers": 1,
+      "zip_archives": 1,
+      "non_text_payloads": 2
+    },
+    "unique_bytes_inspected": 4587755091,
+    "findings": [],
+    "limits": [
+      "Working-tree content only; Git history, remote refs, forks, issues, releases, and hosted logs require a separate audit.",
+      "General prose does not reliably identify personal names; exact identities are checked only when a private pattern file is supplied.",
+      "Original source transcripts and required upstream attribution are exempt from the English and contact-email rules, but not private-pattern checks.",
+      "Non-text binary payloads receive byte-pattern checks; this is not OCR or a guarantee against every secret or personal identifier.",
+      "Only the first gzip member header is inspected; concatenated members are decompressed and their combined payload is checked.",
+      "Encoded transfer inspection covers explicit .b64/.base64 files, CHUNK lines, and whole base64 text of at least 120 characters, including JSON string values; hex hashes are not treated as encoded source.",
+      "Explicit malformed or opaque encoded transfers fail for review. Arbitrary code expressions, steganography, and undocumented encodings are outside this bounded inspection."
+    ]
+  },
+  "repository_structure": {
+    "status": "PASS_FOR_REPOSITORY_STRUCTURE_ONLY",
+    "python_files_parsed": 37,
+    "local_links_checked": 115,
+    "errors": []
+  },
+  "credential_signature_review": {
+    "status": "PASS_FOR_RECOGNIZABLE_SIGNATURES_ONLY",
+    "candidate_count": 0,
+    "scope": "Recognizable GitHub PAT/fine-grained, OpenAI API-token, and AWS access-key ID signatures in ordinary and recursively decoded content. No credentials were authenticated.",
+    "limits": "Not a guarantee against unprefixed secrets, arbitrary obfuscation, OCR, remote copies, or hosted logs.",
+    "signature_counts": {
+      "github-personal-access-token": 0,
+      "github-fine-grained-token": 0,
+      "openai-api-token": 0,
+      "aws-access-key-id": 0
+    }
+  },
+  "focused_tests": {
+    "publication_controls_passed": 20,
+    "checkpoint_restore_controls_passed": 10
+  },
+  "meaning": {
+    "status": "PASS",
+    "finished_utc": "2026-11-30T02:14:08.684174+00:00",
+    "raw_report_sha256": "636730b5036da6198a18b3b6cb88540f7974e65ccf7d28d53e20a69987bee95c",
+    "verified_input_inventory_sha256": "7d65977242e47d92a6376a68a54f4b38bc854682ed18c580bb8592c964174689",
+    "compiled_roundtrip": {
+      "status": "PASS",
+      "bundles": 9,
+      "readings": 332,
+      "clauses": 722,
+      "canonical_sha256": "18c8dc14dd5b7b9adc410fad976b05b5124b5686e800eb46e7134d228f4b4c7a",
+      "scope": "compiled typed AST, bound variable indices, lexical labels, source words, conditions, spans and exact source-note excerpts"
+    },
+    "negative_controls_passed": 18,
+    "fresh_kernel_replay": {
+      "status": "PASS",
+      "trust_level": 0,
+      "summary": "AUDIT_PASS label=meaning:all project_declarations=18333 all_safe_roots=18269 theorems=4309 runtime_helpers_excluded=40 actual_axioms=[propext,Classical.choice,Quot.sound] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=23352 replayed_theorems=7226 replayed_project_roots=18269 replay_input_declarations=23351 replay_environment_declarations=230906 replay_axioms=[propext,Classical.choice,Quot.sound] replay_runtime_excluded=1131 replay_partial_excluded=3141 project_partial_runtime_helpers_excluded=24 replay_elapsed_ms=176511 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=377 kernel_literal_checked_declarations=377 replay_remaining_input_declarations=22974 full_private_imports=true private_project_roots=46 replay_engine=Lean.Kernel.Environment.replay replay_lean_version=4.36.0 per_theorem_axiom_reports=4309 axiom_report_method=reverse_reachability_over_checked_closure"
+    },
+    "reading_coverage": {
+      "source_verses": 31156,
+      "source_bound_readings": 332,
+      "full_readings_under_recorded_conditions": 293,
+      "untranslated_verses": 30824,
+      "clauses": 722
+    },
+    "natural_language_faithfulness_proved": false,
+    "unique_interpretation_proved": false,
+    "all_bible_meanings_complete": false,
+    "global_consistency_decided": false
+  },
+  "subsequent_scoped_gates": {
+    "philemon_alternatives.json": {
+      "status": "PASS"
+    },
+    "semantic-quality.json": {
+      "status": "PASS"
+    },
+    "finite-meaning-work.json": {
+      "status": "AUDITED_INCOMPLETE"
+    },
+    "finite-work-controls.json": {
+      "status": "PASS"
+    }
+  },
+  "full_controller": "No completed full-controller PASS is asserted by this scoped record. Consult the current full workflow or a fresh local run.",
+  "record_boundary": "The inspected tree does not contain this subsequently written summary; its own content and any associated documentation update receive a separate publication check.",
+  "full_controller_attempts": [
+    {
+      "status": "FAILED_SUBGATE_THEN_INTERRUPTED",
+      "failing_gate": "witness-all-unit-audit",
+      "failing_module": "BibleLean.Witnesses.Sinaiticus.C_006",
+      "component_exit_code": 137,
+      "controller_interruption_exit_code": 130,
+      "cause": "not established",
+      "failed_build_log_sha256": "fa50292db13da3663c8bce0c3e1ca7166bd99a95ae756b7e2c2fefd8549d4cfe",
+      "meaning_input_inventory_sha256": "7d65977242e47d92a6376a68a54f4b38bc854682ed18c580bb8592c964174689"
+    },
+    {
+      "status": "RETRY_STARTED",
+      "witness_jobs": 1,
+      "all_required_gates_retained": true,
+      "same_fingerprinted_inputs": true,
+      "full_acceptance": false
+    }
+  ]
+}

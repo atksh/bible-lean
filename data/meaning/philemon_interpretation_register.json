@@ -1,0 +1,2392 @@
+{
+  "format_version": 1,
+  "book": "Phlm",
+  "source_lock": {
+    "path": "sources/Nestle1904/morph/Nestle1904.csv",
+    "sha256": "3beee6abb6302f691110fe0fc949fc195593b999cf2d0e463c9b573c1bb67150"
+  },
+  "selected_bundle": {
+    "path": "data/meaning/philemon.json",
+    "sha256": "70b9ef61c52457046b8913ca7f2aa0b2f51347fa922b13c65b7d508ccb0a4de1"
+  },
+  "all_alternatives_formalized": false,
+  "faithful_translation_proved": false,
+  "independent_human_review_count": 0,
+  "registry_limitation": "The current shared generator permits one registered reading per original reference. These typed alternatives are retained here and do not masquerade as registered compiled source-certified readings.",
+  "prior_partial_dispositions": [
+    {
+      "ref": "Phlm.1.6",
+      "initial_gap": "Effective alone did not explicitly encode the transition or its result time, and alternative koinonia/attachment readings were not separately registered.",
+      "selected_profile_resolution": "Added a becomes-effective event, a target time after prayer, and the effective state at that time. Faith-holder, sharing, recognition of all good, and Christ-orientation remain compositional.",
+      "residual": "Other koinonia lexical contracts and attachment ASTs are still proposed alternatives; they are not counted as completed readings.",
+      "disposition": "semantic_content_added_and_alternatives_retained"
+    },
+    {
+      "ref": "Phlm.1.14",
+      "initial_gap": "A named consent-policy event did not intrinsically carry the negated volitional content to which the purpose attaches.",
+      "selected_profile_resolution": "Replaced the policy event with for_purpose(holder, exact-negative-conduct-formula, exact-goal-formula); the goal is later than the volitional episode and remains nonfactive.",
+      "residual": "The wider negative-indefinite scope has a separate typechecked candidate above; it has not received its own Lean registration or source-component review.",
+      "disposition": "semantic_connection_implemented"
+    },
+    {
+      "ref": "Phlm.1.15",
+      "initial_gap": "The unbounded later-time reading of aionion and background projection differed from other plausible temporal/modal readings.",
+      "selected_profile_resolution": "No claim that the ambiguity was eliminated: the selected unbounded-time/background reading is explicit; all continuing reception roles now persist throughout that whole temporal scope.",
+      "residual": "A whole-proposition modal alternative is typechecked above. A lifetime-restricted temporal alternative still needs an explicit horizon/domain contract and its own AST.",
+      "disposition": "selected_profile_completed_alternative_scope_not_eliminated"
+    },
+    {
+      "ref": "Phlm.1.16",
+      "initial_gap": "Projection of brother-appositions and scalar readings were not uniquely determined or separately registered.",
+      "selected_profile_resolution": "The selected descriptors are explicit individual relations inside the same single modal purpose and throughout enduring reception. This completes the adopted profile, not all projections.",
+      "residual": "A projecting apposition candidate is typechecked above. Further scalar and in-flesh alternatives require lexical adjudication and remain unregistered.",
+      "disposition": "selected_profile_completed_alternative_scope_not_eliminated"
+    },
+    {
+      "ref": "Phlm.1.21",
+      "initial_gap": "The actual comparison standard was only the reception request, rather than an explicit set of requests and their outcome contents.",
+      "selected_profile_resolution": "Enumerated all four directives at letter time with finite exact membership and inserted their actual compositional outcome formulas, preserving conditional charge/reception scopes. Confidence, writing and knowing share the writing episode; an additional action remains explicit.",
+      "residual": "The prior-three-directives alternative is typechecked above; reception-only and non-inclusive scalar readings remain other candidates, not completed registered readings.",
+      "disposition": "comparison_domain_and_outcome_contents_implemented"
+    }
+  ],
+  "typed_AST_candidates": [
+    {
+      "id": "Philemon_wide_negative_indefinite",
+      "ref": "Phlm.1.14",
+      "source_spans": [
+        [
+          1,
+          8
+        ]
+      ],
+      "source_words": [
+        "χωρὶς",
+        "δὲ",
+        "τῆς",
+        "σῆς",
+        "γνώμης",
+        "οὐδὲν",
+        "ἠθέλησα",
+        "ποιῆσαι,",
+        "ἵνα",
+        "μὴ",
+        "ὡς",
+        "κατὰ",
+        "ἀνάγκην",
+        "τὸ",
+        "ἀγαθόν",
+        "σου",
+        "ᾖ",
+        "ἀλλὰ",
+        "κατὰ",
+        "ἑκούσιον."
+      ],
+      "source_original_sha256": "81cfc9d1acc5b9fa3167bb556e0da293753dab1f2f049f0b7ca1dbca47e98009",
+      "description": "Alternative wide-scope negative indefinite: there is no action lacking Philemon's consent that Paul wants to perform. This differs from the selected not(wants(some unconsented action)); no attitude monotonicity axiom identifies the readings.",
+      "formula": {
+        "op": "at",
+        "time": {
+          "const": "letter_time",
+          "sort": "time"
+        },
+        "body": {
+          "op": "uttered",
+          "event": {
+            "const": "claim_14",
+            "sort": "event"
+          },
+          "speaker": {
+            "const": "Paul",
+            "sort": "entity"
+          },
+          "listener": {
+            "const": "Philemon",
+            "sort": "entity"
+          },
+          "force": "assertion",
+          "content": {
+            "op": "and",
+            "args": [
+              {
+                "op": "before",
+                "left": {
+                  "const": "retention_deliberation_time",
+                  "sort": "time"
+                },
+                "right": {
+                  "const": "letter_time",
+                  "sort": "time"
+                }
+              },
+              {
+                "op": "at",
+                "time": {
+                  "const": "retention_deliberation_time",
+                  "sort": "time"
+                },
+                "body": {
+                  "op": "for_purpose",
+                  "holder": {
+                    "const": "Paul",
+                    "sort": "entity"
+                  },
+                  "conduct": {
+                    "op": "not",
+                    "body": {
+                      "op": "exists",
+                      "sort": "event",
+                      "body": {
+                        "op": "exists",
+                        "sort": "entity",
+                        "body": {
+                          "op": "and",
+                          "args": [
+                            {
+                              "op": "not",
+                              "body": {
+                                "op": "atom",
+                                "predicate": "consents_to",
+                                "args": [
+                                  {
+                                    "const": "Philemon",
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 1,
+                                    "sort": "event"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "op": "wants",
+                              "holder": {
+                                "const": "Paul",
+                                "sort": "entity"
+                              },
+                              "content": {
+                                "op": "atom",
+                                "predicate": "does",
+                                "args": [
+                                  {
+                                    "var": 1,
+                                    "sort": "event"
+                                  },
+                                  {
+                                    "const": "Paul",
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "goal": {
+                    "op": "exists",
+                    "sort": "time",
+                    "body": {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "before",
+                          "left": {
+                            "const": "retention_deliberation_time",
+                            "sort": "time"
+                          },
+                          "right": {
+                            "var": 0,
+                            "sort": "time"
+                          }
+                        },
+                        {
+                          "op": "at",
+                          "time": {
+                            "var": 0,
+                            "sort": "time"
+                          },
+                          "body": {
+                            "op": "and",
+                            "args": [
+                              {
+                                "op": "atom",
+                                "predicate": "good_of",
+                                "args": [
+                                  {
+                                    "const": "good_action",
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "const": "Philemon",
+                                    "sort": "entity"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "not",
+                                "body": {
+                                  "op": "atom",
+                                  "predicate": "as_compelled",
+                                  "args": [
+                                    {
+                                      "const": "good_action",
+                                      "sort": "entity"
+                                    },
+                                    {
+                                      "const": "Philemon",
+                                      "sort": "entity"
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "op": "atom",
+                                "predicate": "voluntary",
+                                "args": [
+                                  {
+                                    "const": "good_action",
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "const": "Philemon",
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "status": "typed_AST_candidate_not_registered_as_selected_reading",
+      "python_typed_AST_check": "PASS",
+      "compiled_Lean_round_trip": "requires_separate_alternative_gate",
+      "source_component_mapping_reaudited": false,
+      "independent_human_review": false
+    },
+    {
+      "id": "Philemon_whole_explanation_possibility",
+      "ref": "Phlm.1.15",
+      "source_spans": [
+        [
+          1,
+          11
+        ]
+      ],
+      "source_words": [
+        "τάχα",
+        "γὰρ",
+        "διὰ",
+        "τοῦτο",
+        "ἐχωρίσθη",
+        "πρὸς",
+        "ὥραν,",
+        "ἵνα",
+        "αἰώνιον",
+        "αὐτὸν",
+        "ἀπέχῃς,"
+      ],
+      "source_original_sha256": "26c1c97ba73c788ed837fde09573da46ab63b8bfd016500a93cc1c298715a4ba",
+      "description": "Alternative tacha scope: the departure, accommodated former role and purposive explanation all remain inside one epistemic possibility, rather than the selected background departure and former role.",
+      "formula": {
+        "op": "at",
+        "time": {
+          "const": "letter_time",
+          "sort": "time"
+        },
+        "body": {
+          "op": "uttered",
+          "event": {
+            "const": "separation_explanation",
+            "sort": "event"
+          },
+          "speaker": {
+            "const": "Paul",
+            "sort": "entity"
+          },
+          "listener": {
+            "const": "Philemon",
+            "sort": "entity"
+          },
+          "force": "assertion",
+          "content": {
+            "op": "possibly",
+            "holder": {
+              "const": "Paul",
+              "sort": "entity"
+            },
+            "content": {
+              "op": "and",
+              "args": [
+                {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "before",
+                      "left": {
+                        "const": "separation_time",
+                        "sort": "time"
+                      },
+                      "right": {
+                        "const": "letter_time",
+                        "sort": "time"
+                      }
+                    },
+                    {
+                      "op": "at",
+                      "time": {
+                        "const": "separation_time",
+                        "sort": "time"
+                      },
+                      "body": {
+                        "op": "and",
+                        "args": [
+                          {
+                            "op": "atom",
+                            "predicate": "separated_from",
+                            "args": [
+                              {
+                                "const": "separation_Onesimus",
+                                "sort": "event"
+                              },
+                              {
+                                "const": "Onesimus",
+                                "sort": "entity"
+                              },
+                              {
+                                "const": "Philemon",
+                                "sort": "entity"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "atom",
+                            "predicate": "brief",
+                            "args": [
+                              {
+                                "const": "separation_Onesimus",
+                                "sort": "event"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "before",
+                      "left": {
+                        "const": "former_reception_role_time",
+                        "sort": "time"
+                      },
+                      "right": {
+                        "const": "letter_time",
+                        "sort": "time"
+                      }
+                    },
+                    {
+                      "op": "at",
+                      "time": {
+                        "const": "former_reception_role_time",
+                        "sort": "time"
+                      },
+                      "body": {
+                        "op": "atom",
+                        "predicate": "receives_as_slave",
+                        "args": [
+                          {
+                            "const": "Philemon",
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "Onesimus",
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "op": "at",
+                  "time": {
+                    "const": "separation_time",
+                    "sort": "time"
+                  },
+                  "body": {
+                    "op": "purpose",
+                    "event": {
+                      "const": "separation_Onesimus",
+                      "sort": "event"
+                    },
+                    "content": {
+                      "op": "exists",
+                      "sort": "time",
+                      "body": {
+                        "op": "and",
+                        "args": [
+                          {
+                            "op": "before",
+                            "left": {
+                              "const": "letter_time",
+                              "sort": "time"
+                            },
+                            "right": {
+                              "var": 0,
+                              "sort": "time"
+                            }
+                          },
+                          {
+                            "op": "forall",
+                            "sort": "time",
+                            "body": {
+                              "op": "imp",
+                              "antecedent": {
+                                "op": "or",
+                                "args": [
+                                  {
+                                    "op": "equal",
+                                    "left": {
+                                      "var": 1,
+                                      "sort": "time"
+                                    },
+                                    "right": {
+                                      "var": 0,
+                                      "sort": "time"
+                                    }
+                                  },
+                                  {
+                                    "op": "before",
+                                    "left": {
+                                      "var": 1,
+                                      "sort": "time"
+                                    },
+                                    "right": {
+                                      "var": 0,
+                                      "sort": "time"
+                                    }
+                                  }
+                                ]
+                              },
+                              "consequent": {
+                                "op": "at",
+                                "time": {
+                                  "var": 0,
+                                  "sort": "time"
+                                },
+                                "body": {
+                                  "op": "and",
+                                  "args": [
+                                    {
+                                      "op": "atom",
+                                      "predicate": "has_associated",
+                                      "args": [
+                                        {
+                                          "const": "Philemon",
+                                          "sort": "entity"
+                                        },
+                                        {
+                                          "const": "Onesimus",
+                                          "sort": "entity"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "op": "and",
+                                      "args": [
+                                        {
+                                          "op": "not",
+                                          "body": {
+                                            "op": "atom",
+                                            "predicate": "receives_as_slave",
+                                            "args": [
+                                              {
+                                                "const": "Philemon",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "const": "Onesimus",
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "more_than_slave_to",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "beloved_brother_of",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Paul",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "beloved_brother_of",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "especially_dear_to",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Paul",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "more_dear_to_than",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Paul",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "brother_in_ordinary_life",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "brother_in_lord",
+                                          "args": [
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Jesus_Christ",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "lord",
+                                          "args": [
+                                            {
+                                              "const": "Jesus_Christ",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "status": "typed_AST_candidate_not_registered_as_selected_reading",
+      "python_typed_AST_check": "PASS",
+      "compiled_Lean_round_trip": "requires_separate_alternative_gate",
+      "source_component_mapping_reaudited": false,
+      "independent_human_review": false
+    },
+    {
+      "id": "Philemon_projected_brother_appositions",
+      "ref": "Phlm.1.16",
+      "source_spans": [
+        [
+          7,
+          14
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "source_words": [
+        "οὐκέτι",
+        "ὡς",
+        "δοῦλον",
+        "ἀλλὰ",
+        "ὑπὲρ",
+        "δοῦλον,",
+        "ἀδελφὸν",
+        "ἀγαπητόν,",
+        "μάλιστα",
+        "ἐμοί,",
+        "πόσῳ",
+        "δὲ",
+        "μᾶλλον",
+        "σοὶ",
+        "καὶ",
+        "ἐν",
+        "σαρκὶ",
+        "καὶ",
+        "ἐν",
+        "Κυρίῳ."
+      ],
+      "source_original_sha256": "0e23b943dd3ac0f5ad478db7baa60d9ca72e3434770ac0563d85710226d7c41d",
+      "description": "Alternative appositional projection: the beloved-brother/scalar/in-flesh/in-Lord descriptions also hold at the current asserted site outside the purpose and possibility, while the reception-role outcome stays in the contemplated reunion. This is not promoted outside the epistolary assertion itself.",
+      "formula": {
+        "op": "at",
+        "time": {
+          "const": "letter_time",
+          "sort": "time"
+        },
+        "body": {
+          "op": "uttered",
+          "event": {
+            "const": "separation_explanation",
+            "sort": "event"
+          },
+          "speaker": {
+            "const": "Paul",
+            "sort": "entity"
+          },
+          "listener": {
+            "const": "Philemon",
+            "sort": "entity"
+          },
+          "force": "assertion",
+          "content": {
+            "op": "and",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "before",
+                        "left": {
+                          "const": "separation_time",
+                          "sort": "time"
+                        },
+                        "right": {
+                          "const": "letter_time",
+                          "sort": "time"
+                        }
+                      },
+                      {
+                        "op": "at",
+                        "time": {
+                          "const": "separation_time",
+                          "sort": "time"
+                        },
+                        "body": {
+                          "op": "and",
+                          "args": [
+                            {
+                              "op": "atom",
+                              "predicate": "separated_from",
+                              "args": [
+                                {
+                                  "const": "separation_Onesimus",
+                                  "sort": "event"
+                                },
+                                {
+                                  "const": "Onesimus",
+                                  "sort": "entity"
+                                },
+                                {
+                                  "const": "Philemon",
+                                  "sort": "entity"
+                                }
+                              ]
+                            },
+                            {
+                              "op": "atom",
+                              "predicate": "brief",
+                              "args": [
+                                {
+                                  "const": "separation_Onesimus",
+                                  "sort": "event"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "before",
+                        "left": {
+                          "const": "former_reception_role_time",
+                          "sort": "time"
+                        },
+                        "right": {
+                          "const": "letter_time",
+                          "sort": "time"
+                        }
+                      },
+                      {
+                        "op": "at",
+                        "time": {
+                          "const": "former_reception_role_time",
+                          "sort": "time"
+                        },
+                        "body": {
+                          "op": "atom",
+                          "predicate": "receives_as_slave",
+                          "args": [
+                            {
+                              "const": "Philemon",
+                              "sort": "entity"
+                            },
+                            {
+                              "const": "Onesimus",
+                              "sort": "entity"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "op": "possibly",
+                    "holder": {
+                      "const": "Paul",
+                      "sort": "entity"
+                    },
+                    "content": {
+                      "op": "at",
+                      "time": {
+                        "const": "separation_time",
+                        "sort": "time"
+                      },
+                      "body": {
+                        "op": "purpose",
+                        "event": {
+                          "const": "separation_Onesimus",
+                          "sort": "event"
+                        },
+                        "content": {
+                          "op": "exists",
+                          "sort": "time",
+                          "body": {
+                            "op": "and",
+                            "args": [
+                              {
+                                "op": "before",
+                                "left": {
+                                  "const": "letter_time",
+                                  "sort": "time"
+                                },
+                                "right": {
+                                  "var": 0,
+                                  "sort": "time"
+                                }
+                              },
+                              {
+                                "op": "forall",
+                                "sort": "time",
+                                "body": {
+                                  "op": "imp",
+                                  "antecedent": {
+                                    "op": "or",
+                                    "args": [
+                                      {
+                                        "op": "equal",
+                                        "left": {
+                                          "var": 1,
+                                          "sort": "time"
+                                        },
+                                        "right": {
+                                          "var": 0,
+                                          "sort": "time"
+                                        }
+                                      },
+                                      {
+                                        "op": "before",
+                                        "left": {
+                                          "var": 1,
+                                          "sort": "time"
+                                        },
+                                        "right": {
+                                          "var": 0,
+                                          "sort": "time"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  "consequent": {
+                                    "op": "at",
+                                    "time": {
+                                      "var": 0,
+                                      "sort": "time"
+                                    },
+                                    "body": {
+                                      "op": "and",
+                                      "args": [
+                                        {
+                                          "op": "atom",
+                                          "predicate": "has_associated",
+                                          "args": [
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Onesimus",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "and",
+                                          "args": [
+                                            {
+                                              "op": "not",
+                                              "body": {
+                                                "op": "atom",
+                                                "predicate": "receives_as_slave",
+                                                "args": [
+                                                  {
+                                                    "const": "Philemon",
+                                                    "sort": "entity"
+                                                  },
+                                                  {
+                                                    "const": "Onesimus",
+                                                    "sort": "entity"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "more_than_slave_to",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Philemon",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "beloved_brother_of",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Paul",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "beloved_brother_of",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Philemon",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "especially_dear_to",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Paul",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "more_dear_to_than",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Philemon",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Paul",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "brother_in_ordinary_life",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Philemon",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "brother_in_lord",
+                                              "args": [
+                                                {
+                                                  "const": "Onesimus",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Philemon",
+                                                  "sort": "entity"
+                                                },
+                                                {
+                                                  "const": "Jesus_Christ",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "op": "atom",
+                                              "predicate": "lord",
+                                              "args": [
+                                                {
+                                                  "const": "Jesus_Christ",
+                                                  "sort": "entity"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "atom",
+                    "predicate": "beloved_brother_of",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Paul",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "beloved_brother_of",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Philemon",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "especially_dear_to",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Paul",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "more_dear_to_than",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Philemon",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Paul",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "brother_in_ordinary_life",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Philemon",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "brother_in_lord",
+                    "args": [
+                      {
+                        "const": "Onesimus",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Philemon",
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "Jesus_Christ",
+                        "sort": "entity"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "atom",
+                    "predicate": "lord",
+                    "args": [
+                      {
+                        "const": "Jesus_Christ",
+                        "sort": "entity"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "status": "typed_AST_candidate_not_registered_as_selected_reading",
+      "python_typed_AST_check": "PASS",
+      "compiled_Lean_round_trip": "requires_separate_alternative_gate",
+      "source_component_mapping_reaudited": false,
+      "independent_human_review": false
+    },
+    {
+      "id": "Philemon_prior_directives_only",
+      "ref": "Phlm.1.21",
+      "source_spans": [
+        [
+          9,
+          13
+        ]
+      ],
+      "source_words": [
+        "Πεποιθὼς",
+        "τῇ",
+        "ὑπακοῇ",
+        "σου",
+        "ἔγραψά",
+        "σοι,",
+        "εἰδὼς",
+        "ὅτι",
+        "καὶ",
+        "ὑπὲρ",
+        "ἃ",
+        "λέγω",
+        "ποιήσεις."
+      ],
+      "source_original_sha256": "82b39eb3608f6d3ebbd9211e93c2956c4f22cf27bcbe70a08b653a7279e9d895",
+      "description": "Alternative comparison scope: only the three directives preceding 1:21 enter the exact set and predicted outcomes. The later lodging request is removed from both membership and compliance content; the additional action still exceeds the remaining set.",
+      "formula": {
+        "op": "at",
+        "time": {
+          "const": "letter_time",
+          "sort": "time"
+        },
+        "body": {
+          "op": "uttered",
+          "event": {
+            "const": "claim_21",
+            "sort": "event"
+          },
+          "speaker": {
+            "const": "Paul",
+            "sort": "entity"
+          },
+          "listener": {
+            "const": "Philemon",
+            "sort": "entity"
+          },
+          "force": "assertion",
+          "content": {
+            "op": "and",
+            "args": [
+              {
+                "op": "before",
+                "left": {
+                  "const": "writing_time",
+                  "sort": "time"
+                },
+                "right": {
+                  "const": "letter_time",
+                  "sort": "time"
+                }
+              },
+              {
+                "op": "at",
+                "time": {
+                  "const": "writing_time",
+                  "sort": "time"
+                },
+                "body": {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "atom",
+                          "predicate": "confident",
+                          "args": [
+                            {
+                              "const": "Paul",
+                              "sort": "entity"
+                            }
+                          ]
+                        },
+                        {
+                          "op": "believes",
+                          "holder": {
+                            "const": "Paul",
+                            "sort": "entity"
+                          },
+                          "content": {
+                            "op": "atom",
+                            "predicate": "obedient_to",
+                            "args": [
+                              {
+                                "const": "Philemon",
+                                "sort": "entity"
+                              },
+                              {
+                                "const": "Paul",
+                                "sort": "entity"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "op": "atom",
+                      "predicate": "writes_to",
+                      "args": [
+                        {
+                          "const": "letter",
+                          "sort": "event"
+                        },
+                        {
+                          "const": "Paul",
+                          "sort": "entity"
+                        },
+                        {
+                          "const": "Philemon",
+                          "sort": "entity"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "knows",
+                      "holder": {
+                        "const": "Paul",
+                        "sort": "entity"
+                      },
+                      "content": {
+                        "op": "and",
+                        "args": [
+                          {
+                            "op": "at",
+                            "time": {
+                              "const": "letter_time",
+                              "sort": "time"
+                            },
+                            "body": {
+                              "op": "and",
+                              "args": [
+                                {
+                                  "op": "atom",
+                                  "predicate": "directive_member",
+                                  "args": [
+                                    {
+                                      "const": "request_reception",
+                                      "sort": "event"
+                                    },
+                                    {
+                                      "const": "directive_collection",
+                                      "sort": "entity"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "op": "atom",
+                                  "predicate": "directive_member",
+                                  "args": [
+                                    {
+                                      "const": "request_charge",
+                                      "sort": "event"
+                                    },
+                                    {
+                                      "const": "directive_collection",
+                                      "sort": "entity"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "op": "atom",
+                                  "predicate": "directive_member",
+                                  "args": [
+                                    {
+                                      "const": "request_refresh",
+                                      "sort": "event"
+                                    },
+                                    {
+                                      "const": "directive_collection",
+                                      "sort": "entity"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "op": "forall",
+                                  "sort": "event",
+                                  "body": {
+                                    "op": "imp",
+                                    "antecedent": {
+                                      "op": "atom",
+                                      "predicate": "directive_member",
+                                      "args": [
+                                        {
+                                          "var": 0,
+                                          "sort": "event"
+                                        },
+                                        {
+                                          "const": "directive_collection",
+                                          "sort": "entity"
+                                        }
+                                      ]
+                                    },
+                                    "consequent": {
+                                      "op": "or",
+                                      "args": [
+                                        {
+                                          "op": "equal",
+                                          "left": {
+                                            "var": 0,
+                                            "sort": "event"
+                                          },
+                                          "right": {
+                                            "const": "request_reception",
+                                            "sort": "event"
+                                          }
+                                        },
+                                        {
+                                          "op": "equal",
+                                          "left": {
+                                            "var": 0,
+                                            "sort": "event"
+                                          },
+                                          "right": {
+                                            "const": "request_charge",
+                                            "sort": "event"
+                                          }
+                                        },
+                                        {
+                                          "op": "equal",
+                                          "left": {
+                                            "var": 0,
+                                            "sort": "event"
+                                          },
+                                          "right": {
+                                            "const": "request_refresh",
+                                            "sort": "event"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "op": "imp",
+                            "antecedent": {
+                              "op": "atom",
+                              "predicate": "counts_partner",
+                              "args": [
+                                {
+                                  "const": "Philemon",
+                                  "sort": "entity"
+                                },
+                                {
+                                  "const": "Paul",
+                                  "sort": "entity"
+                                }
+                              ]
+                            },
+                            "consequent": {
+                              "op": "exists",
+                              "sort": "time",
+                              "body": {
+                                "op": "and",
+                                "args": [
+                                  {
+                                    "op": "before",
+                                    "left": {
+                                      "const": "letter_time",
+                                      "sort": "time"
+                                    },
+                                    "right": {
+                                      "var": 0,
+                                      "sort": "time"
+                                    }
+                                  },
+                                  {
+                                    "op": "at",
+                                    "time": {
+                                      "var": 0,
+                                      "sort": "time"
+                                    },
+                                    "body": {
+                                      "op": "exists",
+                                      "sort": "event",
+                                      "body": {
+                                        "op": "and",
+                                        "args": [
+                                          {
+                                            "op": "atom",
+                                            "predicate": "receives",
+                                            "args": [
+                                              {
+                                                "var": 0,
+                                                "sort": "event"
+                                              },
+                                              {
+                                                "const": "Philemon",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "const": "Onesimus",
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "op": "atom",
+                                            "predicate": "reception_standard",
+                                            "args": [
+                                              {
+                                                "var": 0,
+                                                "sort": "event"
+                                              },
+                                              {
+                                                "const": "Paul",
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          {
+                            "op": "forall",
+                            "sort": "entity",
+                            "body": {
+                              "op": "imp",
+                              "antecedent": {
+                                "op": "or",
+                                "args": [
+                                  {
+                                    "op": "exists",
+                                    "sort": "time",
+                                    "body": {
+                                      "op": "and",
+                                      "args": [
+                                        {
+                                          "op": "before",
+                                          "left": {
+                                            "var": 0,
+                                            "sort": "time"
+                                          },
+                                          "right": {
+                                            "const": "letter_time",
+                                            "sort": "time"
+                                          }
+                                        },
+                                        {
+                                          "op": "at",
+                                          "time": {
+                                            "var": 0,
+                                            "sort": "time"
+                                          },
+                                          "body": {
+                                            "op": "atom",
+                                            "predicate": "wronged_in",
+                                            "args": [
+                                              {
+                                                "const": "Onesimus",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "const": "Philemon",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "var": 1,
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "op": "atom",
+                                    "predicate": "owes",
+                                    "args": [
+                                      {
+                                        "const": "Onesimus",
+                                        "sort": "entity"
+                                      },
+                                      {
+                                        "const": "Philemon",
+                                        "sort": "entity"
+                                      },
+                                      {
+                                        "var": 0,
+                                        "sort": "entity"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              "consequent": {
+                                "op": "exists",
+                                "sort": "time",
+                                "body": {
+                                  "op": "and",
+                                  "args": [
+                                    {
+                                      "op": "before",
+                                      "left": {
+                                        "const": "letter_time",
+                                        "sort": "time"
+                                      },
+                                      "right": {
+                                        "var": 0,
+                                        "sort": "time"
+                                      }
+                                    },
+                                    {
+                                      "op": "at",
+                                      "time": {
+                                        "var": 0,
+                                        "sort": "time"
+                                      },
+                                      "body": {
+                                        "op": "exists",
+                                        "sort": "event",
+                                        "body": {
+                                          "op": "atom",
+                                          "predicate": "charges_to",
+                                          "args": [
+                                            {
+                                              "var": 0,
+                                              "sort": "event"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "var": 2,
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Paul",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "op": "exists",
+                            "sort": "time",
+                            "body": {
+                              "op": "and",
+                              "args": [
+                                {
+                                  "op": "before",
+                                  "left": {
+                                    "const": "letter_time",
+                                    "sort": "time"
+                                  },
+                                  "right": {
+                                    "var": 0,
+                                    "sort": "time"
+                                  }
+                                },
+                                {
+                                  "op": "at",
+                                  "time": {
+                                    "var": 0,
+                                    "sort": "time"
+                                  },
+                                  "body": {
+                                    "op": "exists",
+                                    "sort": "event",
+                                    "body": {
+                                      "op": "and",
+                                      "args": [
+                                        {
+                                          "op": "atom",
+                                          "predicate": "refreshes_inwardly",
+                                          "args": [
+                                            {
+                                              "var": 0,
+                                              "sort": "event"
+                                            },
+                                            {
+                                              "const": "Philemon",
+                                              "sort": "entity"
+                                            },
+                                            {
+                                              "const": "Paul",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "in_lord_context",
+                                          "args": [
+                                            {
+                                              "var": 0,
+                                              "sort": "event"
+                                            },
+                                            {
+                                              "const": "Jesus_Christ",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "op": "atom",
+                                          "predicate": "is_christ",
+                                          "args": [
+                                            {
+                                              "const": "Jesus_Christ",
+                                              "sort": "entity"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "op": "exists",
+                            "sort": "time",
+                            "body": {
+                              "op": "and",
+                              "args": [
+                                {
+                                  "op": "before",
+                                  "left": {
+                                    "const": "letter_time",
+                                    "sort": "time"
+                                  },
+                                  "right": {
+                                    "var": 0,
+                                    "sort": "time"
+                                  }
+                                },
+                                {
+                                  "op": "at",
+                                  "time": {
+                                    "var": 0,
+                                    "sort": "time"
+                                  },
+                                  "body": {
+                                    "op": "exists",
+                                    "sort": "event",
+                                    "body": {
+                                      "op": "exists",
+                                      "sort": "entity",
+                                      "body": {
+                                        "op": "and",
+                                        "args": [
+                                          {
+                                            "op": "atom",
+                                            "predicate": "does",
+                                            "args": [
+                                              {
+                                                "var": 1,
+                                                "sort": "event"
+                                              },
+                                              {
+                                                "const": "Philemon",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "var": 0,
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "op": "atom",
+                                            "predicate": "does_more_than_directives",
+                                            "args": [
+                                              {
+                                                "var": 1,
+                                                "sort": "event"
+                                              },
+                                              {
+                                                "const": "Philemon",
+                                                "sort": "entity"
+                                              },
+                                              {
+                                                "const": "directive_collection",
+                                                "sort": "entity"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      },
+      "status": "typed_AST_candidate_not_registered_as_selected_reading",
+      "python_typed_AST_check": "PASS",
+      "compiled_Lean_round_trip": "requires_separate_alternative_gate",
+      "source_component_mapping_reaudited": false,
+      "independent_human_review": false
+    }
+  ],
+  "inventory": [
+    {
+      "ref": "Phlm.1.1",
+      "selected_formula_sha256": "0bc7f3f2504c9a0ba2184db4a5c20769bc75af0e935a25a13b18fe9fbe0355c1",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_1_alternative_1",
+          "description": "The genitive Christ Jesus may be described as belonging/allegiance rather than narrowly causal imprisonment; the selected relation deliberately permits that contextual range.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_1_alternative_2",
+          "description": "The affective adjective beloved can be read from the writer/community rather than distributively from both co-senders; the present profile explicitly chooses the sender pair.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.2",
+      "selected_formula_sha256": "48f1be0747e39c6d3790780f4582a5a37aca4796887a025e5fdbde8e1b23caa0",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_2_alternative_1",
+          "description": "Fellow-soldier can be explained by several kinds of cooperative struggle; no literal military unit is introduced.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.3",
+      "selected_formula_sha256": "aa5b57191eb1c40015f4ac9a98e8d6fef07431192214a39b919675a4f22a42ca",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_3_alternative_1",
+          "description": "A wish/benediction analysis and a conventional greeting analysis can differ in pragmatic force; the selected blessing profile makes that choice visible.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.4",
+      "selected_formula_sha256": "06c0b8a638a4e784b0c1ec038bb598796d314657ecbeb4f4130c736afda3f38c",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_4_alternative_1",
+          "description": "Always can attach more narrowly to thanksgiving or to making mention; this profile reads it over the combined prayer practice.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.5",
+      "selected_formula_sha256": "7838a18565e5412601f5bdc788291321bc3870088fc1ad05a4768c4ce8c32da1",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_5_alternative_1",
+          "description": "A surface coordination reading may direct both love and faith toward both Jesus and the saints; it is not conflated with the selected chiastic reading.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_5_alternative_2",
+          "description": "An independent/projective relative-clause assertion is a possible discourse analysis; this profile instead keeps it in the report.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.6",
+      "selected_formula_sha256": "e12cc899e5171eafc3a14a3624cb2cd7df03344163c9a31e9743194ac5966842",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_6_alternative_1",
+          "description": "Koinonia can emphasize participation, fellowship, generosity or sharing; the selected relational sharing reading does not settle those lexical alternatives.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_6_alternative_2",
+          "description": "En epignosei and eis Christon admit different attachments; the present profile attaches recognition instrumentally to efficacy and Christ-orientation to the sharing. Alternative ASTs remain open in the interpretation register, distinct from coverage of this selected profile.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.7",
+      "selected_formula_sha256": "56ce51e8d07a5e6397850e5a7caa53bb640dddf3b8c8012e86476843457937a3",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_7_alternative_1",
+          "description": "Paraklesis can be consolation or encouragement; the stated lexical relation retains this contextual range.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.8",
+      "selected_formula_sha256": "7862099ffe25518130fa30789e4e14cca17f4265b26c8d94164d7f2ff2dac263",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_8_alternative_1",
+          "description": "Parrhesia can emphasize frank confidence or authority; this profile uses boldness to direct without equating it with a legal office.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.9",
+      "selected_formula_sha256": "a92fe45fcdab3e6a2c2b264b814a046c1e92aa299ea11fbd7f9a7d9ee43f8016",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_9_alternative_1",
+          "description": "Presbytes is adopted as elderly. An ambassador interpretation is a distinct lexical/textual discussion and is not silently substituted.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.10",
+      "selected_formula_sha256": "babba60af7adf3475803b1620e1f36b436693878d0d4f4d01d48667f064bf207",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_10_alternative_1",
+          "description": "The spiritual relation can be explained as conversion or pastoral formation; the text does not specify its mechanism here.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.11",
+      "selected_formula_sha256": "9afa5d60db35e1b958aff1b45b8159e0109645ec97a9c1409f3c793db2ec6300",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_11_alternative_1",
+          "description": "The relevant kind of usefulness is contextual and not reduced to a fabricated financial productivity measure.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.12",
+      "selected_formula_sha256": "5169e0d3c5c4530e38dbb0fcc4a75563ee1d5aaa3eee1d40c0dba3b8137bfb8d",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_12_alternative_1",
+          "description": "The aorist can be read from the receiving reader's perspective; this changes the reference-time analysis without creating a second sending referent.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.13",
+      "selected_formula_sha256": "3440883bd031b37d8ef8d0fd33fd1e3bbdadd100aba0b9e16fac8402e3277ff3",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_13_alternative_1",
+          "description": "Boulomai may be characterized as desire, preference or deliberate wish; this profile deliberately avoids strengthening it to an implemented plan.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.14",
+      "selected_formula_sha256": "d9c2bda66fb74874ba15e410289c97f9e279ad17e60d72fd2a6e1450b6c9eeb0",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_14_alternative_1",
+          "description": "The negative indefinite can instead take wider scope over particular possible actions; nonfactive attitude semantics alone does not prove those scope readings equivalent.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_14_alternative_2",
+          "description": "An event-based analysis of the will or abstention is a distinct alternative; this selected formula-based purpose modifier does not claim that such an event token occurred.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.15",
+      "selected_formula_sha256": "28e36f68e66c710e5565c9d8008072cee19617527fdbed9b032779cd967bb8ad",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_15_alternative_1",
+          "description": "Perhaps may be taken to hedge the whole proposition rather than only the purpose explanation; that alternative would leave even the departure inside possibility.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_15_alternative_2",
+          "description": "Aionion can be taken as lifelong/enduring rather than unbounded later-time permanence; the temporal reading here is stated rather than treated as a proof of immortality. This alternative remains a pending interpretation-register entry, not a claim that all readings have been completed.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.16",
+      "selected_formula_sha256": "28e36f68e66c710e5565c9d8008072cee19617527fdbed9b032779cd967bb8ad",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_16_alternative_1",
+          "description": "Some or all beloved-brother appositions can project as actual background descriptions rather than remain within the purpose. This selected modal profile does not silently assert that projection.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_16_alternative_2",
+          "description": "In flesh can mark ordinary embodied/social relations rather than blood kinship; no shared biological parent is inferred. Alternative projection/scalar ASTs remain pending in the interpretation register rather than silently disappearing from the scope ledger.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.17",
+      "selected_formula_sha256": "0be26f19b2ece1394b4b99f9a88b97c340a24cd148d10a4d52499189323f2b0a",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_17_alternative_1",
+          "description": "The if-clause can be treated as a politeness presupposition or as a genuine condition; this implementation adopts an explicit conditional directive.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.18",
+      "selected_formula_sha256": "747dafa9ceba6d2ce3c2afd19c00bda5f25186564d35d3d0c80e8ae430afd474",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_18_alternative_1",
+          "description": "The indefinite can be represented as a dynamic discourse referent introduced by the conditional; the present universal-over-matters representation makes its dependent reuse explicit.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_18_alternative_2",
+          "description": "If the reference time is instead the addressee's performance situation, an at-or-after-time condition would allow immediate charging. This is a documented alternative temporal profile.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.19",
+      "selected_formula_sha256": "a1597408f87239070e90ca8c6e03f5a08cbd23c1be6a932027300c3f734bf581",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_19_alternative_1",
+          "description": "A narrowly literal purpose/negated-speech analysis of hina me lego would differ from this rhetorical reading and is not declared impossible.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_19_alternative_2",
+          "description": "Owing oneself is a relational obligation idiom; neither conversion history nor a monetary valuation is supplied by this verse alone.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.20",
+      "selected_formula_sha256": "640d3f06fd50dfad56266d1890f91d6b859d81e522a1d09b31bac8bef7a56216",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_20_alternative_1",
+          "description": "The verbal wordplay between onaimen and Onesimus is acknowledged as rhetoric; its auditory or persuasive effect is not a logical entailment.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.21",
+      "selected_formula_sha256": "fa7604a3e16ab85192ac26ac9fae6b82155433a0d52ea5d86954c9ee41464301",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_21_alternative_1",
+          "description": "A narrower comparison to the reception appeal alone, or to only the directives preceding 1:21, is an alternative to the selected whole-letter scope.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        },
+        {
+          "id": "Philemon_Phlm_1_21_alternative_2",
+          "description": "A purely scalar rather than inclusive-compliance reading of more could compare a different aggregate of actions. This register keeps that alternative visible rather than claiming equivalence.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.22",
+      "selected_formula_sha256": "644dea3e0e7b4807b6b288a65873c2e5509a0ae1c65efde25cee553a6c8af995",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_22_alternative_1",
+          "description": "Granted-to-you can be explained as release, restoration or being enabled to visit; the specified gracious restoration relation does not manufacture a named releasing official or deity.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.23",
+      "selected_formula_sha256": "fa19ff512e1a0274331e14b4971e5ccf5b0e003ec8737ebf40f445b4ab1e3b22",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_23_alternative_1",
+          "description": "Fellow-prisoner may have a figurative or literal captivity reading; the selected contextual imprisonment relation does not identify a historical institution.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.24",
+      "selected_formula_sha256": "8a910d874c4cf0bbf38b06cfaafc6b5b22c7f53f094035d117c44ee8fd70b86b",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_24_alternative_1",
+          "description": "The appositional co-workers can be analyzed as collective or distributive; the selected profile gives each of the four the stated relation.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "Phlm.1.25",
+      "selected_formula_sha256": "16bc0311feb0c863935b9d6633831ce60dedd973d3ff163a047b9c927ed427a8",
+      "author_selected_profile_covered": true,
+      "independent_human_review": false,
+      "alternatives": [
+        {
+          "id": "Philemon_Phlm_1_25_alternative_1",
+          "description": "A distributive reading of each addressee's spirit is an alternative to the selected collective singular.",
+          "status": "proposed_not_exhaustive",
+          "required_work": [
+            "philological_adjudication",
+            "explicit_AST_and_lexical_contract",
+            "source_component_grounding",
+            "typed_Lean_registration_and_round_trip"
+          ]
+        }
+      ]
+    }
+  ]
+}

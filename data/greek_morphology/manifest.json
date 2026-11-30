@@ -1,0 +1,384 @@
+{
+  "format_version": 1,
+  "source_commit": "713f28a3b7d4d66132f5aa809fa223fe79762e5d",
+  "source_path": "sources/Nestle1904/morph/Nestle1904.csv",
+  "source_bytes": 9098695,
+  "source_sha256": "3beee6abb6302f691110fe0fc949fc195593b999cf2d0e463c9b573c1bb67150",
+  "source_word_rows": 137779,
+  "token_records": 137779,
+  "books": [
+    {
+      "book": "Matt",
+      "verse_records": 1068,
+      "token_records": 18299,
+      "explicit_indeclinable_proper_name_tokens": 158
+    },
+    {
+      "book": "Mark",
+      "verse_records": 674,
+      "token_records": 11277,
+      "explicit_indeclinable_proper_name_tokens": 32
+    },
+    {
+      "book": "Luke",
+      "verse_records": 1149,
+      "token_records": 19456,
+      "explicit_indeclinable_proper_name_tokens": 208
+    },
+    {
+      "book": "John",
+      "verse_records": 879,
+      "token_records": 15643,
+      "explicit_indeclinable_proper_name_tokens": 65
+    },
+    {
+      "book": "Acts",
+      "verse_records": 1002,
+      "token_records": 18393,
+      "explicit_indeclinable_proper_name_tokens": 131
+    },
+    {
+      "book": "Rom",
+      "verse_records": 432,
+      "token_records": 7100,
+      "explicit_indeclinable_proper_name_tokens": 42
+    },
+    {
+      "book": "1Cor",
+      "verse_records": 437,
+      "token_records": 6820,
+      "explicit_indeclinable_proper_name_tokens": 5
+    },
+    {
+      "book": "2Cor",
+      "verse_records": 256,
+      "token_records": 4469,
+      "explicit_indeclinable_proper_name_tokens": 4
+    },
+    {
+      "book": "Gal",
+      "verse_records": 149,
+      "token_records": 2228,
+      "explicit_indeclinable_proper_name_tokens": 18
+    },
+    {
+      "book": "Eph",
+      "verse_records": 155,
+      "token_records": 2419,
+      "explicit_indeclinable_proper_name_tokens": 1
+    },
+    {
+      "book": "Phil",
+      "verse_records": 104,
+      "token_records": 1630,
+      "explicit_indeclinable_proper_name_tokens": 2
+    },
+    {
+      "book": "Col",
+      "verse_records": 95,
+      "token_records": 1575
+    },
+    {
+      "book": "1Thess",
+      "verse_records": 89,
+      "token_records": 1473
+    },
+    {
+      "book": "2Thess",
+      "verse_records": 47,
+      "token_records": 822
+    },
+    {
+      "book": "1Tim",
+      "verse_records": 113,
+      "token_records": 1588,
+      "explicit_indeclinable_proper_name_tokens": 2
+    },
+    {
+      "book": "2Tim",
+      "verse_records": 83,
+      "token_records": 1237,
+      "explicit_indeclinable_proper_name_tokens": 1
+    },
+    {
+      "book": "Titus",
+      "verse_records": 46,
+      "token_records": 658
+    },
+    {
+      "book": "Phlm",
+      "verse_records": 25,
+      "token_records": 335
+    },
+    {
+      "book": "Heb",
+      "verse_records": 303,
+      "token_records": 4955,
+      "explicit_indeclinable_proper_name_tokens": 56
+    },
+    {
+      "book": "Jas",
+      "verse_records": 108,
+      "token_records": 1739,
+      "explicit_indeclinable_proper_name_tokens": 5
+    },
+    {
+      "book": "1Pet",
+      "verse_records": 105,
+      "token_records": 1676,
+      "explicit_indeclinable_proper_name_tokens": 3
+    },
+    {
+      "book": "2Pet",
+      "verse_records": 61,
+      "token_records": 1098,
+      "explicit_indeclinable_proper_name_tokens": 5
+    },
+    {
+      "book": "1John",
+      "verse_records": 105,
+      "token_records": 2136,
+      "explicit_indeclinable_proper_name_tokens": 1
+    },
+    {
+      "book": "2John",
+      "verse_records": 13,
+      "token_records": 245
+    },
+    {
+      "book": "3John",
+      "verse_records": 15,
+      "token_records": 219
+    },
+    {
+      "book": "Jude",
+      "verse_records": 25,
+      "token_records": 457,
+      "explicit_indeclinable_proper_name_tokens": 6
+    },
+    {
+      "book": "Rev",
+      "verse_records": 405,
+      "token_records": 9832,
+      "explicit_indeclinable_proper_name_tokens": 28
+    }
+  ],
+  "book_count": 27,
+  "distinct_lemmas": 5401,
+  "distinct_surface_strings": 25215,
+  "observed_raw_codes": 1091,
+  "observed_atomic_codes": 1090,
+  "code_fields_total": 275558,
+  "present_code_fields": 275558,
+  "parsed_code_fields": 275558,
+  "unparsed_code_fields": 0,
+  "kernel_certificate_count": 1091,
+  "certificate_status": "generated; use lake build BibleLean.Linguistics.GreekMorphologyCertificates to verify",
+  "missing_source_fields": {
+    "reference": 0,
+    "text": 0,
+    "functional_morphology": 0,
+    "form_morphology": 0,
+    "strongs": 0,
+    "lemma": 0,
+    "normalized": 0
+  },
+  "functional_form_different_tokens": 1179,
+  "ambiguity_tokens": 1,
+  "encoding_note_field_occurrences": {
+    "omittedFiniteSeparator": 2,
+    "infinitiveExtraOutsideDocumentedPattern": 2
+  },
+  "column_count_histogram": {
+    "8": 137778,
+    "9": 1
+  },
+  "nonstandard_column_rows": [
+    {
+      "token_id": "NT:Matt.10.28:3",
+      "line": 5337,
+      "column_count": 9,
+      "extra_columns": [
+        "V-PEM-2P",
+        "V-PNM-2P"
+      ],
+      "raw_line": "Matt 10:28\tφοβεῖσθε\tV-PEM-2P@@V-PNM-2P\tV-PEM-2P@@V-PNM-2P\t5399\tφοβέω\tφοβεῖσθε\tV-PEM-2P\tV-PNM-2P\r\n"
+    }
+  ],
+  "nonempty_extra_column_code_candidates": 2,
+  "proper_name_explicit_tokens": 773,
+  "proper_name_explicit_lemmas": 180,
+  "capitalization_only_candidate_lemmas": 390,
+  "grammar_document_sha256": "777b2b93acddb162dad0cfa9ad83c1dba5064fd5930163704e7da02f7eeeddb8",
+  "limits": [
+    "Complete processing of the pinned corpus's word and morphology rows, not a claim that all source annotations are linguistically correct.",
+    "The documented morphology grammar is typed; sentence syntax, reference, sense, and truth conditions are not supplied by these tags.",
+    "Functional/form-oriented annotation differences and @@ alternatives remain explicit.",
+    "V-APS2P and infinitive extra information are explicit encoding notes, not silent repairs.",
+    "The source's normalized column is stored separately and is never substituted for original surface text.",
+    "Proper-name evidence is incomplete by source design; N-PRI is not an exhaustive named-entity inventory.",
+    "Kernel certificates cover distinct code-to-AST computations; the TSV-to-token correspondence is separately checked by exact byte offsets and regeneration."
+  ],
+  "generated_outputs": [
+    {
+      "path": "data/greek_morphology/tokens_Matt.jsonl",
+      "bytes": 20372595,
+      "sha256": "d12003a75c122bd0843864d8cd2d6aa9b45c66fd556564be89b36571985313d0"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Mark.jsonl",
+      "bytes": 12569577,
+      "sha256": "268dd572d8e78c683004c8e9819797293582300f0f53bd50366b087e1fdf2467"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Luke.jsonl",
+      "bytes": 21716555,
+      "sha256": "aef5de63081dad6dbd8685bda4dd401030681d8d57501ce1a227a76bc4e8d140"
+    },
+    {
+      "path": "data/greek_morphology/tokens_John.jsonl",
+      "bytes": 17442915,
+      "sha256": "9abf65bad1734dfb8b3ecedf0278e856c8651cf6571f3d49d48aefd11a3494a2"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Acts.jsonl",
+      "bytes": 20569924,
+      "sha256": "171cf3f2886b740edd1481eb4bbf6685b947efce782f6ee96641f82db47fb8e3"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Rom.jsonl",
+      "bytes": 7840644,
+      "sha256": "2de3d18cfc83c9d8f9d9b9acae56657a21f7da9023613f79784df940581a4bd6"
+    },
+    {
+      "path": "data/greek_morphology/tokens_1Cor.jsonl",
+      "bytes": 7546310,
+      "sha256": "e689823d0105269ff3705d3a9d7e32acf7ee6d47e94a12679a6099bc0a4ecc25"
+    },
+    {
+      "path": "data/greek_morphology/tokens_2Cor.jsonl",
+      "bytes": 4940895,
+      "sha256": "ea9447b1c57d19fa21b692948a639b8429057daf3755f298681da40d6f66d5f3"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Gal.jsonl",
+      "bytes": 2459139,
+      "sha256": "e48dc54257223baec2bbcce1e2fbc2b8924be56976bfd2e6ee30df5bd1ad88e8"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Eph.jsonl",
+      "bytes": 2681882,
+      "sha256": "089dabe33006a041116cce881d17b9c93f4f5d78882d7fd60b0c8652f0e6be1e"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Phil.jsonl",
+      "bytes": 1802401,
+      "sha256": "49f0c39a0479312a73a6d8a2485e4df76b0de6b5af30c527bdb01ac3fd2725c8"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Col.jsonl",
+      "bytes": 1749696,
+      "sha256": "89ab8109b0e52039362624f3945678422cccf2c20624b488e51fcc714b29fe60"
+    },
+    {
+      "path": "data/greek_morphology/tokens_1Thess.jsonl",
+      "bytes": 1635171,
+      "sha256": "5a32a35bb82494f63025ccfd55932f092af46972d300d5755ed95bb6178bda1d"
+    },
+    {
+      "path": "data/greek_morphology/tokens_2Thess.jsonl",
+      "bytes": 914186,
+      "sha256": "bc682a613e920c9d9bb73d7895c4b3db80768d07c669f1903bd2073ec09b6410"
+    },
+    {
+      "path": "data/greek_morphology/tokens_1Tim.jsonl",
+      "bytes": 1771803,
+      "sha256": "72192b1855e5e56b59806e8e1c415f285191fda3afe4215f9b1914c145b28b65"
+    },
+    {
+      "path": "data/greek_morphology/tokens_2Tim.jsonl",
+      "bytes": 1381220,
+      "sha256": "2a4fe5b7fba1ddbe21ee79771d12c78e972a08e8d8ac38d27af98b4e988d0bc4"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Titus.jsonl",
+      "bytes": 738040,
+      "sha256": "ae864b01e5a737212baea49b4c25f56f76efe1fd84e9253a85645672c6f7a355"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Phlm.jsonl",
+      "bytes": 371923,
+      "sha256": "fde7f896c961ae550f3df409783e48bf717e21421b964709bdef5eea13463452"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Heb.jsonl",
+      "bytes": 5514558,
+      "sha256": "e212b4f57269cf0ba25447808097a79efdf8bb7a5c3e7538772183c9cfe186c2"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Jas.jsonl",
+      "bytes": 1933934,
+      "sha256": "340317a78edec4e2dd6922dd3acb3de5bee4cd8d52620b38ff82f991d7369c71"
+    },
+    {
+      "path": "data/greek_morphology/tokens_1Pet.jsonl",
+      "bytes": 1868800,
+      "sha256": "53070cfff2673a9ad241dc5d03e2c211381392ea457a27234ebf04c326e3193d"
+    },
+    {
+      "path": "data/greek_morphology/tokens_2Pet.jsonl",
+      "bytes": 1230715,
+      "sha256": "b6059cf214a02f51838fba67a1416829d1c3e540f921630900890b5972243044"
+    },
+    {
+      "path": "data/greek_morphology/tokens_1John.jsonl",
+      "bytes": 2381876,
+      "sha256": "7e4809f85257994f48c36f63d8fa956d42de0a91f357be7bbb9e1d88be59f5c2"
+    },
+    {
+      "path": "data/greek_morphology/tokens_2John.jsonl",
+      "bytes": 272679,
+      "sha256": "f3a508062fab41ff010e0b9a8c46744a18ca662cdfffda9840586d8a0dd2d0e9"
+    },
+    {
+      "path": "data/greek_morphology/tokens_3John.jsonl",
+      "bytes": 245803,
+      "sha256": "f59795f2cb6e24cc87736d9a194011af995595bbe81c7b4caaa4aab2eee3b8ba"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Jude.jsonl",
+      "bytes": 513752,
+      "sha256": "59a29dd7c2546a52728376b5b33e3c63ccb0593be35231733c656999c85af51c"
+    },
+    {
+      "path": "data/greek_morphology/tokens_Rev.jsonl",
+      "bytes": 10911455,
+      "sha256": "dd7867b2a319b72ce2c00b75e80efbbd9a748baad8c9329ec1cecf0dfe41c086"
+    },
+    {
+      "path": "data/greek_morphology/lemmas.jsonl",
+      "bytes": 4240693,
+      "sha256": "9b23df7ae7f15bad12029528dbf005bc043f740a57387c091dcda4171a8654d3"
+    },
+    {
+      "path": "data/greek_morphology/codes.json",
+      "bytes": 1074058,
+      "sha256": "68cfcdbee133bdc4d9105998137ccc580fdbc96c7bd7a26ad4e3518033f01d15"
+    },
+    {
+      "path": "data/greek_morphology/proper_name_evidence.json",
+      "bytes": 69181,
+      "sha256": "e56cd37f45a1097f5f1d24bf30d85b0af84961caddc007c8e42f2898d32ec697"
+    },
+    {
+      "path": "data/greek_morphology/source_documents.json",
+      "bytes": 13982,
+      "sha256": "f70a779662c20e548810d77414de0458c087e8d535af320dda7428530a513786"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekMorphologyCertificates.lean",
+      "bytes": 159512,
+      "sha256": "b664a3992a614dbcf08004767c0fe897da734fedf9d671f77eea0385874e8157"
+    }
+  ]
+}

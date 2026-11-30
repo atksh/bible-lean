@@ -1,0 +1,74 @@
+name: Full corpus verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Initialize report slots for this CI run
+        run: |
+          python3 - <<'PYCI'
+          from datetime import datetime, timezone
+          import json
+          import os
+          from pathlib import Path
+          evidence = Path("evidence")
+          evidence.mkdir(exist_ok=True)
+          pending = {"status": "NOT_RUN", "full_acceptance": False,
+                     "workflow_run_id": os.environ["GITHUB_RUN_ID"],
+                     "workflow_run_attempt": os.environ["GITHUB_RUN_ATTEMPT"],
+                     "commit": os.environ["GITHUB_SHA"],
+                     "initialized_utc": datetime.now(timezone.utc).isoformat()}
+          reports = ["reproduction.json", "verification.json", "meaning-verification.json",
+                     "full-source-projection.json", "syntax-verification.json",
+                     "semantic-quality.json", "witnesses.json", "finite-meaning-work.json",
+                     "finite-work-controls.json", "philemon_alternatives.json",
+                     "per-theorem-axioms.json", "acceptance-summary.json"]
+          for name in reports:
+              (evidence / name).write_text(json.dumps(pending, indent=2) + "\n")
+          (evidence / "finite-meaning-work-queue.jsonl").write_text("")
+          for path in evidence.glob("*.log"):
+              path.unlink()
+          identity = {key: pending[key] for key in ["workflow_run_id", "workflow_run_attempt", "commit", "initialized_utc"]}
+          (evidence / "ci-run.json").write_text(json.dumps(identity, indent=2) + "\n")
+          PYCI
+      - run: python3 scripts/dev.py setup
+      - name: Run every required gate from a fresh checkout
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 scripts/dev.py verify -- --jobs 2 --witness-jobs 1 --discard-syntax-book-artifacts 2>&1 | tee evidence/ci-full-verification.log
+      - name: Preserve current-run reports including failed and NOT_RUN gates
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: full-verification-${{ github.sha }}
+          path: |
+            evidence/ci-run.json
+            evidence/reproduction.json
+            evidence/verification.json
+            evidence/meaning-verification.json
+            evidence/full-source-projection.json
+            evidence/syntax-verification.json
+            evidence/semantic-quality.json
+            evidence/witnesses.json
+            evidence/finite-meaning-work.json
+            evidence/finite-meaning-work-queue.jsonl
+            evidence/finite-work-controls.json
+            evidence/philemon_alternatives.json
+            evidence/per-theorem-axioms.json
+            evidence/acceptance-summary.json
+            evidence/*.log
+          if-no-files-found: error
+          retention-days: 30

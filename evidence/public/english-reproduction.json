@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "status": "PASS_FOR_REPRODUCTION_ONLY",
+  "full_acceptance": false,
+  "scope": "Regeneration of derived inputs from the bundled fixed source snapshots; no proof acceptance or human semantic review is asserted.",
+  "started_utc": "2026-11-30T00:43:21.114834+00:00",
+  "finished_utc": "2026-11-30T00:51:03.747163+00:00",
+  "network_required": false,
+  "steps": [
+    {
+      "script": "scripts/import_corpus.py",
+      "script_sha256": "d8553dd59a870f79c6c0c38f71e0595d6f288bb07b81c3caed1143d650b79b44",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_age_certificates.py",
+      "script_sha256": "c3d409cb93b3fbf90f0a8bfabf838c58fc9739c4863a44c44ffc700ca504693c",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/import_hebrew_morphology.py",
+      "script_sha256": "890b6d02fc76db6c930e3b431cc829454fe47ec40a254caebee1595945412f60",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_hebrew_tokens.py",
+      "script_sha256": "2629bc4a2d5e82e1170a4b8af6311d37c1679d727f0000c0a7a70e5c75c44c08",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/import_greek_morphology.py",
+      "script_sha256": "c00267090f6a842615110e1667a01d339993eaaa56504d6f7fbac291fdbabf4d",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_greek_tokens.py",
+      "script_sha256": "7e9b9efe9900dee678e653fd1ba33c04db43cd976f09687331b0339923102470",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/import_syntax.py",
+      "script_sha256": "417f2d1e88b38c6a4a4d667ccf4935dbec905a7b0b3961f23190cd95894c6e5f",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_syntax_trees.py",
+      "script_sha256": "c244ce9bc5324677cdf0543d10a06e53ae9a61f8828ea6260049cade5c141e4b",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/reproduce_proper_name_comparison.py",
+      "script_sha256": "f9eafbcffc6e9de7fc775aae4222dac22193de737dfe3960e7310c093583a6ae",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_full_source_certificates.py",
+      "script_sha256": "c2b084a5f720159f89a3f491376085d563a27fa2ba1120aaa06a6a3b91793625",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/extract_meaning_candidates.py",
+      "script_sha256": "4cb0500b836172830d157ca63204e9305af15ac6c8152394f7107540c4b86181",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_genesis_reading.py",
+      "script_sha256": "a55b4d08458832defb00b98cb63665998738623481228d38a567ed6748a52318",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_ruth_reading.py",
+      "script_sha256": "0b25e2c511bf642a6b7f8fad5f58375413897d345e8047d1450993657bdd5bd0",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_law_poetry.py",
+      "script_sha256": "7be7d9a47b89225af4a597e0937c14249ff28a9cca58480f0c42de006f55836c",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_first_john_reading.py",
+      "script_sha256": "a317f859a993f9e24b095cc3367bf0be3c4b0d8a380b04c3bb34f77eae481fa1",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_philemon_reading.py",
+      "script_sha256": "8b0e62cc1b80f95036ea694af76c47aff68d255f27c6d14309c9e0bcebda0b5b",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_second_john_reading.py",
+      "script_sha256": "9a28ba9b2d8ff043b7e78514c69ed1f0606c259016e349c316d8ff706afe723d",
+      "exit_code": 0
+    },
+    {
+      "script": "analysis/author_third_john_reading.py",
+      "script_sha256": "7dbf3c03c25b5b7be129f78a6e4ac3d05b7306c45e1b8f5d644fe90144361214",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_meaning_readings.py",
+      "script_sha256": "16cf049d9d665bf6523b812ca93ec99a06f303d5b1b4ca39ce87c6fdfe11bf3c",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/import_sinaiticus.py",
+      "script_sha256": "1eaaa2540e49d9c8451e9cfcf0b80f23e0d5a5a66f9eefeae038a6c60910507e",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/verify_scope.py",
+      "script_sha256": "c799712104c965a7450e8e3120147fdfa4edeb43d9af924503187dcd5d0e0937",
+      "exit_code": 0
+    },
+    {
+      "script": "scripts/generate_witness_lean.py",
+      "script_sha256": "ed22cd63a750e8cc8e4e91fd8cd3d51479115defa402ab21df663a1f0a68f5e5",
+      "exit_code": 0
+    }
+  ],
+  "source_preservation": {
+    "BibleLean_bytes_changed": false,
+    "bundled_source_bytes_changed": false,
+    "required_license_bytes_changed": false,
+    "changed_meaning_json_files": 7,
+    "meaning_json_structural_or_numeric_changes": 0,
+    "authoring_generators_ast_compared": 6,
+    "allowed_changes": "English prose, English metadata key suffixes, and prose punctuation; all non-prose AST structure and condition IDs remain unchanged."
+  },
+  "limits": [
+    "This is a completed scoped reproduction result, not the current full-controller outcome.",
+    "Raw local logs are excluded from version control; rerun the documented commands to produce diagnostics."
+  ]
+}

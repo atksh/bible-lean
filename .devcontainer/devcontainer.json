@@ -1,0 +1,16 @@
+{
+  "name": "Bible Lean research",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm@sha256:810cf704128b9d4fa64dc14576335655340871e7a2c046bb08f7952549cb92c5",
+  "postCreateCommand": "python3 scripts/dev.py setup",
+  "containerEnv": {
+    "ELAN_HOME": "${containerWorkspaceFolder}/.cache/development/elan"
+  },
+  "remoteEnv": {
+    "PATH": "${containerWorkspaceFolder}/.cache/development/elan/bin:${containerEnv:PATH}"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["leanprover.lean4", "ms-python.python"]
+    }
+  }
+}

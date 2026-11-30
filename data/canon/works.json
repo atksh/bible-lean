@@ -1,0 +1,573 @@
+{
+  "format_version": 1,
+  "identity_policy": "Work labels identify catalogued literary units, not historical authors/persons or a universally authoritative text. Canon status belongs to a source-specific profile.",
+  "works": [
+    {
+      "kind": "book",
+      "label_en": "Genesis",
+      "scope_group": "core_old_testament",
+      "work_id": "Gen"
+    },
+    {
+      "kind": "book",
+      "label_en": "Exodus",
+      "scope_group": "core_old_testament",
+      "work_id": "Exod"
+    },
+    {
+      "kind": "book",
+      "label_en": "Leviticus",
+      "scope_group": "core_old_testament",
+      "work_id": "Lev"
+    },
+    {
+      "kind": "book",
+      "label_en": "Numbers",
+      "scope_group": "core_old_testament",
+      "work_id": "Num"
+    },
+    {
+      "kind": "book",
+      "label_en": "Deuteronomy",
+      "scope_group": "core_old_testament",
+      "work_id": "Deut"
+    },
+    {
+      "kind": "book",
+      "label_en": "Joshua",
+      "scope_group": "core_old_testament",
+      "work_id": "Josh"
+    },
+    {
+      "kind": "book",
+      "label_en": "Judges",
+      "scope_group": "core_old_testament",
+      "work_id": "Judg"
+    },
+    {
+      "kind": "book",
+      "label_en": "Ruth",
+      "scope_group": "core_old_testament",
+      "work_id": "Ruth"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Samuel",
+      "scope_group": "core_old_testament",
+      "work_id": "1Sam"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Samuel",
+      "scope_group": "core_old_testament",
+      "work_id": "2Sam"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Kings",
+      "scope_group": "core_old_testament",
+      "work_id": "1Kgs"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Kings",
+      "scope_group": "core_old_testament",
+      "work_id": "2Kgs"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Chronicles",
+      "scope_group": "core_old_testament",
+      "work_id": "1Chr"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Chronicles",
+      "scope_group": "core_old_testament",
+      "work_id": "2Chr"
+    },
+    {
+      "kind": "book",
+      "label_en": "Ezra",
+      "scope_group": "core_old_testament",
+      "work_id": "Ezra"
+    },
+    {
+      "kind": "book",
+      "label_en": "Nehemiah",
+      "scope_group": "core_old_testament",
+      "work_id": "Neh"
+    },
+    {
+      "kind": "book",
+      "label_en": "Esther",
+      "scope_group": "core_old_testament",
+      "work_id": "Esth"
+    },
+    {
+      "kind": "book",
+      "label_en": "Job",
+      "scope_group": "core_old_testament",
+      "work_id": "Job"
+    },
+    {
+      "kind": "book",
+      "label_en": "Psalms",
+      "scope_group": "core_old_testament",
+      "work_id": "Ps"
+    },
+    {
+      "kind": "book",
+      "label_en": "Proverbs",
+      "scope_group": "core_old_testament",
+      "work_id": "Prov"
+    },
+    {
+      "kind": "book",
+      "label_en": "Ecclesiastes",
+      "scope_group": "core_old_testament",
+      "work_id": "Eccl"
+    },
+    {
+      "kind": "book",
+      "label_en": "Song of Songs",
+      "scope_group": "core_old_testament",
+      "work_id": "Song"
+    },
+    {
+      "kind": "book",
+      "label_en": "Isaiah",
+      "scope_group": "core_old_testament",
+      "work_id": "Isa"
+    },
+    {
+      "kind": "book",
+      "label_en": "Jeremiah",
+      "scope_group": "core_old_testament",
+      "work_id": "Jer"
+    },
+    {
+      "kind": "book",
+      "label_en": "Lamentations",
+      "scope_group": "core_old_testament",
+      "work_id": "Lam"
+    },
+    {
+      "kind": "book",
+      "label_en": "Ezekiel",
+      "scope_group": "core_old_testament",
+      "work_id": "Ezek"
+    },
+    {
+      "kind": "book",
+      "label_en": "Daniel",
+      "scope_group": "core_old_testament",
+      "work_id": "Dan"
+    },
+    {
+      "kind": "book",
+      "label_en": "Hosea",
+      "scope_group": "core_old_testament",
+      "work_id": "Hos"
+    },
+    {
+      "kind": "book",
+      "label_en": "Joel",
+      "scope_group": "core_old_testament",
+      "work_id": "Joel"
+    },
+    {
+      "kind": "book",
+      "label_en": "Amos",
+      "scope_group": "core_old_testament",
+      "work_id": "Amos"
+    },
+    {
+      "kind": "book",
+      "label_en": "Obadiah",
+      "scope_group": "core_old_testament",
+      "work_id": "Obad"
+    },
+    {
+      "kind": "book",
+      "label_en": "Jonah",
+      "scope_group": "core_old_testament",
+      "work_id": "Jonah"
+    },
+    {
+      "kind": "book",
+      "label_en": "Micah",
+      "scope_group": "core_old_testament",
+      "work_id": "Mic"
+    },
+    {
+      "kind": "book",
+      "label_en": "Nahum",
+      "scope_group": "core_old_testament",
+      "work_id": "Nah"
+    },
+    {
+      "kind": "book",
+      "label_en": "Habakkuk",
+      "scope_group": "core_old_testament",
+      "work_id": "Hab"
+    },
+    {
+      "kind": "book",
+      "label_en": "Zephaniah",
+      "scope_group": "core_old_testament",
+      "work_id": "Zeph"
+    },
+    {
+      "kind": "book",
+      "label_en": "Haggai",
+      "scope_group": "core_old_testament",
+      "work_id": "Hag"
+    },
+    {
+      "kind": "book",
+      "label_en": "Zechariah",
+      "scope_group": "core_old_testament",
+      "work_id": "Zech"
+    },
+    {
+      "kind": "book",
+      "label_en": "Malachi",
+      "scope_group": "core_old_testament",
+      "work_id": "Mal"
+    },
+    {
+      "kind": "book",
+      "label_en": "Matthew",
+      "scope_group": "core_new_testament",
+      "work_id": "Matt"
+    },
+    {
+      "kind": "book",
+      "label_en": "Mark",
+      "scope_group": "core_new_testament",
+      "work_id": "Mark"
+    },
+    {
+      "kind": "book",
+      "label_en": "Luke",
+      "scope_group": "core_new_testament",
+      "work_id": "Luke"
+    },
+    {
+      "kind": "book",
+      "label_en": "John",
+      "scope_group": "core_new_testament",
+      "work_id": "John"
+    },
+    {
+      "kind": "book",
+      "label_en": "Acts",
+      "scope_group": "core_new_testament",
+      "work_id": "Acts"
+    },
+    {
+      "kind": "book",
+      "label_en": "Romans",
+      "scope_group": "core_new_testament",
+      "work_id": "Rom"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Corinthians",
+      "scope_group": "core_new_testament",
+      "work_id": "1Cor"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Corinthians",
+      "scope_group": "core_new_testament",
+      "work_id": "2Cor"
+    },
+    {
+      "kind": "book",
+      "label_en": "Galatians",
+      "scope_group": "core_new_testament",
+      "work_id": "Gal"
+    },
+    {
+      "kind": "book",
+      "label_en": "Ephesians",
+      "scope_group": "core_new_testament",
+      "work_id": "Eph"
+    },
+    {
+      "kind": "book",
+      "label_en": "Philippians",
+      "scope_group": "core_new_testament",
+      "work_id": "Phil"
+    },
+    {
+      "kind": "book",
+      "label_en": "Colossians",
+      "scope_group": "core_new_testament",
+      "work_id": "Col"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Thessalonians",
+      "scope_group": "core_new_testament",
+      "work_id": "1Thess"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Thessalonians",
+      "scope_group": "core_new_testament",
+      "work_id": "2Thess"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Timothy",
+      "scope_group": "core_new_testament",
+      "work_id": "1Tim"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Timothy",
+      "scope_group": "core_new_testament",
+      "work_id": "2Tim"
+    },
+    {
+      "kind": "book",
+      "label_en": "Titus",
+      "scope_group": "core_new_testament",
+      "work_id": "Titus"
+    },
+    {
+      "kind": "book",
+      "label_en": "Philemon",
+      "scope_group": "core_new_testament",
+      "work_id": "Phlm"
+    },
+    {
+      "kind": "book",
+      "label_en": "Hebrews",
+      "scope_group": "core_new_testament",
+      "work_id": "Heb"
+    },
+    {
+      "kind": "book",
+      "label_en": "James",
+      "scope_group": "core_new_testament",
+      "work_id": "Jas"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 Peter",
+      "scope_group": "core_new_testament",
+      "work_id": "1Pet"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 Peter",
+      "scope_group": "core_new_testament",
+      "work_id": "2Pet"
+    },
+    {
+      "kind": "book",
+      "label_en": "1 John",
+      "scope_group": "core_new_testament",
+      "work_id": "1John"
+    },
+    {
+      "kind": "book",
+      "label_en": "2 John",
+      "scope_group": "core_new_testament",
+      "work_id": "2John"
+    },
+    {
+      "kind": "book",
+      "label_en": "3 John",
+      "scope_group": "core_new_testament",
+      "work_id": "3John"
+    },
+    {
+      "kind": "book",
+      "label_en": "Jude",
+      "scope_group": "core_new_testament",
+      "work_id": "Jude"
+    },
+    {
+      "kind": "book",
+      "label_en": "Revelation",
+      "scope_group": "core_new_testament",
+      "work_id": "Rev"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Tobit",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Tob"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Judith",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Jdt"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Wisdom of Solomon",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Wis"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Sirach / Ecclesiasticus",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Sir"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Baruch",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Bar"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "1 Maccabees",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "1Macc"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "2 Maccabees",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "2Macc"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "3 Maccabees",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "3Macc"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "4 Maccabees",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "4Macc"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "1 Esdras (Greek)",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "1EsdGr"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "2 Esdras (Latin/English numbering)",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "2EsdLat"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book_or_ode",
+      "label_en": "Prayer of Manasseh",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "PrMan"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Letter of Jeremiah",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "EpJer"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Greek additions to Esther",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "AddEsth"
+    },
+    {
+      "canonical_by_default": false,
+      "components": [
+        "PrAzarSong3",
+        "Sus",
+        "Bel"
+      ],
+      "kind": "component_group",
+      "label_en": "Greek additions to Daniel (group)",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "AddDan"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Prayer of Azariah and Song of the Three Youths",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "PrAzarSong3"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Susanna",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Sus"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Bel and the Dragon",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Bel"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "text_component",
+      "label_en": "Psalm 151",
+      "note": "A component can be printed within another counted book; do not add its count to a canonical book total automatically.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Ps151"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Epistle of Barnabas",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Barn"
+    },
+    {
+      "canonical_by_default": false,
+      "kind": "book",
+      "label_en": "Shepherd of Hermas",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "Herm"
+    },
+    {
+      "canonical_by_default": false,
+      "components": [
+        "Ezra",
+        "Neh"
+      ],
+      "kind": "compound_work",
+      "label_en": "Greek Esdras B / Ezra-Nehemiah",
+      "note": "Textual correspondence; chapter/verse alignment remains explicit and is not inferred from the label 2 Esdras.",
+      "scope_group": "additional_or_distinct_text_unit",
+      "work_id": "EzraNehGr"
+    }
+  ]
+}

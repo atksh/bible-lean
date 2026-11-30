@@ -1,0 +1,524 @@
+{
+  "status": "passed",
+  "book_count": 27,
+  "records_compared": 137779,
+  "parallel_audit_jobs": 8,
+  "kernel_trust_level": 0,
+  "books": [
+    {
+      "book": "Matt",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Matt project_declarations=76021 all_safe_roots=21291 theorems=7827 runtime_helpers_excluded=54730 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22723 replayed_theorems=8200 replayed_project_roots=21291 replay_input_declarations=22723 replay_environment_declarations=446819 replay_axioms=[propext] replay_runtime_excluded=312203 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=111257 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22536",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 18299,
+        "books": [
+          "Matt"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 1057524,
+        "export_sha256": "94e2387b8e3e8e142e11b8366d34995e13d172bf160fe558ec301fe2f6c5a683",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Mark",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Mark project_declarations=75925 all_safe_roots=21255 theorems=7815 runtime_helpers_excluded=54670 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22498 replayed_theorems=8125 replayed_project_roots=21255 replay_input_declarations=22498 replay_environment_declarations=431714 replay_axioms=[propext] replay_runtime_excluded=297323 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=109597 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22311",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 11277,
+        "books": [
+          "Mark"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 658449,
+        "export_sha256": "dc71c91fe5928fa50c40c00444c0d7fbc27ede29effc140e1105ff3db25b4712",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Luke",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Luke project_declarations=75989 all_safe_roots=21279 theorems=7823 runtime_helpers_excluded=54710 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22726 replayed_theorems=8201 replayed_project_roots=21279 replay_input_declarations=22726 replay_environment_declarations=449223 replay_axioms=[propext] replay_runtime_excluded=314604 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=112266 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22539",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 19456,
+        "books": [
+          "Luke"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 1136997,
+        "export_sha256": "20ded0b48395f2dfd3f9f2f7425ac036180f34f091b9d6cf14510593f2342103",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "John",
+      "module": "BibleLean.Linguistics.GreekTokens.B_John",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:John project_declarations=75965 all_safe_roots=21270 theorems=7820 runtime_helpers_excluded=54695 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22624 replayed_theorems=8167 replayed_project_roots=21270 replay_input_declarations=22624 replay_environment_declarations=441024 replay_axioms=[propext] replay_runtime_excluded=306507 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=111057 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22437",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 15643,
+        "books": [
+          "John"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 907455,
+        "export_sha256": "ae3d55630d4986dd0c0196a71905520267e4a3eca354b0bfa8e3dc192c1ab130",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Acts",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Acts project_declarations=76021 all_safe_roots=21291 theorems=7827 runtime_helpers_excluded=54730 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22720 replayed_theorems=8199 replayed_project_roots=21291 replay_input_declarations=22720 replay_environment_declarations=446928 replay_axioms=[propext] replay_runtime_excluded=312315 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=112489 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22533",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 18393,
+        "books": [
+          "Acts"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 1078417,
+        "export_sha256": "839d3f5c1b6695db8ae2277e677ad481363b3c8217ec9e1eb810417b55f32371",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Rom",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Rom project_declarations=75925 all_safe_roots=21255 theorems=7815 runtime_helpers_excluded=54670 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22405 replayed_theorems=8094 replayed_project_roots=21255 replay_input_declarations=22405 replay_environment_declarations=422839 replay_axioms=[propext] replay_runtime_excluded=288541 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=108737 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22218",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 7100,
+        "books": [
+          "Rom"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 399829,
+        "export_sha256": "155373b0cd1e42fceb4f9e8d318f04908fb877c58952489af8acac42cfc70603",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "1Cor",
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:1Cor project_declarations=75925 all_safe_roots=21255 theorems=7815 runtime_helpers_excluded=54670 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22390 replayed_theorems=8089 replayed_project_roots=21255 replay_input_declarations=22390 replay_environment_declarations=422239 replay_axioms=[propext] replay_runtime_excluded=287956 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=108940 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22203",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 6820,
+        "books": [
+          "1Cor"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 391627,
+        "export_sha256": "fb5b6d36f018cb25c62d00fc212c12a15112fb7be0799c22eba09b630dc9055b",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "2Cor",
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:2Cor project_declarations=75901 all_safe_roots=21246 theorems=7812 runtime_helpers_excluded=54655 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22327 replayed_theorems=8068 replayed_project_roots=21246 replay_input_declarations=22327 replay_environment_declarations=417170 replay_axioms=[propext] replay_runtime_excluded=282950 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=109488 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22140",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 4469,
+        "books": [
+          "2Cor"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 257508,
+        "export_sha256": "e6147d1ec9bfae3196ef4537283917ffd8591d0a93a817bbfb957b3430c8c599",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Gal",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Gal project_declarations=75845 all_safe_roots=21225 theorems=7805 runtime_helpers_excluded=54620 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22243 replayed_theorems=8040 replayed_project_roots=21225 replay_input_declarations=22243 replay_environment_declarations=412336 replay_axioms=[propext] replay_runtime_excluded=278200 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=64655 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22056",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 2228,
+        "books": [
+          "Gal"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 127702,
+        "export_sha256": "eee0579878986182c72b5c9f389852d85084d1468d49808b5f4326028f52ce48",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Eph",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Eph project_declarations=75845 all_safe_roots=21225 theorems=7805 runtime_helpers_excluded=54620 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22246 replayed_theorems=8041 replayed_project_roots=21225 replay_input_declarations=22246 replay_environment_declarations=412733 replay_axioms=[propext] replay_runtime_excluded=278594 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=62550 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22059",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 2419,
+        "books": [
+          "Eph"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 137194,
+        "export_sha256": "082e7b05af64df7cdc4cd3e0d704f4532d3b70b5b9b1957222d434132de5f3ed",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Phil",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phil",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Phil project_declarations=75829 all_safe_roots=21219 theorems=7803 runtime_helpers_excluded=54610 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22216 replayed_theorems=8031 replayed_project_roots=21219 replay_input_declarations=22216 replay_environment_declarations=411016 replay_axioms=[propext] replay_runtime_excluded=276907 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=64323 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22029",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1630,
+        "books": [
+          "Phil"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 94457,
+        "export_sha256": "0cd935d572d5b81ccc871eb5e5bbdb820d668010ee739a1b04af4d2498d04865",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Col",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Col",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Col project_declarations=75829 all_safe_roots=21219 theorems=7803 runtime_helpers_excluded=54610 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22219 replayed_theorems=8032 replayed_project_roots=21219 replay_input_declarations=22219 replay_environment_declarations=410906 replay_axioms=[propext] replay_runtime_excluded=276794 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=65105 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22032",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1575,
+        "books": [
+          "Col"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 89717,
+        "export_sha256": "59862270a11867aab91a2caad5ba8837740dca1797d9a96cb9fba2f2ce27727c",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "1Thess",
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:1Thess project_declarations=75837 all_safe_roots=21222 theorems=7804 runtime_helpers_excluded=54615 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22219 replayed_theorems=8032 replayed_project_roots=21222 replay_input_declarations=22219 replay_environment_declarations=410695 replay_axioms=[propext] replay_runtime_excluded=276583 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=66933 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22032",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1473,
+        "books": [
+          "1Thess"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 87879,
+        "export_sha256": "3decbbf03a151741d2aa0403c92f8f5533f32d843d3bcd13d3608f15d0ce3282",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "2Thess",
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Thess",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:2Thess project_declarations=75821 all_safe_roots=21216 theorems=7802 runtime_helpers_excluded=54605 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22195 replayed_theorems=8024 replayed_project_roots=21216 replay_input_declarations=22195 replay_environment_declarations=409281 replay_axioms=[propext] replay_runtime_excluded=275193 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=62331 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22008",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 822,
+        "books": [
+          "2Thess"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 49098,
+        "export_sha256": "12d408f67de559bf35471cec9706bf5400bbe1d614a87b6eefe0c4b082a03e4a",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "1Tim",
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:1Tim project_declarations=75845 all_safe_roots=21225 theorems=7805 runtime_helpers_excluded=54620 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22225 replayed_theorems=8034 replayed_project_roots=21225 replay_input_declarations=22225 replay_environment_declarations=410966 replay_axioms=[propext] replay_runtime_excluded=276848 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=64463 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22038",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1588,
+        "books": [
+          "1Tim"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 93983,
+        "export_sha256": "a096b0709239737d387c1bb3955a5d966a1bcf6ea66227ae9dbc91bdc23024cd",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "2Tim",
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Tim",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:2Tim project_declarations=75829 all_safe_roots=21219 theorems=7803 runtime_helpers_excluded=54610 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22207 replayed_theorems=8028 replayed_project_roots=21219 replay_input_declarations=22207 replay_environment_declarations=410182 replay_axioms=[propext] replay_runtime_excluded=276082 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=65057 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22020",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1237,
+        "books": [
+          "2Tim"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 73029,
+        "export_sha256": "16d4264b4616e44176f0e0d728fb7125f81821a8af32a1e238956041cd5ae767",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Titus",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Titus",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Titus project_declarations=75821 all_safe_roots=21216 theorems=7802 runtime_helpers_excluded=54605 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22189 replayed_theorems=8022 replayed_project_roots=21216 replay_input_declarations=22189 replay_environment_declarations=408934 replay_axioms=[propext] replay_runtime_excluded=274852 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=84851 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22002",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 658,
+        "books": [
+          "Titus"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 39561,
+        "export_sha256": "f4e75c5eea3ae5de95f8a232199ce926beb4d3997c2514a8d6ab87913a7f9009",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Phlm",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phlm",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Phlm project_declarations=75805 all_safe_roots=21210 theorems=7800 runtime_helpers_excluded=54595 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22174 replayed_theorems=8017 replayed_project_roots=21210 replay_input_declarations=22174 replay_environment_declarations=408224 replay_axioms=[propext] replay_runtime_excluded=274157 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=83784 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=21987",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 335,
+        "books": [
+          "Phlm"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 19446,
+        "export_sha256": "00bc1c463bf0b7d0cdd23f62560072eec9e04dddc321b6e95fa93969749ba1cd",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Heb",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Heb project_declarations=75901 all_safe_roots=21246 theorems=7812 runtime_helpers_excluded=54655 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22336 replayed_theorems=8071 replayed_project_roots=21246 replay_input_declarations=22336 replay_environment_declarations=418216 replay_axioms=[propext] replay_runtime_excluded=283987 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=90023 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22149",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 4955,
+        "books": [
+          "Heb"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 287689,
+        "export_sha256": "aa283834641ecdcced987b19b4b340a29b0ead3fbfeb778f4e6cc451508407f7",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Jas",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Jas project_declarations=75837 all_safe_roots=21222 theorems=7804 runtime_helpers_excluded=54615 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22228 replayed_theorems=8035 replayed_project_roots=21222 replay_input_declarations=22228 replay_environment_declarations=411273 replay_axioms=[propext] replay_runtime_excluded=277152 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=89756 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22041",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1739,
+        "books": [
+          "Jas"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 100243,
+        "export_sha256": "bd439c8e452da671e432208809b5fb318f72afcf9d0c752b3ddb9a29ddfccf42",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "1Pet",
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:1Pet project_declarations=75837 all_safe_roots=21222 theorems=7804 runtime_helpers_excluded=54615 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22225 replayed_theorems=8034 replayed_project_roots=21222 replay_input_declarations=22225 replay_environment_declarations=411135 replay_axioms=[propext] replay_runtime_excluded=277017 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=88746 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22038",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1676,
+        "books": [
+          "1Pet"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 98201,
+        "export_sha256": "794f4cfd2230e354b562b9299b5ef5fcd9c7a9be80abca218dc905acc5252b74",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "2Pet",
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Pet",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:2Pet project_declarations=75821 all_safe_roots=21216 theorems=7802 runtime_helpers_excluded=54605 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22201 replayed_theorems=8026 replayed_project_roots=21216 replay_input_declarations=22201 replay_environment_declarations=409865 replay_axioms=[propext] replay_runtime_excluded=275771 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=93211 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22014",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 1098,
+        "books": [
+          "2Pet"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 64829,
+        "export_sha256": "3de15d6783818d3b494832c3cbf24d1b0f3187ccfb0620ef352e73a4b0e5f4f3",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "1John",
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:1John project_declarations=75837 all_safe_roots=21222 theorems=7804 runtime_helpers_excluded=54615 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22234 replayed_theorems=8037 replayed_project_roots=21222 replay_input_declarations=22234 replay_environment_declarations=412082 replay_axioms=[propext] replay_runtime_excluded=277955 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=90905 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22047",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 2136,
+        "books": [
+          "1John"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 125305,
+        "export_sha256": "5e277520e1865ba5b840118c2712ff23b1be06aee21adbf3ec7d7ad1df895d82",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "2John",
+      "module": "BibleLean.Linguistics.GreekTokens.B_2John",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:2John project_declarations=75805 all_safe_roots=21210 theorems=7800 runtime_helpers_excluded=54595 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22171 replayed_theorems=8016 replayed_project_roots=21210 replay_input_declarations=22171 replay_environment_declarations=408023 replay_axioms=[propext] replay_runtime_excluded=273959 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=91724 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=21984",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 245,
+        "books": [
+          "2John"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 14471,
+        "export_sha256": "021aad31c0753c13fb7ec31d5f040d13e6e418e859aa9eece3859bb4fd04f030",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "3John",
+      "module": "BibleLean.Linguistics.GreekTokens.B_3John",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:3John project_declarations=75805 all_safe_roots=21210 theorems=7800 runtime_helpers_excluded=54595 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22171 replayed_theorems=8016 replayed_project_roots=21210 replay_input_declarations=22171 replay_environment_declarations=407973 replay_axioms=[propext] replay_runtime_excluded=273909 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=106991 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=21984",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 219,
+        "books": [
+          "3John"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 13212,
+        "export_sha256": "19330e1724fafe5d61b7a198364ad18d130f3279020d56176fa83efc319741d2",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Jude",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jude",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Jude project_declarations=75805 all_safe_roots=21210 theorems=7800 runtime_helpers_excluded=54595 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22177 replayed_theorems=8018 replayed_project_roots=21210 replay_input_declarations=22177 replay_environment_declarations=408477 replay_axioms=[propext] replay_runtime_excluded=274407 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=107808 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=21990",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 457,
+        "books": [
+          "Jude"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 27149,
+        "export_sha256": "607c029a57897a948220126b3e59f83ec4de314be445c6fe37ca16f446d69d5e",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    },
+    {
+      "book": "Rev",
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev",
+      "kernel_trust_level": 0,
+      "kernel_audit": "AUDIT_PASS label=greek:Rev project_declarations=75973 all_safe_roots=21273 theorems=7821 runtime_helpers_excluded=54700 actual_axioms=[propext] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=22492 replayed_theorems=8123 replayed_project_roots=21273 replay_input_declarations=22492 replay_environment_declarations=428531 replay_axioms=[propext] replay_runtime_excluded=294146 replay_partial_excluded=2112 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=103897 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=187 kernel_literal_checked_declarations=187 replay_remaining_input_declarations=22305",
+      "fresh_kernel_replay": true,
+      "source_comparison": {
+        "status": "passed",
+        "records_compared": 9832,
+        "books": [
+          "Rev"
+        ],
+        "comparison": "All source-order token references, ordinals, TSV line numbers, finite indexes, resolved raw lemmas and morphology codes, and exact extra columns",
+        "export_bytes": 562744,
+        "export_sha256": "e5f540070827e73c3a3b2a4b0e8210fa5d49a7fae0622733c16977b66bd96030",
+        "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+        "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+      }
+    }
+  ],
+  "audit_support_sha256": "d9187b04e9805c3a7f5764081bc1e4865c1d99b15036f145c07e5e07732ab8a0",
+  "lean_manifest_sha256": "d1ab7ab0b82602fdbdf988b013f7322c2bec966e1147d89fac7d744d481f3cfe"
+}

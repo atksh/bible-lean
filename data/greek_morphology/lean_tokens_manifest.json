@@ -1,0 +1,3754 @@
+{
+  "token_count": 137779,
+  "code_count": 1091,
+  "lemma_count": 5401,
+  "book_count": 27,
+  "chapter_shards": 260,
+  "dictionary_modules": [
+    "BibleLean.Linguistics.GreekLexicon.Code_000",
+    "BibleLean.Linguistics.GreekLexicon.Code_001",
+    "BibleLean.Linguistics.GreekLexicon.Code_002",
+    "BibleLean.Linguistics.GreekLexicon.Code_003",
+    "BibleLean.Linguistics.GreekLexicon.Code_004",
+    "BibleLean.Linguistics.GreekLexicon.Code_005",
+    "BibleLean.Linguistics.GreekLexicon.Code_006",
+    "BibleLean.Linguistics.GreekLexicon.Code_007",
+    "BibleLean.Linguistics.GreekLexicon.Code_008",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_000",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_001",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_002",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_003",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_004",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_005",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_006",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_007",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_008",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_009",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_010",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_011",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_012",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_013",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_014",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_015",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_016",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_017",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_018",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_019",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_020",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_021",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_022",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_023",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_024",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_025",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_026",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_027",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_028",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_029",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_030",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_031",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_032",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_033",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_034",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_035",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_036",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_037",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_038",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_039",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_040",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_041",
+    "BibleLean.Linguistics.GreekLexicon.Lemma_042"
+  ],
+  "index_construction": "Shared Fin constructors with explicit checked < bounds; no modulo wrapping",
+  "surface_storage": "Surface strings remain in the original source/corpus; tokens preserve source ref/word index/TSV line",
+  "code_certification": "Each CertifiedCode stores an existing kernel-checked parseCode equation",
+  "count_theorem": "BibleLean.Linguistics.GreekCorpus.tokenCount_eq",
+  "export_entry": "scripts/ExportGreekTokens.lean",
+  "axiom_audit_entry": "scripts/AuditGreekTokens.lean",
+  "book_verification_command": "python3 scripts/generate_greek_tokens.py --export-books EXPORT_DIRECTORY --lake LAKE_EXECUTABLE",
+  "export_validation": "python3 scripts/generate_greek_tokens.py --verify-export EXPORT.tsv",
+  "chapters": [
+    {
+      "book": "Matt",
+      "chapter": 1,
+      "tokens": 436,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C001.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 2,
+      "tokens": 457,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C002.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 3,
+      "tokens": 327,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C003.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 4,
+      "tokens": 429,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C004.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 5,
+      "tokens": 823,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C005.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 6,
+      "tokens": 650,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C006.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 7,
+      "tokens": 516,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C007.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 8,
+      "tokens": 582,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C008.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 9,
+      "tokens": 644,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C009.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 10,
+      "tokens": 722,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C010.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 11,
+      "tokens": 492,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C011.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 12,
+      "tokens": 905,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C012.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 13,
+      "tokens": 1074,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C013.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 14,
+      "tokens": 558,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C014.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 15,
+      "tokens": 612,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C015.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 16,
+      "tokens": 526,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C016.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 17,
+      "tokens": 494,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C017",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C017.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 18,
+      "tokens": 667,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C018",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C018.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 19,
+      "tokens": 527,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C019",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C019.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 20,
+      "tokens": 539,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C020",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C020.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 21,
+      "tokens": 864,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C021",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C021.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 22,
+      "tokens": 659,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C022",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C022.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 23,
+      "tokens": 652,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C023",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C023.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 24,
+      "tokens": 823,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C024",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C024.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 25,
+      "tokens": 750,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C025",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C025.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 26,
+      "tokens": 1239,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C026",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C026.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 27,
+      "tokens": 1005,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C027",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C027.lean"
+    },
+    {
+      "book": "Matt",
+      "chapter": 28,
+      "tokens": 327,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Matt_C028",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C028.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 1,
+      "tokens": 701,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C001.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 2,
+      "tokens": 541,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C002.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 3,
+      "tokens": 539,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C003.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 4,
+      "tokens": 688,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C004.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 5,
+      "tokens": 699,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C005.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 6,
+      "tokens": 981,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C006.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 7,
+      "tokens": 603,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C007.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 8,
+      "tokens": 630,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C008.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 9,
+      "tokens": 861,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C009.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 10,
+      "tokens": 878,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C010.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 11,
+      "tokens": 563,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C011.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 12,
+      "tokens": 791,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C012.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 13,
+      "tokens": 603,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C013.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 14,
+      "tokens": 1196,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C014.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 15,
+      "tokens": 667,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C015.lean"
+    },
+    {
+      "book": "Mark",
+      "chapter": 16,
+      "tokens": 336,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Mark_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C016.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 1,
+      "tokens": 1185,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C001.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 2,
+      "tokens": 848,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C002.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 3,
+      "tokens": 588,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C003.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 4,
+      "tokens": 769,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C004.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 5,
+      "tokens": 751,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C005.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 6,
+      "tokens": 924,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C006.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 7,
+      "tokens": 890,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C007.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 8,
+      "tokens": 1079,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C008.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 9,
+      "tokens": 1148,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C009.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 10,
+      "tokens": 786,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C010.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 11,
+      "tokens": 981,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C011.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 12,
+      "tokens": 1041,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C012.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 13,
+      "tokens": 663,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C013.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 14,
+      "tokens": 610,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C014.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 15,
+      "tokens": 563,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C015.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 16,
+      "tokens": 595,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C016.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 17,
+      "tokens": 568,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C017",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C017.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 18,
+      "tokens": 681,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C018",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C018.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 19,
+      "tokens": 754,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C019",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C019.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 20,
+      "tokens": 699,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C020",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C020.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 21,
+      "tokens": 587,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C021",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C021.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 22,
+      "tokens": 1084,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C022",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C022.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 23,
+      "tokens": 845,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C023",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C023.lean"
+    },
+    {
+      "book": "Luke",
+      "chapter": 24,
+      "tokens": 817,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Luke_C024",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C024.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 1,
+      "tokens": 828,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C001.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 2,
+      "tokens": 430,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C002.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 3,
+      "tokens": 653,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C003.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 4,
+      "tokens": 930,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C004.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 5,
+      "tokens": 821,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C005.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 6,
+      "tokens": 1238,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C006.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 7,
+      "tokens": 862,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C007.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 8,
+      "tokens": 1087,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C008.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 9,
+      "tokens": 691,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C009.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 10,
+      "tokens": 695,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C010.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 11,
+      "tokens": 942,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C011.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 12,
+      "tokens": 890,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C012.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 13,
+      "tokens": 660,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C013.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 14,
+      "tokens": 576,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C014.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 15,
+      "tokens": 500,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C015.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 16,
+      "tokens": 581,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C016.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 17,
+      "tokens": 498,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C017",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C017.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 18,
+      "tokens": 789,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C018",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C018.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 19,
+      "tokens": 815,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C019",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C019.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 20,
+      "tokens": 615,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C020",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C020.lean"
+    },
+    {
+      "book": "John",
+      "chapter": 21,
+      "tokens": 542,
+      "module": "BibleLean.Linguistics.GreekTokens.B_John_C021",
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C021.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 1,
+      "tokens": 505,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C001.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 2,
+      "tokens": 831,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C002.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 3,
+      "tokens": 496,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C003.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 4,
+      "tokens": 684,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C004.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 5,
+      "tokens": 772,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C005.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 6,
+      "tokens": 278,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C006.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 7,
+      "tokens": 1116,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C007.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 8,
+      "tokens": 694,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C008.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 9,
+      "tokens": 781,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C009.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 10,
+      "tokens": 837,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C010.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 11,
+      "tokens": 527,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C011.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 12,
+      "tokens": 491,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C012.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 13,
+      "tokens": 931,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C013.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 14,
+      "tokens": 474,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C014.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 15,
+      "tokens": 691,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C015.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 16,
+      "tokens": 716,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C016.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 17,
+      "tokens": 675,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C017",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C017.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 18,
+      "tokens": 510,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C018",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C018.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 19,
+      "tokens": 753,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C019",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C019.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 20,
+      "tokens": 676,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C020",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C020.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 21,
+      "tokens": 798,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C021",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C021.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 22,
+      "tokens": 569,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C022",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C022.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 23,
+      "tokens": 659,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C023",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C023.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 24,
+      "tokens": 458,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C024",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C024.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 25,
+      "tokens": 530,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C025",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C025.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 26,
+      "tokens": 591,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C026",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C026.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 27,
+      "tokens": 752,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C027",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C027.lean"
+    },
+    {
+      "book": "Acts",
+      "chapter": 28,
+      "tokens": 598,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Acts_C028",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C028.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 1,
+      "tokens": 543,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C001.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 2,
+      "tokens": 449,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C002.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 3,
+      "tokens": 429,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C003.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 4,
+      "tokens": 400,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C004.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 5,
+      "tokens": 432,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C005.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 6,
+      "tokens": 367,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C006.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 7,
+      "tokens": 468,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C007.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 8,
+      "tokens": 653,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C008.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 9,
+      "tokens": 524,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C009.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 10,
+      "tokens": 335,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C010.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 11,
+      "tokens": 579,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C011.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 12,
+      "tokens": 304,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C012.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 13,
+      "tokens": 270,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C013.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 14,
+      "tokens": 379,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C014.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 15,
+      "tokens": 543,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C015.lean"
+    },
+    {
+      "book": "Rom",
+      "chapter": 16,
+      "tokens": 425,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rom_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C016.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 1,
+      "tokens": 496,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C001.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 2,
+      "tokens": 288,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C002.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 3,
+      "tokens": 340,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C003.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 4,
+      "tokens": 346,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C004.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 5,
+      "tokens": 220,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C005.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 6,
+      "tokens": 335,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C006.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 7,
+      "tokens": 686,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C007.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 8,
+      "tokens": 225,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C008.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 9,
+      "tokens": 450,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C009.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 10,
+      "tokens": 463,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C010.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 11,
+      "tokens": 531,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C011.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 12,
+      "tokens": 470,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C012.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 13,
+      "tokens": 197,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C013.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 14,
+      "tokens": 606,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C014.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 15,
+      "tokens": 844,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C015.lean"
+    },
+    {
+      "book": "1Cor",
+      "chapter": 16,
+      "tokens": 323,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Cor_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C016.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 1,
+      "tokens": 487,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C001.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 2,
+      "tokens": 285,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C002.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 3,
+      "tokens": 296,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C003.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 4,
+      "tokens": 320,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C004.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 5,
+      "tokens": 338,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C005.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 6,
+      "tokens": 266,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C006.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 7,
+      "tokens": 327,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C007.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 8,
+      "tokens": 410,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C008.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 9,
+      "tokens": 284,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C009.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 10,
+      "tokens": 311,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C010.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 11,
+      "tokens": 499,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C011.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 12,
+      "tokens": 410,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C012.lean"
+    },
+    {
+      "book": "2Cor",
+      "chapter": 13,
+      "tokens": 236,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Cor_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C013.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 1,
+      "tokens": 362,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C001.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 2,
+      "tokens": 386,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C002.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 3,
+      "tokens": 455,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C003.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 4,
+      "tokens": 445,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C004.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 5,
+      "tokens": 313,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C005.lean"
+    },
+    {
+      "book": "Gal",
+      "chapter": 6,
+      "tokens": 267,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Gal_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C006.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 1,
+      "tokens": 401,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C001.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 2,
+      "tokens": 362,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C002.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 3,
+      "tokens": 324,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C003.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 4,
+      "tokens": 482,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C004.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 5,
+      "tokens": 456,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C005.lean"
+    },
+    {
+      "book": "Eph",
+      "chapter": 6,
+      "tokens": 394,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Eph_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C006.lean"
+    },
+    {
+      "book": "Phil",
+      "chapter": 1,
+      "tokens": 502,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phil_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C001.lean"
+    },
+    {
+      "book": "Phil",
+      "chapter": 2,
+      "tokens": 431,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phil_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C002.lean"
+    },
+    {
+      "book": "Phil",
+      "chapter": 3,
+      "tokens": 340,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phil_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C003.lean"
+    },
+    {
+      "book": "Phil",
+      "chapter": 4,
+      "tokens": 357,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phil_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C004.lean"
+    },
+    {
+      "book": "Col",
+      "chapter": 1,
+      "tokens": 538,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Col_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C001.lean"
+    },
+    {
+      "book": "Col",
+      "chapter": 2,
+      "tokens": 387,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Col_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C002.lean"
+    },
+    {
+      "book": "Col",
+      "chapter": 3,
+      "tokens": 364,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Col_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C003.lean"
+    },
+    {
+      "book": "Col",
+      "chapter": 4,
+      "tokens": 286,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Col_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C004.lean"
+    },
+    {
+      "book": "1Thess",
+      "chapter": 1,
+      "tokens": 211,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C001.lean"
+    },
+    {
+      "book": "1Thess",
+      "chapter": 2,
+      "tokens": 390,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C002.lean"
+    },
+    {
+      "book": "1Thess",
+      "chapter": 3,
+      "tokens": 247,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C003.lean"
+    },
+    {
+      "book": "1Thess",
+      "chapter": 4,
+      "tokens": 308,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C004.lean"
+    },
+    {
+      "book": "1Thess",
+      "chapter": 5,
+      "tokens": 317,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Thess_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C005.lean"
+    },
+    {
+      "book": "2Thess",
+      "chapter": 1,
+      "tokens": 234,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Thess_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C001.lean"
+    },
+    {
+      "book": "2Thess",
+      "chapter": 2,
+      "tokens": 315,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Thess_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C002.lean"
+    },
+    {
+      "book": "2Thess",
+      "chapter": 3,
+      "tokens": 273,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Thess_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C003.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 1,
+      "tokens": 306,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C001.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 2,
+      "tokens": 185,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C002.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 3,
+      "tokens": 206,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C003.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 4,
+      "tokens": 221,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C004.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 5,
+      "tokens": 328,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C005.lean"
+    },
+    {
+      "book": "1Tim",
+      "chapter": 6,
+      "tokens": 342,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Tim_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C006.lean"
+    },
+    {
+      "book": "2Tim",
+      "chapter": 1,
+      "tokens": 317,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Tim_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C001.lean"
+    },
+    {
+      "book": "2Tim",
+      "chapter": 2,
+      "tokens": 358,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Tim_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C002.lean"
+    },
+    {
+      "book": "2Tim",
+      "chapter": 3,
+      "tokens": 235,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Tim_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C003.lean"
+    },
+    {
+      "book": "2Tim",
+      "chapter": 4,
+      "tokens": 327,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Tim_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C004.lean"
+    },
+    {
+      "book": "Titus",
+      "chapter": 1,
+      "tokens": 250,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Titus_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C001.lean"
+    },
+    {
+      "book": "Titus",
+      "chapter": 2,
+      "tokens": 189,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Titus_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C002.lean"
+    },
+    {
+      "book": "Titus",
+      "chapter": 3,
+      "tokens": 219,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Titus_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C003.lean"
+    },
+    {
+      "book": "Phlm",
+      "chapter": 1,
+      "tokens": 335,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Phlm_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phlm_C001.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 1,
+      "tokens": 256,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C001.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 2,
+      "tokens": 314,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C002.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 3,
+      "tokens": 287,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C003.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 4,
+      "tokens": 292,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C004.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 5,
+      "tokens": 231,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C005.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 6,
+      "tokens": 299,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C006.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 7,
+      "tokens": 455,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C007.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 8,
+      "tokens": 274,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C008.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 9,
+      "tokens": 513,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C009.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 10,
+      "tokens": 550,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C010.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 11,
+      "tokens": 633,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C011.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 12,
+      "tokens": 474,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C012.lean"
+    },
+    {
+      "book": "Heb",
+      "chapter": 13,
+      "tokens": 377,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Heb_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C013.lean"
+    },
+    {
+      "book": "Jas",
+      "chapter": 1,
+      "tokens": 406,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C001.lean"
+    },
+    {
+      "book": "Jas",
+      "chapter": 2,
+      "tokens": 416,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C002.lean"
+    },
+    {
+      "book": "Jas",
+      "chapter": 3,
+      "tokens": 295,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C003.lean"
+    },
+    {
+      "book": "Jas",
+      "chapter": 4,
+      "tokens": 275,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C004.lean"
+    },
+    {
+      "book": "Jas",
+      "chapter": 5,
+      "tokens": 347,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jas_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C005.lean"
+    },
+    {
+      "book": "1Pet",
+      "chapter": 1,
+      "tokens": 404,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C001.lean"
+    },
+    {
+      "book": "1Pet",
+      "chapter": 2,
+      "tokens": 392,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C002.lean"
+    },
+    {
+      "book": "1Pet",
+      "chapter": 3,
+      "tokens": 368,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C003.lean"
+    },
+    {
+      "book": "1Pet",
+      "chapter": 4,
+      "tokens": 305,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C004.lean"
+    },
+    {
+      "book": "1Pet",
+      "chapter": 5,
+      "tokens": 207,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1Pet_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C005.lean"
+    },
+    {
+      "book": "2Pet",
+      "chapter": 1,
+      "tokens": 385,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Pet_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C001.lean"
+    },
+    {
+      "book": "2Pet",
+      "chapter": 2,
+      "tokens": 373,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Pet_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C002.lean"
+    },
+    {
+      "book": "2Pet",
+      "chapter": 3,
+      "tokens": 340,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2Pet_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C003.lean"
+    },
+    {
+      "book": "1John",
+      "chapter": 1,
+      "tokens": 207,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C001.lean"
+    },
+    {
+      "book": "1John",
+      "chapter": 2,
+      "tokens": 587,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C002.lean"
+    },
+    {
+      "book": "1John",
+      "chapter": 3,
+      "tokens": 466,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C003.lean"
+    },
+    {
+      "book": "1John",
+      "chapter": 4,
+      "tokens": 449,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C004.lean"
+    },
+    {
+      "book": "1John",
+      "chapter": 5,
+      "tokens": 427,
+      "module": "BibleLean.Linguistics.GreekTokens.B_1John_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C005.lean"
+    },
+    {
+      "book": "2John",
+      "chapter": 1,
+      "tokens": 245,
+      "module": "BibleLean.Linguistics.GreekTokens.B_2John_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_2John_C001.lean"
+    },
+    {
+      "book": "3John",
+      "chapter": 1,
+      "tokens": 219,
+      "module": "BibleLean.Linguistics.GreekTokens.B_3John_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_3John_C001.lean"
+    },
+    {
+      "book": "Jude",
+      "chapter": 1,
+      "tokens": 457,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Jude_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jude_C001.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 1,
+      "tokens": 469,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C001",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C001.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 2,
+      "tokens": 622,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C002",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C002.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 3,
+      "tokens": 523,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C003",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C003.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 4,
+      "tokens": 293,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C004",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C004.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 5,
+      "tokens": 339,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C005",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C005.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 6,
+      "tokens": 417,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C006",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C006.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 7,
+      "tokens": 398,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C007",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C007.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 8,
+      "tokens": 319,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C008",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C008.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 9,
+      "tokens": 497,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C009",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C009.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 10,
+      "tokens": 292,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C010",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C010.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 11,
+      "tokens": 495,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C011",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C011.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 12,
+      "tokens": 437,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C012",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C012.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 13,
+      "tokens": 447,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C013",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C013.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 14,
+      "tokens": 547,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C014",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C014.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 15,
+      "tokens": 217,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C015",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C015.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 16,
+      "tokens": 469,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C016",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C016.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 17,
+      "tokens": 442,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C017",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C017.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 18,
+      "tokens": 621,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C018",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C018.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 19,
+      "tokens": 524,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C019",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C019.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 20,
+      "tokens": 407,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C020",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C020.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 21,
+      "tokens": 605,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C021",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C021.lean"
+    },
+    {
+      "book": "Rev",
+      "chapter": 22,
+      "tokens": 452,
+      "module": "BibleLean.Linguistics.GreekTokens.B_Rev_C022",
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C022.lean"
+    }
+  ],
+  "source_manifest_sha256": "968922cf418292282e475079fbe1e7bc56c1cf9188c531f0edb81222d96f4383",
+  "generated_outputs": [
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_000.lean",
+      "bytes": 39412,
+      "sha256": "40a8a863c29385ab78c357a3a61bf8e96ff32400e889b986e8903d4401f77b58"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_001.lean",
+      "bytes": 39454,
+      "sha256": "b5d93cf1d405a5c52ec20dbe072a15ead3516d975712faf0df0976d759313c45"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_002.lean",
+      "bytes": 39168,
+      "sha256": "bdd829af6be3ab36fd9b119f1377bcced1031d5683b006fb4f65004b6298519b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_003.lean",
+      "bytes": 41240,
+      "sha256": "c661a033909cda6a648f817a08594eb2472b0f815aa34120315f0ee34816154f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_004.lean",
+      "bytes": 40789,
+      "sha256": "954a14c6b2fce8abb9bed024a81a3bf181d445774ee605e7be5675fb18b53ba8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_005.lean",
+      "bytes": 40661,
+      "sha256": "7f4570b6861c50ec085a9c23f840ee8821c579e828536662e2ef817b06fce892"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_006.lean",
+      "bytes": 40986,
+      "sha256": "cf7147474cf7b0a9ee196679d852fff5c610c8a9483bb7786c6b88561e696ea0"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_007.lean",
+      "bytes": 41441,
+      "sha256": "fd7ffa3af486494eff72bcb08252743ef40d7f62d3b562d0d2fafc3da18e5fa7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Code_008.lean",
+      "bytes": 21572,
+      "sha256": "1602dd317d820b120a55ebfa2ac06c5b63210867640d2da6446f3ac0b946d332"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_000.lean",
+      "bytes": 24539,
+      "sha256": "0756acdc4f067b33b69cf22262107fd9da23d7c87efe24ff9d683533e6124293"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_001.lean",
+      "bytes": 24486,
+      "sha256": "9f7b2cb41b1262382f96dc5a05ae82e822400bfbb6454bdcbf63846b950cdda3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_002.lean",
+      "bytes": 24639,
+      "sha256": "1f59bfd2aeb361b29ade674c271fdf8871b44e2593a3675a3542bc419aa37ddb"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_003.lean",
+      "bytes": 24766,
+      "sha256": "0a2eef39422fa4d7fb0ee9eec102ee68137fd02282f2b7828186a65f0d1322f8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_004.lean",
+      "bytes": 24680,
+      "sha256": "bef71142c69cc4be83278ad2dfa57e215abf31b217cbc2a4356b0345ff5f410e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_005.lean",
+      "bytes": 25158,
+      "sha256": "9ea3461be777f664a5e9b34881dc1fa0766e5656f5a334884546b8569de20ef3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_006.lean",
+      "bytes": 24683,
+      "sha256": "d06b73ecfd04d2b4b56f5c4ee36d92dbd171ab48f1f7567d3fe404396e2d6753"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_007.lean",
+      "bytes": 25014,
+      "sha256": "5eb2c39285be55821bff71d1943e522777d0a94a75543860ee9a562bd4b0d91a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_008.lean",
+      "bytes": 24792,
+      "sha256": "adc8a865122851b905931aa79c1517bc7facd4647cb0bd91a7ed6bb5ab7f091f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_009.lean",
+      "bytes": 25384,
+      "sha256": "18c3ec094a353256b62a60a9c90decaf326514d0acc18404d8c1c575017ed006"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_010.lean",
+      "bytes": 25083,
+      "sha256": "99a38e4ba43652f12c711ed7f300ffb0940c8f8d9ca441bb2480d5e9fe912a73"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_011.lean",
+      "bytes": 24849,
+      "sha256": "f8efe2fb7bc18489b3a5b43ba63952d82c1b0ee562d34539d9c90cc2ca540e54"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_012.lean",
+      "bytes": 24701,
+      "sha256": "8f5a8e2b097b4d23f65ebc2808338537a3a6b68b490119b8e2db0d845af87507"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_013.lean",
+      "bytes": 25099,
+      "sha256": "d1132808266fe3729b21c4c9aa347e088d949c308fbf01809c1485e1e2315461"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_014.lean",
+      "bytes": 24680,
+      "sha256": "bf86c10c714242ce7dc51e9ea0fa25a1060f4d2bccb3bbf9a1900c4be1d67381"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_015.lean",
+      "bytes": 24850,
+      "sha256": "d558262ea77d997fb30abfa73b36bc77b761f25025824a56ad68adbbffb78144"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_016.lean",
+      "bytes": 25371,
+      "sha256": "9ca7943bca9bff070c630768aaf35df43eb84a01d889ec00c1e4700a0ff618f7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_017.lean",
+      "bytes": 25156,
+      "sha256": "4b2e2d0bb1c250a86a9d40dd0a192b7981f044e38738121fdbef6b513fcf1010"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_018.lean",
+      "bytes": 25283,
+      "sha256": "85638e583286cbbc8231412c0aadb180bf3b2837026c72e42adc3e5fe5d66cb5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_019.lean",
+      "bytes": 25192,
+      "sha256": "882c43fe2261a777011cefebb7e05b28403cad3a5f3671744ac616ab339e8b7f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_020.lean",
+      "bytes": 24718,
+      "sha256": "ef23887791541e1a8d01704e592c3b4f450cef55a53b5e1d9f67ab5b37cc9aee"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_021.lean",
+      "bytes": 24975,
+      "sha256": "82b84ea489b51686f8213fa9f729a509d830e1611c479f0f32a24d5ee5081db5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_022.lean",
+      "bytes": 25503,
+      "sha256": "8d36009649308980bb2d0d45f8e3970d7feec6ec7eb016ad4ed181db4550c3af"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_023.lean",
+      "bytes": 25015,
+      "sha256": "9e131c77337cabf48a4a0ca7508c86c0ac2daf0fd659047a8ac167f5d5eae966"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_024.lean",
+      "bytes": 24864,
+      "sha256": "ab94ad3b45a78becada7479a03df0be962b82a13f3d8eb6ac75bb9797873c128"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_025.lean",
+      "bytes": 24881,
+      "sha256": "46b3774aa269fd54a728f204592e2580619e86175fa33ac337876628927df29c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_026.lean",
+      "bytes": 24957,
+      "sha256": "d49170e3e7088a0d4f9a91d59b2c77200bffa9883a595ea2d15089b2c3d71944"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_027.lean",
+      "bytes": 25190,
+      "sha256": "7f191af296db767d7898cb2ff7899c186fafe0be65d55f33be9f2a8e8e06c8e7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_028.lean",
+      "bytes": 25501,
+      "sha256": "903003f9e364f08658ee18cdde9cff0b7ca5f60f575671aa88c14a0e4d3c8767"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_029.lean",
+      "bytes": 25416,
+      "sha256": "2563193deb2fd2c19bd279623b64b7aaaeea2eee55dd7d7f07984e1735717b8e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_030.lean",
+      "bytes": 25308,
+      "sha256": "47402151574ff0073c4a9b2db35aa9a8a6aa63370e45b51edaa4d3d079e29509"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_031.lean",
+      "bytes": 24917,
+      "sha256": "a1f453960cba69e213bb745d749bf34eafcfa855582fede6db72954cd5c493ab"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_032.lean",
+      "bytes": 24685,
+      "sha256": "94b18d918b8cc8ac2c17c2738dd4038b20590b9d2a7eb1f98cd672f4a542b3c4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_033.lean",
+      "bytes": 25050,
+      "sha256": "e4a9340b69242fe6f30d9a2fcb954b6b8f04308df7531cd70c560aa7cdb7f37a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_034.lean",
+      "bytes": 25042,
+      "sha256": "46b2fedf041b882c181278b8b4794ed89b741f8988a213f6402fd7193ae7f3d1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_035.lean",
+      "bytes": 25310,
+      "sha256": "bba4a8849cf33c2b27005503bbc051948b9e68585cbd173ddb8a961969301438"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_036.lean",
+      "bytes": 25149,
+      "sha256": "0c377b5d30a3eb348f15bd6daac23864cd25d6279c987e761c65c66ce956d57a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_037.lean",
+      "bytes": 24653,
+      "sha256": "649dddeec10767a654fc46958692113f81a8fe145434dc93f16be9bbbade641e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_038.lean",
+      "bytes": 24591,
+      "sha256": "5e1b121e99a8a24bf77023b76d89684ccb2df26242ff284688739cf17c8eb40c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_039.lean",
+      "bytes": 24775,
+      "sha256": "87e55f0dd1df84052e2f722c82b6e7d0dcbfc7b7cb234a700f636fcca65a3ca2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_040.lean",
+      "bytes": 24788,
+      "sha256": "d4bdd67cf1c5fb763ee06269ac570c3d0e0b634ba1127f6794bc8f3c5cd4a3c9"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_041.lean",
+      "bytes": 24627,
+      "sha256": "dfdac870ca007894dc03ea51de8412c695d63e468b95320c2760562bfd791518"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon/Lemma_042.lean",
+      "bytes": 5043,
+      "sha256": "a8bb7aca747cbf59ed68a37622df4e79c64324d3326268ea05c909e8b31484d4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekLexicon.lean",
+      "bytes": 8552,
+      "sha256": "390c34480841c6c0fd865d1dcec64f564af0b92088826f5161b2a092c4d2d97b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekCorpusTypes.lean",
+      "bytes": 2265,
+      "sha256": "0309b15c3aac20dcae685f50bbbeea8e12d397bd359e86185bf878021349b327"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C001.lean",
+      "bytes": 39735,
+      "sha256": "62f0e00508dade04b90c05c46ba71fdb30c6f48855f28324a4e720d30aa49409"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C002.lean",
+      "bytes": 41727,
+      "sha256": "009b5fd5c60756b6760945c794e2d280e8ae6f65e28ff59afb9fc4e9ba2c5986"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C003.lean",
+      "bytes": 30141,
+      "sha256": "c5e43479912456b5766bb7f951f49f7124a458ad8dd6b5aa47877cab84821581"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C004.lean",
+      "bytes": 39629,
+      "sha256": "459b8b2b6afc61ce1750abb7054d2e6506d7923b6835780ceb93e10a97296826"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C005.lean",
+      "bytes": 75887,
+      "sha256": "0310089108be3f57278b6992eaed2b9c1f1a52571105d49b4cf7fda3022eac88"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C006.lean",
+      "bytes": 59963,
+      "sha256": "271293c4033d4a921d32d1e8c937c825fd5127b562d2bfc048f3a5157bfb1f53"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C007.lean",
+      "bytes": 47698,
+      "sha256": "49dd776fc3832da19f01f96dbc3403e5b4010da50b52cf9dacc7773e9a5e3453"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C008.lean",
+      "bytes": 53660,
+      "sha256": "391c5af5f1e848e804d78e52366beb640947c1ce78fbf1d384cb3fe923a12ceb"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C009.lean",
+      "bytes": 59436,
+      "sha256": "dd6987b1d4c8fcc3bef21b74578fb88d13d69e7f7bb77999470e7c4a713081ad"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C010.lean",
+      "bytes": 67242,
+      "sha256": "f035016a12ffdec69fc8a6e56415c9d47b2e58f767a10145a4ea73481d1b6ae2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C011.lean",
+      "bytes": 45837,
+      "sha256": "c1926e79f0e200c9185b873e3fe68386673911b0b1392f18efa35587577ebca5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C012.lean",
+      "bytes": 84345,
+      "sha256": "8f3f5a8090ef79919aa18a81e73f8e0efe71590b5d3ea1764ace771e326f5197"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C013.lean",
+      "bytes": 100020,
+      "sha256": "75fbd89c074ea87ef49b0ef1bf5530c09795002849e4c1f2b55667ec61fbaa49"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C014.lean",
+      "bytes": 52033,
+      "sha256": "0a584564b8bbf0730fd20c834e16c7dac2d62c6f475ed847252339ce3cfdd0e7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C015.lean",
+      "bytes": 56975,
+      "sha256": "8f24caa7ba9142c347eecda0d6ded49f16c449841a175b9cbde984ab9613d27a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C016.lean",
+      "bytes": 49155,
+      "sha256": "c0314e3862e75e6cd68e98a8fd7789f065c2516e4f0bd93226b1d235556488be"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C017.lean",
+      "bytes": 46267,
+      "sha256": "5131b1777bc32757dbec290f36788199764e6f720b4549fdc415cf9ae0d09d0e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C018.lean",
+      "bytes": 62851,
+      "sha256": "0e8ab167ae48dc9b469d25660393b4d89d4349ddccc2be9a2097e7891dd0deae"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C019.lean",
+      "bytes": 49740,
+      "sha256": "8dff35147e48d4b487f5a8bf311d773b2d9d5e574b622f03de859f32fb83ff5a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C020.lean",
+      "bytes": 50830,
+      "sha256": "bbfab6ef09c08bb4e635ced02fcc3e5e57c7a53c0e458f6963fbef405c4bac71"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C021.lean",
+      "bytes": 81276,
+      "sha256": "3172462a868b2df3c47031ded9cf6359737717ee09dc914cc60b632c45e7e143"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C022.lean",
+      "bytes": 62069,
+      "sha256": "9c376140f61721e7d5f16cd0225230241c159bc0b9e2dcaa5f47e44f09d17174"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C023.lean",
+      "bytes": 61484,
+      "sha256": "34e4225c2a3e08d3cf2c25d66d65391359ba39db07606dcd6c927da4b3d28fbe"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C024.lean",
+      "bytes": 77437,
+      "sha256": "a47e716b344bd5f6c849b07256858ea2217c90a18b0477df8c4f053fbfeb4450"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C025.lean",
+      "bytes": 70545,
+      "sha256": "10115ae1ae4822d904fab037dbcde7350a4a9bb4d037e3a6a945950f272e3d19"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C026.lean",
+      "bytes": 116475,
+      "sha256": "bd6d547d0fba27f9acea5b0615059c86c6e950a97d1812e4570be35b36bc64ae"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C027.lean",
+      "bytes": 94426,
+      "sha256": "ed834ff51db112c7375485bee660df0d1fe786616451c39a494d787189d81cca"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt_C028.lean",
+      "bytes": 30875,
+      "sha256": "6e8521a8dcc873e3a08017ee2e0de63fab352378d0d1b20917aa6342bd38cd9c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Matt.lean",
+      "bytes": 4991,
+      "sha256": "8dcddabda293e83172a59713f32f93994fcb20dffc604161c71cc07a8399d1d5"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Matt.lean",
+      "bytes": 464,
+      "sha256": "e10fc004850232965cfdb50e33ed18cc1ea6a8007152e7ce8d0eabc8c5390c63"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C001.lean",
+      "bytes": 65269,
+      "sha256": "41b813eb73ce472ddb3d700f0b560c8936790af150b0f9317a9563dcc0222072"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C002.lean",
+      "bytes": 50522,
+      "sha256": "282c73e125dd9ec27b044c255d3563c44986b8cc6f258c95de1175ef344afec7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C003.lean",
+      "bytes": 50271,
+      "sha256": "2c80843071202ba3031c34145e6473492f6489b3f969dac9eda145270c7b108c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C004.lean",
+      "bytes": 64109,
+      "sha256": "f977bacf93dfc0255b162b70b5bbb616aac96917bac21a5c5310baaa6cbaefb6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C005.lean",
+      "bytes": 65103,
+      "sha256": "59bd8048d398a4ddb9f77ae8f24ccb58b2156c9c833809570c5dd3a1b4adcc47"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C006.lean",
+      "bytes": 91253,
+      "sha256": "642402867befacb101cee329ae40a948883d13d282dd19b0f7c90eaa1a1af4cc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C007.lean",
+      "bytes": 56142,
+      "sha256": "a9a55f3fb779b498780de34a25b0ebb66e2fecd4c099706be2e7fdcd9b726f59"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C008.lean",
+      "bytes": 58642,
+      "sha256": "723aa5ae47b8cfa39cc2242988900795d565349cf14af40b3da4ee02265b21d7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C009.lean",
+      "bytes": 80115,
+      "sha256": "f52fda733ef0417d4eec6ed38b6e02b421d5059a6a0f6b19158c5126fbbde3b7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C010.lean",
+      "bytes": 82576,
+      "sha256": "cf01544f68172c4be687074a3bff273bf124ca4305621ee4c55bde02732d5897"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C011.lean",
+      "bytes": 53068,
+      "sha256": "6cd38a7973543c2ea514e95278b23611a23e30d7a5ce9ed4d6cab96a6de90eff"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C012.lean",
+      "bytes": 74533,
+      "sha256": "5773fa0ab1ec15411f881f782f291da684c2cffa8c0b5011f8234e4c94c6485d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C013.lean",
+      "bytes": 56749,
+      "sha256": "5eeeaeb5ac8c0da43d4d1b3750392887deada3ebc06c610e9f1b73654d8c5f97"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C014.lean",
+      "bytes": 112467,
+      "sha256": "30fa68f26b44f2adfacf91ff8be2d13931a3956c1d5afb907690b68084eab752"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C015.lean",
+      "bytes": 62837,
+      "sha256": "628d662dcd6182bc9cd11bf0a24fa765c60be2331ec5c17a7ccdb3fbe6b8909d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark_C016.lean",
+      "bytes": 31704,
+      "sha256": "21eaac5eef34f42c8c273b46fbe4e5b8bfd4b74c2ff9a31d1605968b575f752a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Mark.lean",
+      "bytes": 2917,
+      "sha256": "c19ee7e2811e53ff96483d0eefc48f1502e6ad1be5782dceb54f429a25da75ba"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Mark.lean",
+      "bytes": 464,
+      "sha256": "a4579f7f0b303e89fbcd415945cf69c2d05270a82fc52e2a699637ccb9739eb1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C001.lean",
+      "bytes": 110207,
+      "sha256": "c7edfda1efe2723cc60653d16cb87f548ac0684fb515989df453a6a73a368706"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C002.lean",
+      "bytes": 78915,
+      "sha256": "2b63468bdec0b8a7e583e95e391da187df1c42df4bc76361e82e0cdb8186c697"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C003.lean",
+      "bytes": 54714,
+      "sha256": "e44bcedab5f273c1a47ddb08086dd8ad1ef450911c06753b4329e2c4deb0a925"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C004.lean",
+      "bytes": 71703,
+      "sha256": "c0ab7e88315c25c21d15952b29c4c600b06227905e63d403d798d0199c3110c8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C005.lean",
+      "bytes": 69901,
+      "sha256": "8eefae2ba726200fb05db7a361274fdcde53d2a5887904cb252910002f9672c6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C006.lean",
+      "bytes": 86065,
+      "sha256": "5b2aff350d3b9cf7058ed73b0ee4dc122912bb8b9bbda5ef21973bae7a6081c8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C007.lean",
+      "bytes": 82755,
+      "sha256": "1cff02eaf27504548e7ff32482b4ba5fb6f309c08615bc0922339d9b3e5407e1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C008.lean",
+      "bytes": 100457,
+      "sha256": "3460256d8291f772487bf974e4ca3507fec04cbcb8edbc2c7e7cce2adf761153"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C009.lean",
+      "bytes": 106782,
+      "sha256": "9accc0277873c8f5ec4020e9ecc7ed209a57723df141a77b2703108348ee53d7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C010.lean",
+      "bytes": 74063,
+      "sha256": "9f3e0fb25959e78cf3a9ffe3c7c38007c5b5190d3ca9e3d77221f2383dcee671"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C011.lean",
+      "bytes": 92254,
+      "sha256": "cca0359ef0cd5b11ef09e3466d9950ef177507ad28bf72e76d047a71aaf4586c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C012.lean",
+      "bytes": 97964,
+      "sha256": "8cc2eea1b53df40861534d658b8e13378dbe3ae158114b41d9c7dcd0086bd72b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C013.lean",
+      "bytes": 62498,
+      "sha256": "25152a3638309598770d7b2c47364bc6b8fdd8cd4d1d41948adfe56f332e5368"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C014.lean",
+      "bytes": 57430,
+      "sha256": "34c83b6aef22261ad09082c8556c5206c0738a506bfd025f5f3e7c8f2e6a089f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C015.lean",
+      "bytes": 53066,
+      "sha256": "2ecc83b435ee92e192b5562007c3fd3c82142dd96e445e471506cdc6022c175c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C016.lean",
+      "bytes": 56015,
+      "sha256": "a65cc641267ba22f92708b2a702155aef0a7a4f7825ec7e40e248c9e19d5fc9e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C017.lean",
+      "bytes": 53497,
+      "sha256": "79d16b0ccf6cdabe05fc520593fc8b78529215843d1af641e204fba632e37c81"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C018.lean",
+      "bytes": 64118,
+      "sha256": "dc9facb8bf6ae4217a9788f038411bc3052e77e1dde160fb3f915467508af2df"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C019.lean",
+      "bytes": 70888,
+      "sha256": "aa7285a70b526771cbbfc3392b208def752bd4d9965f54672734ed7d855f8ea4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C020.lean",
+      "bytes": 65790,
+      "sha256": "b743e7336f063c29e3efd52f5a518eb72d1ee3f547120068fe3d35b643b5966c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C021.lean",
+      "bytes": 55257,
+      "sha256": "95ee09552977c8bb91a59bdc6e3cdd94a7ccb4c198c714f99894cd6969adb041"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C022.lean",
+      "bytes": 101945,
+      "sha256": "0c4eb8f6e82790b1fbe3b392f7674b790232ac81b83bcb46248c6f14aed2de81"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C023.lean",
+      "bytes": 79441,
+      "sha256": "0390ed91699df66ab6c658c72086b058dd18e718d176745618579347f33c9c67"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke_C024.lean",
+      "bytes": 76899,
+      "sha256": "325112dafc751913573f24afb552ec56775a46d02aced2ce8f5bc518a0c8c87c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Luke.lean",
+      "bytes": 4302,
+      "sha256": "cdbeb1fe40dda4dd09ee6ab9231c0605dab92c8bfc2884c21e06ce2ab9b7e408"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Luke.lean",
+      "bytes": 464,
+      "sha256": "20cf6a05e03cd6e5dc03d57fc89a136d0f11ddfb887d08e021e0c6f5c35b7a65"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C001.lean",
+      "bytes": 77113,
+      "sha256": "16526a4dcb6b91496ec8725683fec50865d3dab67d3e8c36b7d4065767ca1c37"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C002.lean",
+      "bytes": 40164,
+      "sha256": "767a87c131c6ada9bda276c3a6a20de675b2affba8b7e3a9d93138152113270e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C003.lean",
+      "bytes": 60908,
+      "sha256": "d9542347974800b95a677650d93cfc2d9b437c6cfc7c3dded8a5d04458d94072"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C004.lean",
+      "bytes": 86620,
+      "sha256": "4f8f6e6a47b741bcbd0ae2406d46bfbebdead101d7656e979cd9fed7db9abc7d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C005.lean",
+      "bytes": 76454,
+      "sha256": "0092428446b40a9aaa98827ba18c6d1d5c6785f7a5bdcdb55c5a52993a660f3f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C006.lean",
+      "bytes": 115168,
+      "sha256": "e871f4709d0577f8c9347e2f5bace44470418f04911b4d4e3c9dc8ddbdb33ec4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C007.lean",
+      "bytes": 80181,
+      "sha256": "d604c9a6e18ea471d733afa4f2f0c1f31b1dd30a677437c28005aeea3cd433e6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C008.lean",
+      "bytes": 101190,
+      "sha256": "92e7292058af3e9d77a19968e906e496210d32abda5154cb7b1acd025a2e7d30"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C009.lean",
+      "bytes": 64384,
+      "sha256": "7953f8b01d8389cb449918aaf492ec10e4d57d4af2f18fab28f4365d5e08bfc1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C010.lean",
+      "bytes": 65435,
+      "sha256": "f01d762f615dc46343291a798abcd072732f3a80c15fc8004967a19d4b6c894d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C011.lean",
+      "bytes": 88625,
+      "sha256": "cb2bd218e7656da6d8214c065ef0b8a6cafed2ff13113bed65b32e5a39b4ab74"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C012.lean",
+      "bytes": 83652,
+      "sha256": "19477e6fbcf8d5196ea7380a9fa960a657b97d15c1539f33d4c91a87b192250f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C013.lean",
+      "bytes": 62189,
+      "sha256": "6488f632f97a1abef0d75d47128e27479f6ae1e33ec3402c814cc73cf83e789d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C014.lean",
+      "bytes": 54296,
+      "sha256": "068dee69152b286ec5cbd1c93054662d8df074674e6c94575cebc09620b35f7f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C015.lean",
+      "bytes": 47067,
+      "sha256": "1e9c3c1b7111a5d843b87a46dfd97bce371093d83d7d14ad524a526fbc071cf9"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C016.lean",
+      "bytes": 54755,
+      "sha256": "33d1a3d9850510a55e948be9ff6ad22317b2801bf9122370d9c28726820c2140"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C017.lean",
+      "bytes": 46888,
+      "sha256": "be1f74f8df97b038be6556fdcabba7d0280549d4947693134aa1727c171ae9ca"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C018.lean",
+      "bytes": 74366,
+      "sha256": "b372c2788fb055b0a46e27f414ae818a23cb39b999c017f12f4781337a87d514"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C019.lean",
+      "bytes": 76761,
+      "sha256": "8ff3cc5a030cda747364ff217ead00b7d81f86b87b508797f55e56a6c9080c8d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C020.lean",
+      "bytes": 57905,
+      "sha256": "7abe34e2d574c6e33f1c3a86fcf7ec90bae57020d8630cef0bf411d03c4bc045"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John_C021.lean",
+      "bytes": 51131,
+      "sha256": "bdca447a0e92afe5354318b7827169c2e655db47d9f768cda0d06289d6e43514"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_John.lean",
+      "bytes": 3783,
+      "sha256": "6b680b5dbf097f506e9fa540fa504e366f0b4fb238b76826402ce4ded5993d9e"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_John.lean",
+      "bytes": 464,
+      "sha256": "6b5e4e4f8c0f3d4110c7fff21996709a169e7b4b2a212e19b0fe9ac1e4214b48"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C001.lean",
+      "bytes": 47031,
+      "sha256": "63380ff58e26fb57b278a99085f555b772a8d67afe4f054a0a008e6b469b5862"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C002.lean",
+      "bytes": 77388,
+      "sha256": "3e8dd86f4fbf1de14f174483037f5c1a8045be57601e4c0cec83d4da35c2208c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C003.lean",
+      "bytes": 46218,
+      "sha256": "158ed3f72ad9113d7e12f8e6f21bd075fa1cc18fcbbcb9dcd56564f881bb15d4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C004.lean",
+      "bytes": 63775,
+      "sha256": "8ddd17b8a493db1439c798628019094e3d35ae15f5f9bd32da04a57eb5465476"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C005.lean",
+      "bytes": 71974,
+      "sha256": "155e949a6cdbcf02ee8c4b5432c977bb6a4195a02b9404043c779ece95a8de1b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C006.lean",
+      "bytes": 26059,
+      "sha256": "b8b0455cf35fd76bd0d93b2a141e73a6b83e719d698b6d793b2b27fa768b0796"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C007.lean",
+      "bytes": 103798,
+      "sha256": "beca0f415387cdfcc31b27d5a5e6686fc88e8f19584935eba6e24ce6b76e1a8a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C008.lean",
+      "bytes": 64672,
+      "sha256": "67ca2954dd8b10c204260f038e5d0afea31505e466a3f930e6f5133dfe9a9b7a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C009.lean",
+      "bytes": 72818,
+      "sha256": "b43df5de0e9fe89f28e90ac080c0adf9d63133a4bb8f934fce93cf88c5c7bca2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C010.lean",
+      "bytes": 78759,
+      "sha256": "bbc670d67e13ac5e045355a272c3af8258820e0f576a7d7c48a6626b9498f38d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C011.lean",
+      "bytes": 49755,
+      "sha256": "9c4561675cd9cf51ee8884b94560475d0dc2116fb20a5a95122c8e66f58d7b21"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C012.lean",
+      "bytes": 46230,
+      "sha256": "0633c0f0aa64b9c99267ab66447d4fba426b505e3fc63b354ad1e40cb7fa12a6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C013.lean",
+      "bytes": 87630,
+      "sha256": "952df5b17ff907e72a8fce4606f140c781b80d6d04c689724f4d074daea4428b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C014.lean",
+      "bytes": 44661,
+      "sha256": "4d431d1ccc51c65ecfc5451d53d4718096ada74a7d2ea0fc158abc0960117f6a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C015.lean",
+      "bytes": 65037,
+      "sha256": "8e940ba9ceb28a75171aee2960c0e39f3d2e999ad922ea7a75c601fe238fa4b2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C016.lean",
+      "bytes": 67395,
+      "sha256": "56907e24767e6ddb23d89c68417a8d6b1bbd1ec0c43c7010e6896cc2368b8e12"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C017.lean",
+      "bytes": 63627,
+      "sha256": "23312e5b3405acb89517106bbee2a6e4f6645096577ab6e4bafb1d5ec7a369c8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C018.lean",
+      "bytes": 47977,
+      "sha256": "78baacbf5bef63da4733e138fdd44446449f3a7e916401fcdff97cb297a9a54f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C019.lean",
+      "bytes": 70843,
+      "sha256": "e91b87eb97859950c5884d3e883714226157d8e09fae57d5a1b34ea006751d97"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C020.lean",
+      "bytes": 63685,
+      "sha256": "1a68248463ea653650a9d4dddfd32aa3dd8b06f5e2ce739e5d9fe64de05f7406"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C021.lean",
+      "bytes": 75197,
+      "sha256": "3579942d161cf230eef7ff5e9a04ae8f168763c04c0b00d8e415f60e29df01d1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C022.lean",
+      "bytes": 53620,
+      "sha256": "4e8df2c6510f33d33823f5b47cdcd9ad64e2a6d871ce9a37879de46c22621f38"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C023.lean",
+      "bytes": 62124,
+      "sha256": "749548cf9e5fd8de6ac8f5e620acb6c4fcf383ea8f3645a400529e6db19b2339"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C024.lean",
+      "bytes": 43208,
+      "sha256": "ad3d5873cd8a6efd25c846e7f68caf711e8d87aef7073a6e474af3fabb9259ed"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C025.lean",
+      "bytes": 50034,
+      "sha256": "1a6c758862b781f5ccad9cd62c230229d67af5aa97ad9a88e591c4b67fc7db34"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C026.lean",
+      "bytes": 55674,
+      "sha256": "2d5b0e208414d282996ad3e038b561ef9d4d872353bf845889b752f8200fb9f6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C027.lean",
+      "bytes": 70710,
+      "sha256": "b2779c5447b289a8df9af4a36afcbb10c34d65315047b6af9de0e381a0c542a3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts_C028.lean",
+      "bytes": 56308,
+      "sha256": "9c3e8e1d7619987458a482bab07d24ea22071bcac62ba0d49546f5c3d634f2d4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Acts.lean",
+      "bytes": 4994,
+      "sha256": "888801aa2c110f7c7c2d50f3cc86a9e27fc5d4e4c8922d4f85b3c3a69b489ad1"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Acts.lean",
+      "bytes": 464,
+      "sha256": "8825d253bcc8e86fbd757e780ddc094c5bace948c086aa7b08feeef1ee0fabf5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C001.lean",
+      "bytes": 50142,
+      "sha256": "4d2e32a8e59b0ba99d3c474a054529a053c015cf9e66705d2a28ef920582c5c2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C002.lean",
+      "bytes": 41417,
+      "sha256": "a03ca8d27cbe8f23bc33dbec8bb15d6cf9abfcfd6d08e72cb6c6abb9c1b10e44"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C003.lean",
+      "bytes": 39587,
+      "sha256": "4a1e08894bd583fe1b6f46d4bf87f7bde5a6c9422a52f2c7a82495214368cd20"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C004.lean",
+      "bytes": 37026,
+      "sha256": "8326e0c429403b96f19ceab51d68b1315501c5bde5c49c36725ce6e59beb2516"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C005.lean",
+      "bytes": 39949,
+      "sha256": "9f770d14b7227c019ebfac9107fd213c4555b90a415193ffd6ea5213b703b004"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C006.lean",
+      "bytes": 33861,
+      "sha256": "eda62960c4ded7a2eeec9dfc6774e151005e64be4f75f8ed563cb7bb6911865f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C007.lean",
+      "bytes": 43133,
+      "sha256": "761ae0a5ffdac6496f7fa402cecedaacea75c4466c3a8c3bd057c368d75a5c0c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C008.lean",
+      "bytes": 60236,
+      "sha256": "cb349d8261b4de387b80b787eedb154be3ac27da3c662b6a5881f65877a7dd1b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C009.lean",
+      "bytes": 48381,
+      "sha256": "ffc0019d7f6480af4169503a98a34cb911bbd770a8eec1e8fa1f5cc956cab465"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C010.lean",
+      "bytes": 31273,
+      "sha256": "f7f349dfc944c2e1d3ee66faad4591f3ad64f043909ac5f37bef155c7992e65b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C011.lean",
+      "bytes": 53934,
+      "sha256": "9c901f64d8146635db9bae33d04ce839248feca1b8dd3334c11084f72756a134"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C012.lean",
+      "bytes": 28411,
+      "sha256": "bb5fa7da552b6874feed8f100549c90df2dbebba33aac867222bb3080402c0a5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C013.lean",
+      "bytes": 25320,
+      "sha256": "aa883258a4d3ed35d17a325a0428fc5cf20b50d21a4bd0a9b6986aa71f8a8882"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C014.lean",
+      "bytes": 35308,
+      "sha256": "1ccef3f29a0d6431b7e6940c1e5b99bc33cafd398607f731dd15edf10f762d02"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C015.lean",
+      "bytes": 50659,
+      "sha256": "dd9caccf29320e94137f847398a4391fda43ec8dd8839580d32037453b951ce3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom_C016.lean",
+      "bytes": 39701,
+      "sha256": "039756fad5c533a6aa8fcf489eafa61de3a5a847118b35ab7f422aad83c2f4a1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rom.lean",
+      "bytes": 2889,
+      "sha256": "f259343d1bbc7cdeaa4d99d3faf0141fdeae0929ee09d516eb1a4b18fead0845"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Rom.lean",
+      "bytes": 462,
+      "sha256": "a88c5fda8d94a9df07553adb4978e1de4f208d79a92275e17a9434f4cb6cabdb"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C001.lean",
+      "bytes": 46188,
+      "sha256": "0c1164695f21375b7211a7feb6fb23b9c6a74620d6f99711a2acf4ac3cbf61da"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C002.lean",
+      "bytes": 26988,
+      "sha256": "f82de7a5984323162057057bd6e4e628871e19d0233285e8e116f5ac064af320"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C003.lean",
+      "bytes": 31743,
+      "sha256": "2198a177a8237699989cdddaeb163837efff5e45a7ee68cc38a7cab70312728f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C004.lean",
+      "bytes": 32268,
+      "sha256": "aff2e785fccc20c2c2b5972ca00fbd5928a511370c0f6e44f4e86f5c34108162"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C005.lean",
+      "bytes": 20591,
+      "sha256": "0f0440cdea8b09320a5c24f84657984d55d6de7eb178e22732a0a63e39005990"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C006.lean",
+      "bytes": 31301,
+      "sha256": "f88c091ff662405c00e74e29312d00ffcef118eab8ea9816ba13b833cf50e8d3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C007.lean",
+      "bytes": 63933,
+      "sha256": "3b485e1b6c29b0335b2fc81fdcf4632074e01f3f786f683fa9afdf2ee5beb266"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C008.lean",
+      "bytes": 21047,
+      "sha256": "186ba8bf13720fcf39e91402b62ad383f8b7e4d4260534aab90213f4d71ae2de"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C009.lean",
+      "bytes": 41992,
+      "sha256": "dc5f7984b38f37edf70cc78e70978ff789a1a4aad57eb49a3a0960bccd53d14d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C010.lean",
+      "bytes": 43612,
+      "sha256": "fbf33b40a83178e73e76444ed323214e1f8c9695efa765b0ce58c8c24a9fab83"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C011.lean",
+      "bytes": 50095,
+      "sha256": "8c3ba85bbd208b65ac53564e7be9bed0af064afe6f9c3ad6d181ce5351baa675"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C012.lean",
+      "bytes": 44288,
+      "sha256": "c6acc506a85e8f63daa4e1e81430148e4efd31c71402a6b20240f784975ad130"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C013.lean",
+      "bytes": 18692,
+      "sha256": "466821ba4027464b6abe8311052468d5874ba36d348ba6d685df7c49c4a8092a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C014.lean",
+      "bytes": 57005,
+      "sha256": "99873e675d29b77072a7c47fab58c4a77aa7a2c6be842321b616cbb90c828b3c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C015.lean",
+      "bytes": 79367,
+      "sha256": "abc3d71f9d32e078def495b18740dc940cc18816650962d7b97f72eca7334675"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor_C016.lean",
+      "bytes": 30506,
+      "sha256": "bc58db49d7245903750969290c01d66ee7ce1d76c19c19cc33302a33a384b272"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Cor.lean",
+      "bytes": 2908,
+      "sha256": "c9f4b6485898e203da52269f9fe956b4daaea0e58d3d23dc0143a4a5619d6663"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_1Cor.lean",
+      "bytes": 464,
+      "sha256": "d9a42f74dc1e2bdc48e0623653e09eefa85e449c46e5bb86cdfb44c9d3625040"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C001.lean",
+      "bytes": 45361,
+      "sha256": "ed5759de15b612b4ea771415154fdbe8f399c70b9fb26fc968d9618615c9e9a1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C002.lean",
+      "bytes": 26722,
+      "sha256": "76882bcd9f582af2b44a5770cbb59dfd2702b58b0cc2ae5922ee79d2fc8e7eca"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C003.lean",
+      "bytes": 27705,
+      "sha256": "6f1c4697579dc5430eb6b82c963e3ee69cd24b0a57234c9f7975718d46a5d01d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C004.lean",
+      "bytes": 29912,
+      "sha256": "4b44b48422a8d90cf37020e04f9df7dcaaecc03df0d9fad8b15804b1e2bf12e1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C005.lean",
+      "bytes": 31582,
+      "sha256": "c9c96f8620f3a4b0e6c1ec53d10e9f350b53d1f787de264536bcc3942ada7cb5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C006.lean",
+      "bytes": 24976,
+      "sha256": "ff1e69a582b780284310fbde5b31d5bc90687d5f3402af73aa8fe0ad26223eb3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C007.lean",
+      "bytes": 30561,
+      "sha256": "865d23860924a0983a542880b871109973d5a163d360a545eaa7e0ff8b4df7c2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C008.lean",
+      "bytes": 38316,
+      "sha256": "8267dbaa3a79c3f06a06a316b28585308971c5a989195a0a597d4c6ce5325e38"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C009.lean",
+      "bytes": 26616,
+      "sha256": "66f7b7e79cf84f2f6978a31d8090cdc8f0926594256f5bd1ce8d652ba7ab39c7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C010.lean",
+      "bytes": 29716,
+      "sha256": "0271a44bfa567d58b4d8b36df91963a06b8aa2c49f8dc6bc12722c16a9c9d0df"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C011.lean",
+      "bytes": 47434,
+      "sha256": "615643487905b3423806f4a73417dad8b10ef4f8079f70f878a97bc0e3811925"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C012.lean",
+      "bytes": 39152,
+      "sha256": "4263e8b0a9adc880c760d7c1f10ab1dbb257940f36920d804519b082cf3ef2c8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor_C013.lean",
+      "bytes": 22524,
+      "sha256": "ac86ab2e7a31b0324d01d811c1c830c2fa8e38527664adc9929cf0b0ebe46459"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Cor.lean",
+      "bytes": 2389,
+      "sha256": "f4ad01061882e459ac0ef2abbdfcab834bb716ddaf4f6e0c81dfea26abaee12f"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_2Cor.lean",
+      "bytes": 464,
+      "sha256": "7c5c8620d67c92a69c7fcb8b72c895d7f7707d59b5dfafc4ada8e1b7caf0b80b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C001.lean",
+      "bytes": 33744,
+      "sha256": "02f41d72b6d3a9ea0462105546fb9c378708e37c6bc5e73bfdde679557ccd65b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C002.lean",
+      "bytes": 36124,
+      "sha256": "28aeddde7bda8f3c739d97d7f4b77b8c290ea3269257609b1a129b24a1ee6eb9"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C003.lean",
+      "bytes": 42459,
+      "sha256": "2785d184856a56cb1e88771fbf73837cabba00ab6cb5807ec46fe57b0b937594"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C004.lean",
+      "bytes": 41499,
+      "sha256": "6a8cb171b6583165ec1e03f71fe860e178064b1c4a2f2fd1d3f2e0baa0577c08"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C005.lean",
+      "bytes": 29278,
+      "sha256": "f99c9230f10517f06d787db1eb52ac9dffece5f1fd36a787be2ee337aa475e4c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal_C006.lean",
+      "bytes": 25068,
+      "sha256": "a99d8402c08b7d4c17b55f4c4bdb8215326422b89011f0e47993df2177509f77"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Gal.lean",
+      "bytes": 1179,
+      "sha256": "4302aa276ac7ad8a2bd8a78ef2c5e2bf040e43e2a6c8c4d842ef3f673360fe7a"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Gal.lean",
+      "bytes": 462,
+      "sha256": "cc6df799cfe915de3659cda8e62ab12903e9b81c9e2a4e1b9dfdf4cb313bed63"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C001.lean",
+      "bytes": 37513,
+      "sha256": "e33b42579d3cd18eeeebcac18ee9dc57888ac58b1c84de27db2341e7dec485eb"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C002.lean",
+      "bytes": 33754,
+      "sha256": "1b4fbdce2184a639136ab6254bcd2734ab17e56ea0c0f2c928116ecd1882669a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C003.lean",
+      "bytes": 30268,
+      "sha256": "8c0ab9027694388690b2aaa8263b21937fdc20b675bd9ac5c214bf8d164d4264"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C004.lean",
+      "bytes": 44923,
+      "sha256": "dcf657afba75ab90210e8bc0723ea358ba5dd2391665319a8ab6e5e0c3d80bd9"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C005.lean",
+      "bytes": 42510,
+      "sha256": "1813373d847a48efd13bfe256e1d226749bed3f67edbd3e2bbe2d9fb9a04add3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph_C006.lean",
+      "bytes": 36861,
+      "sha256": "a51c95c195081ec78ac67d861324b0eacb606d27142165390c1ea496362f7787"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Eph.lean",
+      "bytes": 1179,
+      "sha256": "e44ba18cca476808e1f01b5c957c40b632bbe0c79c33dbafe3d4d00598e4c57e"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Eph.lean",
+      "bytes": 462,
+      "sha256": "b81327d5e96017728bd16321e6ced874d4dbcf65ee1c7226acccc6eb224bc9dc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C001.lean",
+      "bytes": 47237,
+      "sha256": "7fabaee2fa960ea26ab6444ec96861bd47332e12815b2f25f58a550c18cf02ea"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C002.lean",
+      "bytes": 40667,
+      "sha256": "691df2fa3df48009a08ee4be478cdee68b2ced224e45cb02e42dd7a4d11bf053"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C003.lean",
+      "bytes": 32074,
+      "sha256": "6e05ba908e9275c0c5d8d777de7d7504779a4ccaafd27d9d467449174663c53a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil_C004.lean",
+      "bytes": 33641,
+      "sha256": "85c22af1c0faf26b8f9130f521c40f8eef50dba117dc9e4944ba9cc82624e8ca"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phil.lean",
+      "bytes": 846,
+      "sha256": "29687840197309bd6bbc8621d99c60c92094acede6917ca936ba071d8f535c0c"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Phil.lean",
+      "bytes": 464,
+      "sha256": "7af22ea332e67b98d0d020e779d153941cc1a84689e0129222a90b95acea2da7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C001.lean",
+      "bytes": 50221,
+      "sha256": "f679dc064500674fd588f2b35c6f9b4f598432fde1df1d1f8df945a8f040a6d7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C002.lean",
+      "bytes": 36215,
+      "sha256": "c99816a6c623c6455691a9ea434d299e4195ae9e703c8db66410fa7563c4ba73"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C003.lean",
+      "bytes": 33941,
+      "sha256": "e76ca5bd5786af9886d16a39101eaf08f714f6ffe34f3e6e29e956cf760ea4ec"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col_C004.lean",
+      "bytes": 26815,
+      "sha256": "4bd3d9f94b3eecfbdb74831b0676d2c63d6dc88b438590dc796b4bb60aa9501e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Col.lean",
+      "bytes": 840,
+      "sha256": "83cbe79d0ad3d213fc0035e64371f236b6544fff50e3f1d34ea9139589fd1e4c"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Col.lean",
+      "bytes": 462,
+      "sha256": "6d89ef4fcf4f20f14b310ff99d1bbbc63f5ace3fb2cf13b11a0ad3757cc83b4b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C001.lean",
+      "bytes": 20387,
+      "sha256": "d8d67b25e1e6491b3d3967457b1040fe2c644c8d9f2443aaf67e69ec000fe963"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C002.lean",
+      "bytes": 37677,
+      "sha256": "fd9eac1834523fc7c0bfe2f52d645c4d33a3442ebe0156c231d5ffb72839e0b1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C003.lean",
+      "bytes": 23807,
+      "sha256": "97b4838cc1465ca7fb9e0a11ba2b5f17b95dc52ae5f42cec48f2852412b4bb2e"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C004.lean",
+      "bytes": 29749,
+      "sha256": "5fb79f280083da5f2ddebf9ec14d3b8f52dfc297e7603c6030617d3b382a051b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess_C005.lean",
+      "bytes": 30573,
+      "sha256": "f8d5d4da5f0c66034a332b340ee626157d4fe39155675daee47078a20f3acf44"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Thess.lean",
+      "bytes": 1031,
+      "sha256": "4099a8114fbdfea8d165e2fe812a8cc1e8bc99c817041892b4ee0f64b201b6ff"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_1Thess.lean",
+      "bytes": 468,
+      "sha256": "2ba6888163743889e90d2445487a94e6716f5bbf30430932bc136c49b9d1279d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C001.lean",
+      "bytes": 22583,
+      "sha256": "bd3d615d3eb3b60184191e7bbb28a1b952e2ef7556d4759f74d70be807094c6d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C002.lean",
+      "bytes": 30399,
+      "sha256": "173a681ab83a48fd6587fc81ad13f2bdf6d4cbfa31a6e1e7719dc1151c9886d4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess_C003.lean",
+      "bytes": 26423,
+      "sha256": "028dd9f21478afa449044a4e038b63b66e5c67d432ade0ef911e7c27a6cdc8f5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Thess.lean",
+      "bytes": 683,
+      "sha256": "0dc602847a64ddeca1187fbcff29c48d4d894f838f075cfacc157b9dcb6c58d3"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_2Thess.lean",
+      "bytes": 468,
+      "sha256": "ed66fa70a8062fc12a327247af5236de4ae0814cdafb8625f2a81b410c1e0569"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C001.lean",
+      "bytes": 28946,
+      "sha256": "9043ee82e92790f35132c0e8151060d9167e5d77004cd072638ccc41ccfc9e80"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C002.lean",
+      "bytes": 17567,
+      "sha256": "c2c8839a28c4b7d9bffdad88c07e3759d4203bc55242adbf9e297907a7c7d6ee"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C003.lean",
+      "bytes": 19530,
+      "sha256": "db9ef4068340f697a998f514383c8233b86ad72e2a6f7c1c4499167c8d500397"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C004.lean",
+      "bytes": 20913,
+      "sha256": "617a7872b0b86d1f5bfbb747c764335cb148c0549f004286980ff23bd8922fde"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C005.lean",
+      "bytes": 30980,
+      "sha256": "6e937e04455a6a22c07b25bb420f819384773e0d0a9ea1cd594d68357530ff25"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim_C006.lean",
+      "bytes": 32267,
+      "sha256": "bebf696396517dee90fe53faf15ea8257d1fbecd480068774380d71da0edcc8f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Tim.lean",
+      "bytes": 1186,
+      "sha256": "a2b9fc7ac35539be392c0dd9a77ac12fc28dc47df9e2ea9c30491b8644d9dc42"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_1Tim.lean",
+      "bytes": 464,
+      "sha256": "464ce9dbe4f5cafd94a4bda6ea271797a3116d5a22465e44c42215c574ca5c80"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C001.lean",
+      "bytes": 29941,
+      "sha256": "446107b52c2e826a58ee202fda4f07d97d3d7f32c37396c93d2ebcc72bb7bae6"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C002.lean",
+      "bytes": 33755,
+      "sha256": "0a9648d06be71b4a09eb7178ab7f761cc3a868ca41961ddf510117283307dfa5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C003.lean",
+      "bytes": 22213,
+      "sha256": "48d03fbb12d8cdc169c9479917db6938eae5868dcc9bf0eba979fc653ea1a3c5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim_C004.lean",
+      "bytes": 30877,
+      "sha256": "5f88331cb202928fdc79bbc3095aad078bad32175d97779332c07ff2d07fed09"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Tim.lean",
+      "bytes": 846,
+      "sha256": "106e5d0bf7e792e1676a832fc3bf483f28dce0dc00b90970cffab2934b41e080"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_2Tim.lean",
+      "bytes": 464,
+      "sha256": "4a6ca8321a2bf4f813ff904dae94fc6324a48f565aa546a23a95a5515f856a75"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C001.lean",
+      "bytes": 23831,
+      "sha256": "f4d7115ff5faebe60ca6018f52dc993f4f71f967798e68672554b53b5b9d858d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C002.lean",
+      "bytes": 18162,
+      "sha256": "d47587af7ef1ad3b235b2666b6b97fef2ebe8e6f4af92ff92e250faacb992d63"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus_C003.lean",
+      "bytes": 20930,
+      "sha256": "f8cdeedf35058a2efe8608af407f2d7be9a8e970a2fe01a09d46935f8357884b"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Titus.lean",
+      "bytes": 678,
+      "sha256": "da12a3a2d250b241c0b0e5a6bffdf9f3b33635ceefa98e4c7e9f9ebacd147723"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Titus.lean",
+      "bytes": 466,
+      "sha256": "d159d93175e3a76ddd1de23fc600bb250ebd56ee4af96ce25556a84f64a05bcc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phlm_C001.lean",
+      "bytes": 31592,
+      "sha256": "ea3750ad0445c7bb83136c757b7970ece38c6a64800a4d8156f8aec11eb0023f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Phlm.lean",
+      "bytes": 333,
+      "sha256": "39f07ef804e78c7a750d5367b1744f2bb1c026a19aa8c17740195d6de15d4dfb"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Phlm.lean",
+      "bytes": 464,
+      "sha256": "225f26c12c4f05848ceb75082bd1ecab6d53244f9bb60091a0714ec996f292bc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C001.lean",
+      "bytes": 23866,
+      "sha256": "6ccd63c826a633b2b2e28500728670d6c6341229a1a8e7cd99e3d9535e7664d9"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C002.lean",
+      "bytes": 29363,
+      "sha256": "dc4224b95c13cd45d349ab6088654e30a73fcee72c3b3a2636ffb64fc4c75e20"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C003.lean",
+      "bytes": 26888,
+      "sha256": "ad080b030537a389653295788e714ee8a0880b27278088b97aa6192acd27caf8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C004.lean",
+      "bytes": 27359,
+      "sha256": "5fe2fc77031447d9cb877b908a622373bdd609d445c002f45f35fa0ce163ce79"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C005.lean",
+      "bytes": 21596,
+      "sha256": "bc9679d82ca95a161716cd4d330e9fc69264b77faac12cac2cb11642f74a001f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C006.lean",
+      "bytes": 27992,
+      "sha256": "8615500217d2090bd47f8030ccb3765b83ab93392b0454003dc571ccc3999acc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C007.lean",
+      "bytes": 42421,
+      "sha256": "456cf97bf93e3f05673a8be0993a807eb7c7112b205dbde23140e3ca0d8c781f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C008.lean",
+      "bytes": 25701,
+      "sha256": "1b689c703b4be09039472d1e97b8d35b6fb4ed8de2fd31e164b8232867c79e46"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C009.lean",
+      "bytes": 47923,
+      "sha256": "484d33e4174a0ec9cc92de997c1c67f2cd9263753146a0b529467f9570a8bada"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C010.lean",
+      "bytes": 51821,
+      "sha256": "c5db167a1f334f939b1e5fb1b345f1c834621f4149a22457d423cedcca08f1a0"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C011.lean",
+      "bytes": 59493,
+      "sha256": "6e240e185b6e5f5962163ad991e7639b29df233d1726a88cce7b7f2e581f0d66"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C012.lean",
+      "bytes": 44634,
+      "sha256": "90a7d026c32506a67b78060908368717562d2a98ab8ab1388efd8693d2801587"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb_C013.lean",
+      "bytes": 35515,
+      "sha256": "773d3e033494fb3bad87b3c84ab3b10640366a48836e0100462f36ec89cff2d1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Heb.lean",
+      "bytes": 2376,
+      "sha256": "7148bcc73b22bd0f98db97835a75994502c0563378313361fe78183298a9c246"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Heb.lean",
+      "bytes": 462,
+      "sha256": "ce179f7bbf56f77cab33620804ed458aceebd4295dcbf5e7130de1bc5d9ce2bc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C001.lean",
+      "bytes": 37972,
+      "sha256": "23578e8f57f72f5810a82b0aace3ea8806f0b56be9decfad0e49313fd5bbc160"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C002.lean",
+      "bytes": 38858,
+      "sha256": "518c669b9ad5d7002411a12ccdb3702d3e69407d22d4c4e4fb328b4935473af8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C003.lean",
+      "bytes": 27602,
+      "sha256": "3b90d35973f1cbc92a637c8a18249e2f8aa377a9dcefb9076b4f89b9a02253a4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C004.lean",
+      "bytes": 25793,
+      "sha256": "e2dc86d4432a58267ea02b635dfac8f527c9429295ca1e248b9c9a3cbc24cdcb"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas_C005.lean",
+      "bytes": 32391,
+      "sha256": "b0d0688d41fe24f6a61c4f56bc371ab2cfe7e7d31a099ee4a1ea21736c5286c5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jas.lean",
+      "bytes": 1010,
+      "sha256": "f1cf94dbfc10f223b52770503c9d7677dff50b10b7e3ec01a93a76a0a8748ea9"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Jas.lean",
+      "bytes": 462,
+      "sha256": "bc54dca2bf15ecabaace374873784db63a2b8a858e2b575b5f1eb92107973206"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C001.lean",
+      "bytes": 38176,
+      "sha256": "fb5195be31a776cee2cd56e76c60338c32a2a20f58f23971a80aa30eb742fa6c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C002.lean",
+      "bytes": 37057,
+      "sha256": "420566d2b15a82964f7f58c2bd9b2a522f4fdf51e755b2b5556e0df0f8d725e1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C003.lean",
+      "bytes": 34673,
+      "sha256": "e6a042bffd97b2c354e86d4e0fb35a9c76410e874d38ef33a4abe28f68fe0ca3"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C004.lean",
+      "bytes": 28872,
+      "sha256": "1c695b8743a1ebeeaf5015cd58bedc963ebcf68dbf23806e211a0fab9ee9c4ed"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet_C005.lean",
+      "bytes": 19611,
+      "sha256": "b3ac811657f3f2546a93385b5d2fff8bf15b50962a95fc16d42658170e45a10f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1Pet.lean",
+      "bytes": 1017,
+      "sha256": "0130efedaae912b474460c110858d37316911a2fd768945d32981eabf3334862"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_1Pet.lean",
+      "bytes": 464,
+      "sha256": "c390ce9c561f913280d5a86066573b7314d81526a4c3839e656792306a0f7e69"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C001.lean",
+      "bytes": 36416,
+      "sha256": "c50c7c5946a5b33bfd3951427b9f0b875511088b1fe5c00175b6e53019efbe66"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C002.lean",
+      "bytes": 35141,
+      "sha256": "e594ef1dced19054379ad7efa6a89f90943522b9024b427a513b8239027a8387"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet_C003.lean",
+      "bytes": 32085,
+      "sha256": "f25d3c7d6f0384a0c4f96ee35b59a9881e1e32dc8718ac9ab70e67dbb024758a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2Pet.lean",
+      "bytes": 676,
+      "sha256": "246b0f93e032dc2d2741040426c4d4712cc888970576f5e61ff56e7457729f6e"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_2Pet.lean",
+      "bytes": 464,
+      "sha256": "19791a2dd05b12c14d694f9f89b98e0f7323f0bcd4f86bb955b088e0509d0f7c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C001.lean",
+      "bytes": 19796,
+      "sha256": "2a18a89cc49a53b010ccb2bd8daea4ad513868ae4fa69d521ef87d49cb26b62a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C002.lean",
+      "bytes": 55896,
+      "sha256": "459e558e3e74f017f0d9c9856cbe3ca736f531f4af24436d92d4bfd162ca0db8"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C003.lean",
+      "bytes": 44388,
+      "sha256": "5af553bf41a5bcc4937a67e1982ddeedb8b40691a8586ccb3e9bac264aaf81a1"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C004.lean",
+      "bytes": 42792,
+      "sha256": "9c513ea915b9c6faf3b2734ffe8b27cb9e1faf9f3093efc5ed313bdbc3e129cc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John_C005.lean",
+      "bytes": 40748,
+      "sha256": "4da138fbf989d940fed7bc693e43b23d75fdde7d07c40291c80e6eeb0c6437b5"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_1John.lean",
+      "bytes": 1024,
+      "sha256": "1cc6275ed8aaa38fa706caffc0444cc6f764bbb5151e9caee9145683a64ed3f7"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_1John.lean",
+      "bytes": 466,
+      "sha256": "ec1609a7ba0b30f8042072145c05246bad5e3364943a2bc1f19849ebbc1c5434"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2John_C001.lean",
+      "bytes": 23355,
+      "sha256": "3ffbcf8cc67dc142fada7216c5ed4b8cbd8c394dcecf55dde06829ffefd63f05"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_2John.lean",
+      "bytes": 336,
+      "sha256": "4d8fc774b92b15cd8172b9ceb81363d7ffcfcb07e50c1b02daffa265cdc6231f"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_2John.lean",
+      "bytes": 466,
+      "sha256": "3c675ff8a220a4c2623609b7f5ab6257757610de34a4bf02c63b4dc0908a5b5f"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_3John_C001.lean",
+      "bytes": 20959,
+      "sha256": "a96f0b09dceea58ede97e8e8fb4985f00d52e1188eb948d82d2d8a9729bdd329"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_3John.lean",
+      "bytes": 336,
+      "sha256": "c2ac0f3908f51349e62a32761b34cbc3f13a93e1eefa6109e308283d2b9ef168"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_3John.lean",
+      "bytes": 466,
+      "sha256": "0268094b7242ee078db47a32b42abb5e4776660162893beaa605e2e7fe3b21c2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jude_C001.lean",
+      "bytes": 43070,
+      "sha256": "9d67fbcdaa4f5ca810d6262ffcdc8d64fa77431df50cac336f566681e123fd38"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Jude.lean",
+      "bytes": 333,
+      "sha256": "7108c61e3c7044cf9012392848cffcac1ffacc3e1554d00b8bbb4dcc391d0c4b"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Jude.lean",
+      "bytes": 464,
+      "sha256": "06e1eecb1aa02bb987b5d11477f4093784c330cf469841dcfbd94580141209ca"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C001.lean",
+      "bytes": 43710,
+      "sha256": "ec6ff7e2ba296440093acc42bb1616521beea3aeb988350e9adea43cd66b8770"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C002.lean",
+      "bytes": 57915,
+      "sha256": "8536c0b55dc7a4059e04c7a8aece934e7eb82b1ad4eb49a1a8fe1e9d87fdf0f0"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C003.lean",
+      "bytes": 48826,
+      "sha256": "591555bc9a15cbd5f8ff5e9a742d9cbeccb7a61faf4ecee7b53eb1db3c9cbba7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C004.lean",
+      "bytes": 27414,
+      "sha256": "0f747558623953d86686ca2e0c1d459509c51b4b091e3ba522a4a964de0b8b5d"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C005.lean",
+      "bytes": 31641,
+      "sha256": "6cd7ed34e51c6678d92bb179b662091e334375d1dfb60ce04935fd0155b4d5be"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C006.lean",
+      "bytes": 38952,
+      "sha256": "8cf2f1ee9510b976960aee384e18d4efb38baaaf141a8519eb906c76d854ddbd"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C007.lean",
+      "bytes": 37231,
+      "sha256": "ae49e4f148d87ca8bac0901a9767c855fbd8d12a0e65f77bd77ac8e9ee7a9228"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C008.lean",
+      "bytes": 29827,
+      "sha256": "92c5745db2f4c140e68f5987f7fcf21845699d50225f9fc53936d7f692b3e434"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C009.lean",
+      "bytes": 46296,
+      "sha256": "904ee797c7cc9e690a6ffd69b5432a6b3a59817def2adfe4e2da3ad0ffca5152"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C010.lean",
+      "bytes": 27603,
+      "sha256": "32224ddb1ec3509ab46f6474b51607ce66aba7610eeaa1eff17a6105dd2324ae"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C011.lean",
+      "bytes": 46620,
+      "sha256": "a1bdd8c86aa7615672b1918789664763dc8682cb73df277250f947862af5d99c"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C012.lean",
+      "bytes": 41238,
+      "sha256": "fa32c077b6e38a30ba0639007b75c0e2c292c7156409a1e7e519b9b0c8b06b80"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C013.lean",
+      "bytes": 42174,
+      "sha256": "09881e1f3270a1def7a0833c303c75654e2300e7f39e1ea6e84c43dc0d011bc7"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C014.lean",
+      "bytes": 51590,
+      "sha256": "36aaf9042e36bb49e5ea36d928885190dadfd6a990d94bf7dfe85cbb4ff551dc"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C015.lean",
+      "bytes": 20509,
+      "sha256": "82dc62dd771168c33d506702359b8bb0b33bfdd0e04d90e7aad5e80eb63d6f74"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C016.lean",
+      "bytes": 44206,
+      "sha256": "14c91a0c7685f3ba44f85a6ed1f349061cd6cc46a69ee222752494369a7e7e3a"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C017.lean",
+      "bytes": 41666,
+      "sha256": "5ac6b54532f1b114c6dab8316f827f82fbaab7dbc6e47528897ec43e79128747"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C018.lean",
+      "bytes": 58460,
+      "sha256": "ab212f429adbcdbec59b42e21e22af32db36743251b43b945dd02e8b01f3c0d4"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C019.lean",
+      "bytes": 49487,
+      "sha256": "461b6eb5ae8ae34c82ee39e5a9f6a6d3d543ec43b52e8c12b8454c110ad0c4ee"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C020.lean",
+      "bytes": 38439,
+      "sha256": "23b0c633a5c34430db0a85112828e25dbb89a94ab091174ee17394dd34bfb850"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C021.lean",
+      "bytes": 56933,
+      "sha256": "bf80ffb685a002dc0671d38180862d576830640216af7961a509e0bf8696cc60"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev_C022.lean",
+      "bytes": 42611,
+      "sha256": "15a21b6d5da7ddd733a988db5fcae86dd16d531938d39df32bf2833fde4ea049"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens/B_Rev.lean",
+      "bytes": 3920,
+      "sha256": "b3864dfa7e8575c6bd3e416c64b83663d6c1bf764d83d6a7e7ceb37a5bdf5ea4"
+    },
+    {
+      "path": "scripts/ExportGreekTokens_B_Rev.lean",
+      "bytes": 462,
+      "sha256": "3d797bee4a3c0449bed0ac4fe43e0d5018ece98c7c90dea26766732d115c60b2"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokens.lean",
+      "bytes": 6214,
+      "sha256": "ce4010aef7791b623e87884ee11af99302324827c49c01b108ef22c3d9ab7966"
+    },
+    {
+      "path": "scripts/ExportGreekTokens.lean",
+      "bytes": 383,
+      "sha256": "6bfc87c9b2c82b2196d95e3133036faeade4921586590279a8376111075ce825"
+    },
+    {
+      "path": "scripts/AuditGreekTokens.lean",
+      "bytes": 2569,
+      "sha256": "5202afd2ca4c1f8429893877902fb48ab6dccf4308209c86a240dba2ceb80451"
+    },
+    {
+      "path": "BibleLean/Linguistics/GreekTokenExport.lean",
+      "bytes": 988,
+      "sha256": "02ba3262a9c55cb00e51eae41d7d3ae4fc0567567c4c0aa46239183824ce2224"
+    }
+  ]
+}

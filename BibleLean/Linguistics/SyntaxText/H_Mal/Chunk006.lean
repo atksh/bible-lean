@@ -1,0 +1,52 @@
+import BibleLean.Linguistics.SyntaxTextSupport
+
+namespace BibleLean.Linguistics.SyntaxText.H_Mal
+
+set_option maxRecDepth 16384
+
+def txt001536 : String := "שָׂפָה"
+def txt001537 : String := "שֹׁ֥רֶשׁ"
+def txt001538 : String := "שֹׁלֵ֣חַ"
+def txt001539 : String := "שֹׁלֵחַ֙"
+def txt001540 : String := "שֹׁמְרִ֣ים"
+def txt001541 : String := "שֹׁרֶשׁ"
+def txt001542 : String := "שֻׁלְחַ֤ן"
+def txt001543 : String := "שֻׁלְחַ֥ן"
+def txt001544 : String := "שֻׁלְחָן"
+def txt001545 : String := "שׁ֤וּבוּ"
+def txt001546 : String := "שׁוּב"
+def txt001547 : String := "שׂים"
+def txt001548 : String := "תְּלָאָ֜ה"
+def txt001549 : String := "תְּלָאָה"
+def txt001550 : String := "תְּרוּמָֽה"
+def txt001551 : String := "תְּרוּמָה"
+def txt001552 : String := "תְשַׁכֵּ֨ל"
+def txt001553 : String := "תִּרְאֶ֑ינָה"
+def txt001554 : String := "תִבְגֹּֽדוּ"
+def txt001555 : String := "תִהְי֤וּ"
+def txt001556 : String := "תִשְׁמְע֡וּ"
+def txt001557 : String := "תֵ֧ת"
+def txt001558 : String := "תַּ֖חַת"
+def txt001559 : String := "תַּֽעֲשׂ֔וּ"
+def txt001560 : String := "תַּחַת"
+def txt001561 : String := "תַּן"
+def txt001562 : String := "תַּנּ֑וּר"
+def txt001563 : String := "תַּנּוּר"
+def txt001564 : String := "תַגִּ֛ישׁוּ"
+def txt001565 : String := "תַגִּשׁ֨וּ"
+def txt001566 : String := "תַנּ֥וֹת"
+def txt001567 : String := "תָאִ֥ירוּ"
+def txt001568 : String := "תָשִׂ֨ימוּ"
+def txt001569 : String := "תֹּֽאמְרוּ֙"
+def txt001570 : String := "תֹאמַ֨ר"
+def txt001571 : String := "תּוֹעֵבַה"
+def txt001572 : String := "תּוֹרַ֖ת"
+def txt001573 : String := "תּוֹרַ֤ת"
+def txt001574 : String := "תּוֹרָ֑ה"
+def txt001575 : String := "תּוֹרָֽה"
+def txt001576 : String := "תּוֹרָה"
+def txt001577 : String := "תוֹעֵבָ֛ה"
+def txt001578 : String := "תוֹרָ֖ה"
+def values006 : Vector String 43 := ⟨#[txt001536,txt001537,txt001538,txt001539,txt001540,txt001541,txt001542,txt001543,txt001544,txt001545,txt001546,txt001547,txt001548,txt001549,txt001550,txt001551,txt001552,txt001553,txt001554,txt001555,txt001556,txt001557,txt001558,txt001559,txt001560,txt001561,txt001562,txt001563,txt001564,txt001565,txt001566,txt001567,txt001568,txt001569,txt001570,txt001571,txt001572,txt001573,txt001574,txt001575,txt001576,txt001577,txt001578], by decide⟩
+
+end BibleLean.Linguistics.SyntaxText.H_Mal

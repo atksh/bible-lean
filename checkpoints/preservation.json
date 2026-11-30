@@ -1,0 +1,37 @@
+{
+  "original_archives": 36,
+  "checkpoint_branch_states_reviewed": 6,
+  "accounted_input_occurrences": 4852,
+  "accounted_input_payloads": 3278,
+  "retained_input_payloads": 2012,
+  "inventory_scope": "Ordinary files, decoded archive/transfer members, and preserved expected-input hash metadata.",
+  "sanitized_unique_payloads": 1977,
+  "payload_uncompressed_bytes": 255017943,
+  "payload_compressed_bytes": 36040899,
+  "checkpoints": 22,
+  "mapping_occurrences": 2993,
+  "current_validation": "NOT_RUN",
+  "full_acceptance": false,
+  "source_fixtures_preserved_byte_exact": [
+    {
+      "sha256": "b1942ddcae083e95332d4e61066eb37fbeb0b996cb7fad49176edfd1504dcda6",
+      "bytes": 60993066
+    },
+    {
+      "sha256": "ab6ef054953efa15bd141c2f4431f555e501e3918de69b14385ffb716550acb9",
+      "bytes": 58976
+    },
+    {
+      "sha256": "dd5c34663967a1335e9714ae88428b8b7061d266e0395023cbfbf34f27963e96",
+      "bytes": 26226
+    },
+    {
+      "sha256": "3beee6abb6302f691110fe0fc949fc195593b999cf2d0e463c9b573c1bb67150",
+      "bytes": 9098695
+    },
+    {
+      "sha256": "1e893e552a7ed7e2e6d4048637ff5da8a2853a9e4432f4095cede80b959d850c",
+      "bytes": 44626
+    }
+  ]
+}

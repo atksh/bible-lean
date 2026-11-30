@@ -1,0 +1,1395 @@
+{
+  "format_version": 1,
+  "profiles": [
+    {
+      "asserted_book_counts": {
+        "new_testament": 27,
+        "old_testament": 46,
+        "total": 73
+      },
+      "authority_source_ids": [
+        "vatican_ccc120"
+      ],
+      "book_entries": [
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Genesis",
+          "status": "included",
+          "work_id": "Gen"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Exodus",
+          "status": "included",
+          "work_id": "Exod"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Leviticus",
+          "status": "included",
+          "work_id": "Lev"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Numbers",
+          "status": "included",
+          "work_id": "Num"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Deuteronomy",
+          "status": "included",
+          "work_id": "Deut"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Joshua",
+          "status": "included",
+          "work_id": "Josh"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Judges",
+          "status": "included",
+          "work_id": "Judg"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Ruth",
+          "status": "included",
+          "work_id": "Ruth"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Samuel",
+          "status": "included",
+          "work_id": "1Sam"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Samuel",
+          "status": "included",
+          "work_id": "2Sam"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Kings",
+          "status": "included",
+          "work_id": "1Kgs"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Kings",
+          "status": "included",
+          "work_id": "2Kgs"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Chronicles",
+          "status": "included",
+          "work_id": "1Chr"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Chronicles",
+          "status": "included",
+          "work_id": "2Chr"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Ezra",
+          "status": "included",
+          "work_id": "Ezra"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Nehemiah",
+          "status": "included",
+          "work_id": "Neh"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Tobit",
+          "status": "included",
+          "work_id": "Tob"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Judith",
+          "status": "included",
+          "work_id": "Jdt"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Esther",
+          "status": "included",
+          "work_id": "Esth"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Maccabees",
+          "status": "included",
+          "work_id": "1Macc"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Maccabees",
+          "status": "included",
+          "work_id": "2Macc"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Job",
+          "status": "included",
+          "work_id": "Job"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Psalms",
+          "status": "included",
+          "work_id": "Ps"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Proverbs",
+          "status": "included",
+          "work_id": "Prov"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Ecclesiastes",
+          "status": "included",
+          "work_id": "Eccl"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Song of Songs",
+          "status": "included",
+          "work_id": "Song"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Wisdom of Solomon",
+          "status": "included",
+          "work_id": "Wis"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Sirach / Ecclesiasticus",
+          "status": "included",
+          "work_id": "Sir"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Isaiah",
+          "status": "included",
+          "work_id": "Isa"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Jeremiah",
+          "status": "included",
+          "work_id": "Jer"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Lamentations",
+          "status": "included",
+          "work_id": "Lam"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Baruch",
+          "status": "included",
+          "work_id": "Bar"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Ezekiel",
+          "status": "included",
+          "work_id": "Ezek"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Daniel",
+          "status": "included",
+          "work_id": "Dan"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Hosea",
+          "status": "included",
+          "work_id": "Hos"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Joel",
+          "status": "included",
+          "work_id": "Joel"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Amos",
+          "status": "included",
+          "work_id": "Amos"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Obadiah",
+          "status": "included",
+          "work_id": "Obad"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Jonah",
+          "status": "included",
+          "work_id": "Jonah"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Micah",
+          "status": "included",
+          "work_id": "Mic"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Nahum",
+          "status": "included",
+          "work_id": "Nah"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Habakkuk",
+          "status": "included",
+          "work_id": "Hab"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Zephaniah",
+          "status": "included",
+          "work_id": "Zeph"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Haggai",
+          "status": "included",
+          "work_id": "Hag"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Zechariah",
+          "status": "included",
+          "work_id": "Zech"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Malachi",
+          "status": "included",
+          "work_id": "Mal"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Matthew",
+          "status": "included",
+          "work_id": "Matt"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Mark",
+          "status": "included",
+          "work_id": "Mark"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Luke",
+          "status": "included",
+          "work_id": "Luke"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "John",
+          "status": "included",
+          "work_id": "John"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Acts",
+          "status": "included",
+          "work_id": "Acts"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Romans",
+          "status": "included",
+          "work_id": "Rom"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Corinthians",
+          "status": "included",
+          "work_id": "1Cor"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Corinthians",
+          "status": "included",
+          "work_id": "2Cor"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Galatians",
+          "status": "included",
+          "work_id": "Gal"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Ephesians",
+          "status": "included",
+          "work_id": "Eph"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Philippians",
+          "status": "included",
+          "work_id": "Phil"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Colossians",
+          "status": "included",
+          "work_id": "Col"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Thessalonians",
+          "status": "included",
+          "work_id": "1Thess"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Thessalonians",
+          "status": "included",
+          "work_id": "2Thess"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Timothy",
+          "status": "included",
+          "work_id": "1Tim"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Timothy",
+          "status": "included",
+          "work_id": "2Tim"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Titus",
+          "status": "included",
+          "work_id": "Titus"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Philemon",
+          "status": "included",
+          "work_id": "Phlm"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Hebrews",
+          "status": "included",
+          "work_id": "Heb"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "James",
+          "status": "included",
+          "work_id": "Jas"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 Peter",
+          "status": "included",
+          "work_id": "1Pet"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 Peter",
+          "status": "included",
+          "work_id": "2Pet"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "1 John",
+          "status": "included",
+          "work_id": "1John"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "2 John",
+          "status": "included",
+          "work_id": "2John"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "3 John",
+          "status": "included",
+          "work_id": "3John"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Jude",
+          "status": "included",
+          "work_id": "Jude"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "source_label": "Revelation",
+          "status": "included",
+          "work_id": "Rev"
+        }
+      ],
+      "complete_book_enumeration": true,
+      "counting_convention": "Jeremiah and Lamentations counted separately; each of Ezra and Nehemiah counted separately.",
+      "label_en": "Book scope listed in the Catholic Catechism, paragraph 120",
+      "profile_id": "catholic_vatican_ccc120",
+      "text_components": [
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "status": "textual_extent_not_determined_by_ccc120_alone",
+          "work_id": "AddEsth"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "status": "textual_extent_not_determined_by_ccc120_alone",
+          "work_id": "AddDan"
+        },
+        {
+          "evidence": [
+            "vatican_ccc120"
+          ],
+          "status": "textual_extent_not_determined_by_ccc120_alone",
+          "work_id": "EpJer"
+        }
+      ],
+      "universally_christian": false,
+      "unresolved": [
+        {
+          "id": "catholic_component_versification",
+          "reason": "CCC120 enumerates books; edition-specific boundaries and chapter/verse mappings of additions require an additional textual source."
+        }
+      ]
+    },
+    {
+      "asserted_book_counts": {
+        "new_testament": 27,
+        "old_testament": 39,
+        "total": 66
+      },
+      "authority_source_ids": [
+        "opc_wcf1"
+      ],
+      "book_entries": [
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Genesis",
+          "status": "included",
+          "work_id": "Gen"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Exodus",
+          "status": "included",
+          "work_id": "Exod"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Leviticus",
+          "status": "included",
+          "work_id": "Lev"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Numbers",
+          "status": "included",
+          "work_id": "Num"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Deuteronomy",
+          "status": "included",
+          "work_id": "Deut"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Joshua",
+          "status": "included",
+          "work_id": "Josh"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Judges",
+          "status": "included",
+          "work_id": "Judg"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Ruth",
+          "status": "included",
+          "work_id": "Ruth"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Samuel",
+          "status": "included",
+          "work_id": "1Sam"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Samuel",
+          "status": "included",
+          "work_id": "2Sam"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Kings",
+          "status": "included",
+          "work_id": "1Kgs"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Kings",
+          "status": "included",
+          "work_id": "2Kgs"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Chronicles",
+          "status": "included",
+          "work_id": "1Chr"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Chronicles",
+          "status": "included",
+          "work_id": "2Chr"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Ezra",
+          "status": "included",
+          "work_id": "Ezra"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Nehemiah",
+          "status": "included",
+          "work_id": "Neh"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Esther",
+          "status": "included",
+          "work_id": "Esth"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Job",
+          "status": "included",
+          "work_id": "Job"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Psalms",
+          "status": "included",
+          "work_id": "Ps"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Proverbs",
+          "status": "included",
+          "work_id": "Prov"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Ecclesiastes",
+          "status": "included",
+          "work_id": "Eccl"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Song of Songs",
+          "status": "included",
+          "work_id": "Song"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Isaiah",
+          "status": "included",
+          "work_id": "Isa"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Jeremiah",
+          "status": "included",
+          "work_id": "Jer"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Lamentations",
+          "status": "included",
+          "work_id": "Lam"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Ezekiel",
+          "status": "included",
+          "work_id": "Ezek"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Daniel",
+          "status": "included",
+          "work_id": "Dan"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Hosea",
+          "status": "included",
+          "work_id": "Hos"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Joel",
+          "status": "included",
+          "work_id": "Joel"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Amos",
+          "status": "included",
+          "work_id": "Amos"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Obadiah",
+          "status": "included",
+          "work_id": "Obad"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Jonah",
+          "status": "included",
+          "work_id": "Jonah"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Micah",
+          "status": "included",
+          "work_id": "Mic"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Nahum",
+          "status": "included",
+          "work_id": "Nah"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Habakkuk",
+          "status": "included",
+          "work_id": "Hab"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Zephaniah",
+          "status": "included",
+          "work_id": "Zeph"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Haggai",
+          "status": "included",
+          "work_id": "Hag"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Zechariah",
+          "status": "included",
+          "work_id": "Zech"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Malachi",
+          "status": "included",
+          "work_id": "Mal"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Matthew",
+          "status": "included",
+          "work_id": "Matt"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Mark",
+          "status": "included",
+          "work_id": "Mark"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Luke",
+          "status": "included",
+          "work_id": "Luke"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "John",
+          "status": "included",
+          "work_id": "John"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Acts",
+          "status": "included",
+          "work_id": "Acts"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Romans",
+          "status": "included",
+          "work_id": "Rom"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Corinthians",
+          "status": "included",
+          "work_id": "1Cor"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Corinthians",
+          "status": "included",
+          "work_id": "2Cor"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Galatians",
+          "status": "included",
+          "work_id": "Gal"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Ephesians",
+          "status": "included",
+          "work_id": "Eph"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Philippians",
+          "status": "included",
+          "work_id": "Phil"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Colossians",
+          "status": "included",
+          "work_id": "Col"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Thessalonians",
+          "status": "included",
+          "work_id": "1Thess"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Thessalonians",
+          "status": "included",
+          "work_id": "2Thess"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Timothy",
+          "status": "included",
+          "work_id": "1Tim"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Timothy",
+          "status": "included",
+          "work_id": "2Tim"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Titus",
+          "status": "included",
+          "work_id": "Titus"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Philemon",
+          "status": "included",
+          "work_id": "Phlm"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Hebrews",
+          "status": "included",
+          "work_id": "Heb"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "James",
+          "status": "included",
+          "work_id": "Jas"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 Peter",
+          "status": "included",
+          "work_id": "1Pet"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 Peter",
+          "status": "included",
+          "work_id": "2Pet"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "1 John",
+          "status": "included",
+          "work_id": "1John"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "2 John",
+          "status": "included",
+          "work_id": "2John"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "3 John",
+          "status": "included",
+          "work_id": "3John"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Jude",
+          "status": "included",
+          "work_id": "Jude"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "source_label": "Revelation",
+          "status": "included",
+          "work_id": "Rev"
+        }
+      ],
+      "complete_book_enumeration": true,
+      "group_statements": [
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "individual_work_resolution": "Use explicit work mappings; a label alone is not a full apparatus or textual-edition specification.",
+          "label": "Apocrypha",
+          "locator": "I.3",
+          "status": "excluded"
+        }
+      ],
+      "label_en": "Book scope in Westminster Confession chapter I as published by the OPC",
+      "profile_id": "reformed_opc_wcf1",
+      "text_components": [
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "status": "edition_and_component_mapping_required",
+          "work_id": "AddEsth"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "status": "edition_and_component_mapping_required",
+          "work_id": "AddDan"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "status": "edition_and_component_mapping_required",
+          "work_id": "EpJer"
+        },
+        {
+          "evidence": [
+            "opc_wcf1"
+          ],
+          "status": "edition_and_component_mapping_required",
+          "work_id": "Ps151"
+        }
+      ],
+      "universally_christian": false,
+      "unresolved": [
+        {
+          "id": "opc_edition_extent",
+          "reason": "A 66-book enumeration is not an exact text, witness, or verse-by-verse exclusion rule. The existing base66 corpus remains its own separately locked edition selection."
+        }
+      ]
+    },
+    {
+      "asserted_book_counts": null,
+      "authority_source_ids": [
+        "oca_qa_canon",
+        "oca_nynj_apocrypha"
+      ],
+      "book_entries": [
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "1 Esdras (Greek)",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "1EsdGr"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Tobit",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Tob"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Judith",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Jdt"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Wisdom of Solomon",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Wis"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Sirach / Ecclesiasticus",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Sir"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Baruch",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Bar"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "Prayer of Manasseh",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "PrMan"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "1 Maccabees",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "1Macc"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "2 Maccabees",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "2Macc"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "source_label": "3 Maccabees",
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "3Macc"
+        }
+      ],
+      "complete_book_enumeration": false,
+      "label_en": "Expanded scope explicitly named in the OCA public explanation; not an exhaustive book list",
+      "profile_id": "orthodox_oca_named_longer_scope",
+      "text_components": [
+        {
+          "evidence": [
+            "oca_qa_canon"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "AddEsth"
+        },
+        {
+          "evidence": [
+            "oca_qa_canon"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "AddDan"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "EpJer"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "PrAzarSong3"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Sus"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "included_in_oca_educational_presentation",
+          "work_id": "Bel"
+        }
+      ],
+      "tradition_dependent_entries": [
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "greek_appendix_russian_absent_as_reported_by_oca",
+          "universal_canonical_inclusion_asserted": false,
+          "work_id": "4Macc"
+        },
+        {
+          "evidence": [
+            "oca_nynj_apocrypha"
+          ],
+          "status": "russian_included_greek_not_used_as_reported_by_oca",
+          "universal_canonical_inclusion_asserted": false,
+          "work_id": "2EsdLat"
+        }
+      ],
+      "universally_christian": false,
+      "unresolved": [
+        {
+          "id": "oca_complete_list",
+          "reason": "The cited OCA sources explain additional books; they do not give an unambiguous complete local-canon enumeration. No universal Orthodox total is manufactured."
+        },
+        {
+          "id": "oca_maccabees_qa",
+          "reason": "The central Q&A says Books of Maccabees without individual numbers. The diocesan teaching source supplies individual entries and qualifications."
+        },
+        {
+          "id": "orthodox_local_authorities",
+          "reason": "Greek/Russian differences reported in OCA teaching remain reports; independent local ecclesial authority documents still need to be selected."
+        }
+      ]
+    }
+  ]
+}

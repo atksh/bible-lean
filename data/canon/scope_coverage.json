@@ -1,0 +1,980 @@
+{
+  "checks": {
+    "all_xml_nodes": {
+      "all_node_ids_and_parent_ranges_checked": 2058363,
+      "node_kind_counts": {
+        "comment": 1,
+        "element": 934670,
+        "text": 1123692
+      }
+    },
+    "artifacts": {
+      "attribute_inventory_bytes": 63596152,
+      "compressed_bytes": 79883615,
+      "decompressed_jsonl_bytes": 874748844,
+      "jsonl_artifacts": 316
+    },
+    "canon": {
+      "catalogued_work_identities": 88,
+      "complete_book_enumerations": [
+        "catholic_vatican_ccc120",
+        "reformed_opc_wcf1"
+      ],
+      "pending_traditions": 9,
+      "profiles": 3
+    },
+    "separate_xml_tree_traversal": {
+      "ab_records_independently_compared": 21975,
+      "book_sections_independently_compared": 63,
+      "w_records_independently_compared": 466334,
+      "xml_elements_independently_counted": 934670
+    },
+    "source_bundle": {
+      "alternate_xml_bytes": 30238942,
+      "alternate_xml_sha256": "22a520d094fc64972d2ee41e17d091310667c1e43ea70bd133a21939b1ec131e",
+      "bundled_files": 5
+    }
+  },
+  "coverage": {
+    "canonical_reading_selected": false,
+    "components": [
+      {
+        "ab_units": 7,
+        "canonical_status_inferred": false,
+        "evidence": "The source chapter label is 151; all its ab units are selected, including any source title unit.",
+        "mapping_status": "exact_source_chapter_selector",
+        "section": "b026_ps",
+        "source_chapter_n": "151",
+        "unit_nodes": [
+          992620,
+          992840,
+          992881,
+          992923,
+          993013,
+          993057,
+          993108
+        ],
+        "unit_source_ids": [
+          "V-B26K151V1-26-PS",
+          "V-B26K151V2-26-PS",
+          "V-B26K151V3-26-PS",
+          "V-B26K151V4-26-PS",
+          "V-B26K151V5-26-PS",
+          "V-B26K151V6-26-PS",
+          "V-B26K151V7-26-PS"
+        ],
+        "work_id": "Ps151"
+      },
+      {
+        "ab_units": null,
+        "canonical_status_inferred": false,
+        "evidence": "All Greek Esther source units are retained. Source lettered verse labels are not by themselves a critical edition alignment.",
+        "mapping_status": "addition_bearing_section_exact_unit_partition_pending",
+        "section": "b009_est",
+        "unit_source_ids": null,
+        "work_id": "AddEsth"
+      }
+    ],
+    "meaning_formalized_units": 0,
+    "profiles": [
+      {
+        "absence_implies_noncanonical": false,
+        "compound_section_pending_unit_alignment": [
+          "Ezra",
+          "Neh"
+        ],
+        "presence_implies_complete_work": false,
+        "profile_id": "catholic_vatican_ccc120",
+        "scope_profile_complete": true,
+        "work_labels_not_represented_in_selected_transcription": [
+          "Exod",
+          "Ruth",
+          "1Sam",
+          "2Sam",
+          "1Kgs",
+          "2Kgs",
+          "2Chr",
+          "2Macc",
+          "Bar",
+          "Ezek",
+          "Dan",
+          "Hos",
+          "Amos",
+          "Mic"
+        ],
+        "work_labels_with_a_selected_witness_section": [
+          "Gen",
+          "Lev",
+          "Num",
+          "Deut",
+          "Josh",
+          "Judg",
+          "1Chr",
+          "Tob",
+          "Jdt",
+          "Esth",
+          "1Macc",
+          "Job",
+          "Ps",
+          "Prov",
+          "Eccl",
+          "Song",
+          "Wis",
+          "Sir",
+          "Isa",
+          "Jer",
+          "Lam",
+          "Joel",
+          "Obad",
+          "Jonah",
+          "Nah",
+          "Hab",
+          "Zeph",
+          "Hag",
+          "Zech",
+          "Mal",
+          "Matt",
+          "Mark",
+          "Luke",
+          "John",
+          "Acts",
+          "Rom",
+          "1Cor",
+          "2Cor",
+          "Gal",
+          "Eph",
+          "Phil",
+          "Col",
+          "1Thess",
+          "2Thess",
+          "1Tim",
+          "2Tim",
+          "Titus",
+          "Phlm",
+          "Heb",
+          "Jas",
+          "1Pet",
+          "2Pet",
+          "1John",
+          "2John",
+          "3John",
+          "Jude",
+          "Rev"
+        ]
+      },
+      {
+        "absence_implies_noncanonical": false,
+        "compound_section_pending_unit_alignment": [
+          "Ezra",
+          "Neh"
+        ],
+        "presence_implies_complete_work": false,
+        "profile_id": "reformed_opc_wcf1",
+        "scope_profile_complete": true,
+        "work_labels_not_represented_in_selected_transcription": [
+          "Exod",
+          "Ruth",
+          "1Sam",
+          "2Sam",
+          "1Kgs",
+          "2Kgs",
+          "2Chr",
+          "Ezek",
+          "Dan",
+          "Hos",
+          "Amos",
+          "Mic"
+        ],
+        "work_labels_with_a_selected_witness_section": [
+          "Gen",
+          "Lev",
+          "Num",
+          "Deut",
+          "Josh",
+          "Judg",
+          "1Chr",
+          "Esth",
+          "Job",
+          "Ps",
+          "Prov",
+          "Eccl",
+          "Song",
+          "Isa",
+          "Jer",
+          "Lam",
+          "Joel",
+          "Obad",
+          "Jonah",
+          "Nah",
+          "Hab",
+          "Zeph",
+          "Hag",
+          "Zech",
+          "Mal",
+          "Matt",
+          "Mark",
+          "Luke",
+          "John",
+          "Acts",
+          "Rom",
+          "1Cor",
+          "2Cor",
+          "Gal",
+          "Eph",
+          "Phil",
+          "Col",
+          "1Thess",
+          "2Thess",
+          "1Tim",
+          "2Tim",
+          "Titus",
+          "Phlm",
+          "Heb",
+          "Jas",
+          "1Pet",
+          "2Pet",
+          "1John",
+          "2John",
+          "3John",
+          "Jude",
+          "Rev"
+        ]
+      },
+      {
+        "absence_implies_noncanonical": false,
+        "compound_section_pending_unit_alignment": [],
+        "presence_implies_complete_work": false,
+        "profile_id": "orthodox_oca_named_longer_scope",
+        "scope_profile_complete": false,
+        "work_labels_not_represented_in_selected_transcription": [
+          "1EsdGr",
+          "Bar",
+          "PrMan",
+          "2Macc",
+          "3Macc"
+        ],
+        "work_labels_with_a_selected_witness_section": [
+          "Tob",
+          "Jdt",
+          "Wis",
+          "Sir",
+          "1Macc"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "ab_units": 1,
+        "complete_original_work_asserted": false,
+        "mapping_status": "unidentified_fragments_unassigned",
+        "section": "b000_frag",
+        "w_elements": 889,
+        "work_ids": []
+      },
+      {
+        "ab_units": 73,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b001_gen",
+        "w_elements": 1388,
+        "work_ids": [
+          "Gen"
+        ]
+      },
+      {
+        "ab_units": 55,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b002_lev",
+        "w_elements": 1222,
+        "work_ids": [
+          "Lev"
+        ]
+      },
+      {
+        "ab_units": 216,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b003_num",
+        "w_elements": 5178,
+        "work_ids": [
+          "Num"
+        ]
+      },
+      {
+        "ab_units": 87,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b004_deut",
+        "w_elements": 2550,
+        "work_ids": [
+          "Deut"
+        ]
+      },
+      {
+        "ab_units": 55,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b005_josh",
+        "w_elements": 860,
+        "work_ids": [
+          "Josh"
+        ]
+      },
+      {
+        "ab_units": 228,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b006_judg",
+        "w_elements": 5893,
+        "work_ids": [
+          "Judg"
+        ]
+      },
+      {
+        "ab_units": 18,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping_separate_fragment_section",
+        "section": "b070_1chr",
+        "w_elements": 335,
+        "work_ids": [
+          "1Chr"
+        ]
+      },
+      {
+        "ab_units": 283,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b007_1chr",
+        "w_elements": 5513,
+        "work_ids": [
+          "1Chr"
+        ]
+      },
+      {
+        "ab_units": 456,
+        "complete_original_work_asserted": false,
+        "mapping_status": "compound_work_mapping_unit_alignment_pending",
+        "section": "b008_2esd",
+        "w_elements": 11336,
+        "work_ids": [
+          "EzraNehGr"
+        ]
+      },
+      {
+        "ab_units": 254,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b009_est",
+        "w_elements": 7768,
+        "work_ids": [
+          "Esth"
+        ]
+      },
+      {
+        "ab_units": 235,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b010_tob",
+        "w_elements": 7613,
+        "work_ids": [
+          "Tob"
+        ]
+      },
+      {
+        "ab_units": 328,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b011_jdt",
+        "w_elements": 9123,
+        "work_ids": [
+          "Jdt"
+        ]
+      },
+      {
+        "ab_units": 925,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b012_1macc",
+        "w_elements": 19815,
+        "work_ids": [
+          "1Macc"
+        ]
+      },
+      {
+        "ab_units": 480,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b013_4macc",
+        "w_elements": 9188,
+        "work_ids": [
+          "4Macc"
+        ]
+      },
+      {
+        "ab_units": 1289,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b014_isa",
+        "w_elements": 38613,
+        "work_ids": [
+          "Isa"
+        ]
+      },
+      {
+        "ab_units": 1297,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b015_jer",
+        "w_elements": 38389,
+        "work_ids": [
+          "Jer"
+        ]
+      },
+      {
+        "ab_units": 43,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b016_lam",
+        "w_elements": 1657,
+        "work_ids": [
+          "Lam"
+        ]
+      },
+      {
+        "ab_units": 74,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b017_joel",
+        "w_elements": 2239,
+        "work_ids": [
+          "Joel"
+        ]
+      },
+      {
+        "ab_units": 22,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b018_obad",
+        "w_elements": 664,
+        "work_ids": [
+          "Obad"
+        ]
+      },
+      {
+        "ab_units": 49,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b019_jonah",
+        "w_elements": 1528,
+        "work_ids": [
+          "Jonah"
+        ]
+      },
+      {
+        "ab_units": 48,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b020_nah",
+        "w_elements": 1375,
+        "work_ids": [
+          "Nah"
+        ]
+      },
+      {
+        "ab_units": 57,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b021_hab",
+        "w_elements": 1575,
+        "work_ids": [
+          "Hab"
+        ]
+      },
+      {
+        "ab_units": 54,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b022_zeph",
+        "w_elements": 1752,
+        "work_ids": [
+          "Zeph"
+        ]
+      },
+      {
+        "ab_units": 39,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b023_hag",
+        "w_elements": 1263,
+        "work_ids": [
+          "Hag"
+        ]
+      },
+      {
+        "ab_units": 212,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b024_zech",
+        "w_elements": 7073,
+        "work_ids": [
+          "Zech"
+        ]
+      },
+      {
+        "ab_units": 56,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b025_mal",
+        "w_elements": 1946,
+        "work_ids": [
+          "Mal"
+        ]
+      },
+      {
+        "ab_units": 2532,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b026_ps",
+        "w_elements": 37575,
+        "work_ids": [
+          "Ps"
+        ]
+      },
+      {
+        "ab_units": 893,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b027_prov",
+        "w_elements": 13724,
+        "work_ids": [
+          "Prov"
+        ]
+      },
+      {
+        "ab_units": 222,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b028_eccl",
+        "w_elements": 5549,
+        "work_ids": [
+          "Eccl"
+        ]
+      },
+      {
+        "ab_units": 118,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b029_cant",
+        "w_elements": 2729,
+        "work_ids": [
+          "Song"
+        ]
+      },
+      {
+        "ab_units": 435,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b030_wis",
+        "w_elements": 9010,
+        "work_ids": [
+          "Wis"
+        ]
+      },
+      {
+        "ab_units": 1404,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b031_sir",
+        "w_elements": 25949,
+        "work_ids": [
+          "Sir"
+        ]
+      },
+      {
+        "ab_units": 1069,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b032_job",
+        "w_elements": 15591,
+        "work_ids": [
+          "Job"
+        ]
+      },
+      {
+        "ab_units": 1069,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b033_matt",
+        "w_elements": 20294,
+        "work_ids": [
+          "Matt"
+        ]
+      },
+      {
+        "ab_units": 662,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b034_mark",
+        "w_elements": 12273,
+        "work_ids": [
+          "Mark"
+        ]
+      },
+      {
+        "ab_units": 1151,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b035_luke",
+        "w_elements": 21375,
+        "work_ids": [
+          "Luke"
+        ]
+      },
+      {
+        "ab_units": 867,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b036_john",
+        "w_elements": 19481,
+        "work_ids": [
+          "John"
+        ]
+      },
+      {
+        "ab_units": 432,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b037_rom",
+        "w_elements": 8205,
+        "work_ids": [
+          "Rom"
+        ]
+      },
+      {
+        "ab_units": 437,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b038_1cor",
+        "w_elements": 7280,
+        "work_ids": [
+          "1Cor"
+        ]
+      },
+      {
+        "ab_units": 256,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b039_2cor",
+        "w_elements": 4739,
+        "work_ids": [
+          "2Cor"
+        ]
+      },
+      {
+        "ab_units": 149,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b040_gal",
+        "w_elements": 2317,
+        "work_ids": [
+          "Gal"
+        ]
+      },
+      {
+        "ab_units": 155,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b041_eph",
+        "w_elements": 2588,
+        "work_ids": [
+          "Eph"
+        ]
+      },
+      {
+        "ab_units": 104,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b042_phil",
+        "w_elements": 1735,
+        "work_ids": [
+          "Phil"
+        ]
+      },
+      {
+        "ab_units": 95,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b043_col",
+        "w_elements": 1725,
+        "work_ids": [
+          "Col"
+        ]
+      },
+      {
+        "ab_units": 89,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b044_1thess",
+        "w_elements": 1591,
+        "work_ids": [
+          "1Thess"
+        ]
+      },
+      {
+        "ab_units": 47,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b045_2thess",
+        "w_elements": 876,
+        "work_ids": [
+          "2Thess"
+        ]
+      },
+      {
+        "ab_units": 303,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b046_heb",
+        "w_elements": 5251,
+        "work_ids": [
+          "Heb"
+        ]
+      },
+      {
+        "ab_units": 113,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b047_1tim",
+        "w_elements": 1697,
+        "work_ids": [
+          "1Tim"
+        ]
+      },
+      {
+        "ab_units": 83,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b048_2tim",
+        "w_elements": 1319,
+        "work_ids": [
+          "2Tim"
+        ]
+      },
+      {
+        "ab_units": 46,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b049_titus",
+        "w_elements": 715,
+        "work_ids": [
+          "Titus"
+        ]
+      },
+      {
+        "ab_units": 25,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b050_phlm",
+        "w_elements": 387,
+        "work_ids": [
+          "Phlm"
+        ]
+      },
+      {
+        "ab_units": 1002,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b051_acts",
+        "w_elements": 19693,
+        "work_ids": [
+          "Acts"
+        ]
+      },
+      {
+        "ab_units": 108,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b052_jas",
+        "w_elements": 1849,
+        "work_ids": [
+          "Jas"
+        ]
+      },
+      {
+        "ab_units": 105,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b053_1pet",
+        "w_elements": 1853,
+        "work_ids": [
+          "1Pet"
+        ]
+      },
+      {
+        "ab_units": 61,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b054_2pet",
+        "w_elements": 1167,
+        "work_ids": [
+          "2Pet"
+        ]
+      },
+      {
+        "ab_units": 106,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b055_1john",
+        "w_elements": 2218,
+        "work_ids": [
+          "1John"
+        ]
+      },
+      {
+        "ab_units": 14,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b056_2john",
+        "w_elements": 267,
+        "work_ids": [
+          "2John"
+        ]
+      },
+      {
+        "ab_units": 16,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b057_3john",
+        "w_elements": 227,
+        "work_ids": [
+          "3John"
+        ]
+      },
+      {
+        "ab_units": 26,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b058_jude",
+        "w_elements": 510,
+        "work_ids": [
+          "Jude"
+        ]
+      },
+      {
+        "ab_units": 405,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b059_rev",
+        "w_elements": 10501,
+        "work_ids": [
+          "Rev"
+        ]
+      },
+      {
+        "ab_units": 194,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b060_barn",
+        "w_elements": 7164,
+        "work_ids": [
+          "Barn"
+        ]
+      },
+      {
+        "ab_units": 248,
+        "complete_original_work_asserted": false,
+        "mapping_status": "source_book_label_mapping",
+        "section": "b061_herm",
+        "w_elements": 10165,
+        "work_ids": [
+          "Herm"
+        ]
+      }
+    ],
+    "universal_christian_scope_complete": false
+  },
+  "format_version": 1,
+  "limitations": [
+    "ElementTree is a separate tree traversal; both Python XML interfaces may use Expat.",
+    "These checks do not prove a transcription's fidelity to manuscript images.",
+    "Source XML ab/w units are not automatically canonical verses or lexical words.",
+    "No original-language semantic interpretation is asserted by this report.",
+    "Source record checks are separate from Lean fragment certificates and fresh replay."
+  ],
+  "negative_controls": [
+    {
+      "expected_rejection": "duplicate work identity",
+      "name": "duplicate_work_identity",
+      "rejected": true
+    },
+    {
+      "expected_rejection": "partial canon has a manufactured total",
+      "name": "manufactured_partial_canon_total",
+      "rejected": true
+    },
+    {
+      "expected_rejection": "unmapped or nonexistent witness section",
+      "name": "dropped_witness_section",
+      "rejected": true
+    },
+    {
+      "expected_rejection": "source SHA256 mismatch",
+      "name": "changed_source_byte",
+      "rejected": true
+    },
+    {
+      "expected_rejection": "duplicate JSON key",
+      "name": "duplicate_json_key",
+      "rejected": true
+    }
+  ],
+  "record_layer": "executable_data_verification_not_kernel_proof",
+  "source_anomalies_preserved": {
+    "duplicate_xml_ids": [
+      {
+        "first_node": 1800947,
+        "other_node": 1800971,
+        "source_id": "S-86-6r-2-24"
+      },
+      {
+        "first_node": 1800969,
+        "other_node": 1800974,
+        "source_id": "E-86-6r-2-25"
+      }
+    ],
+    "unresolved_margin_pointers": [
+      {
+        "attributes": [
+          [
+            "type",
+            "appmargin"
+          ],
+          [
+            "n",
+            "AM-AM-B15K40V4-15-JER-1"
+          ]
+        ],
+        "book": "b015_jer",
+        "node": 709873
+      },
+      {
+        "attributes": [
+          [
+            "type",
+            "appmargin"
+          ],
+          [
+            "n",
+            "AM-B32K17V6-32-JOB-1"
+          ]
+        ],
+        "book": "b032_job",
+        "node": 1238147
+      }
+    ]
+  },
+  "source_sha256": "4452ffa4b397f4d97fe2ae871c4322779ea47ebc309d2b26617af765b5e9f9d7",
+  "status": "PASS",
+  "witness_id": "codex_sinaiticus_v105_20230114"
+}

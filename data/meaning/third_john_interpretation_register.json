@@ -1,0 +1,250 @@
+{
+  "format_version": 1,
+  "bundle": "ThirdJohn",
+  "scope": "Selected profiles and retained unimplemented alternatives. Prose alternatives are not counted as formalized.",
+  "integration_status": "The isolated obliged-aware draft is outside the frozen 317-reading acceptance. Integration is an engineering gate, not an omitted Greek semantic component.",
+  "independent_human_reviewed": 0,
+  "strict_completion": false,
+  "records": [
+    {
+      "ref": "3John.1.1",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "58792e6c98a0d24ab16a007a7c213bd1249f0455cfa754d43001191116fdc05b",
+      "alternative_readings": [
+        {
+          "description": "Retain as an alternative the reading that narrows ἐν ἀληθείᾳ to an emphatic adverb meaning merely 'truly'.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.2",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "f1a70f00a8d0b6c971546f437a1ab3f0d344dd30dca9b66807737d57faa714a4",
+      "alternative_readings": [
+        {
+          "description": "The priority reading of περὶ πάντων as 'above all else' is not selected.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "The source does not explicitly identify a divine recipient of the prayer, so no new addressee is supplied.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.3",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "c9e22e3e9159887e9e231443f59d6835c6cb9af098d65c3cf5aa06ea9006b0cf",
+      "alternative_readings": [
+        {
+          "description": "Identifying the brothers with the same traveling group as verses 5–7 is an explicit anaphoric choice; Demetrius is not identified as a member of that group.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.4",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "a836b0ad2ac68190a786fffe05cb38f603b03108ed48e37c68ada22f99dbf317",
+      "alternative_readings": [
+        {
+          "description": "A one-off comparison deictically referring to the specific joy in verse 3, or a time-restricted maximum comparison without a habitual reading, remains an alternative.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.5",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "51d3ba8168b6bf459c39e633c743d25f6e68d948fe55a95cfc9878f4998bafd2",
+      "alternative_readings": [
+        {
+          "description": "Extending the free relative clause to every future opportunity for assistance remains an alternative to restricting it to the present service situation.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.6",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "7b0a46a7a9eb36d2f82c3ca4c471920ff8e07aa9c084e845afa70fa9c5baf34c",
+      "alternative_readings": [
+        {
+          "description": "An assertion of conditional future evaluation rather than a request in the latter part is an alternative reading.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "This congregation is asserted to be neither identical to nor distinct from the congregation in verse 9.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.7",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "7f64c35998084e2fc4979ab696c514f72d9ce0108b3a8e72e9631ff64743b6b0",
+      "alternative_readings": [
+        {
+          "description": "Editors discuss Jesus, God, and a communal cause or name as referents of the Name. Here it remains an unspecified sacred designation.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "The stronger reading extending μηδέν to all objects rather than restricting it to supporting resources is not adopted.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.8",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "6a6a003c8564845fe8503ba5f009c14f76ef5928b1ee86f3d79225f9439cb781",
+      "alternative_readings": [
+        {
+          "description": "A collective reading making the whole group the bearer of the obligation remains an alternative.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "Distinguish this selected scope from readings of ἵνα as an explanatory result rather than a purpose, or with the purpose attaching outside the entire obligation content.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.9",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "36e96c9c5f6d5fe1b70855053f683f7e3e1300dab516d5b170e8dce4f1d2940a",
+      "alternative_readings": [
+        {
+          "description": "Reading ἐπιδέχεται as refusal of lodging itself rather than refusal to recognize authority or standing remains an alternative.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "Do not add Gaius's membership in the church or Diotrephes' official position; neither is specified in the text.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.10",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "b449babf9709ea9b9d42301acd4b3cd0f5d7665b6419ec5b066a0513f1e88b02",
+      "alternative_readings": [
+        {
+          "description": "Retain as an alternative the reading that restricts those excluded to people who actually received the brothers rather than everyone wishing to receive them.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "The source does not present the full content of the false accusations; do not invent it.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.11",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "2cd39c5c2074d5313319f5489a80577f279b7ddffcac3e3d6a64fa15b1e7edc5",
+      "alternative_readings": [
+        {
+          "description": "Readings strengthening the generic statement into exceptionless universality, or interpreting seeing as bodily visual experience, remain alternatives.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "The formal system alone does not uniquely determine the concrete occasions to which the command applies or the complete semantics of natural-language genericity.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.12",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "d3f636601920ea5803dcdd83f5a5980820cf282733f0fdda5bb9a13e032651dc",
+      "alternative_readings": [
+        {
+          "description": "Alternative analyses of the testimony of truth as evidence from a concrete way of life, a divine witness, or personified truth as a speaker have not been developed.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "Retain the recommendation of Demetrius without inventing a report enumerating unspecified good deeds.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.13",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "17374990218b2404e5f3cf53acca465e485c7c59ee13a5ce5e54c35c7a16a45e",
+      "alternative_readings": [
+        {
+          "description": "A reading in which the writing concerns a contextual subset of the additional matters rather than all of them remains an alternative.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.14",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "393f19f481da85d3f65c70723475f688a668b815d3b5c64bbc5509299368ae8c",
+      "alternative_readings": [
+        {
+          "description": "A scope reading that existentially quantifies the meeting time de dicto and also places the latter part under the same hope remains an alternative.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        },
+        {
+          "description": "No numerical duration is supplied for soon.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    },
+    {
+      "ref": "3John.1.15",
+      "selected_profile_author_full": true,
+      "selected_ast_sha256": "f9e375557cab046485f31df4583c52c897726a274ad22e89e1fc536172b69205",
+      "alternative_readings": [
+        {
+          "description": "No additional extension condition identifies the friends with the entire community or only a particular set of supporters.",
+          "typed_ast_implemented": false,
+          "human_adjudicated": false
+        }
+      ],
+      "unresolved": []
+    }
+  ]
+}

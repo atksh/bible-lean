@@ -1,0 +1,31 @@
+name: Reading, source, or proof contribution
+description: Propose a source-bound reading, countermodel, review, or correction for this work in progress.
+title: '[Meaning] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project is unfinished research. Label proposed readings, unresolved alternatives, and checks that have not run.
+        Write the explanation in English; preserve cited Hebrew or Greek and required upstream attribution.
+        Remove personal contact details, device names, and home paths from submitted evidence.
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and precise location
+      description: Fixed edition, verse or witness unit, source words, upstream URL and rights.
+    validations:
+      required: true
+  - type: textarea
+    id: reading
+    attributes:
+      label: Reading, conditions, and alternatives
+      description: What is asserted, who asserts it, under which temporal, identity, and scope choices?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Observable acceptance criteria
+      description: Source linkage, AST, model/theorem and expected validation; mark unknowns.
+    validations:
+      required: true

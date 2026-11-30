@@ -1,0 +1,51 @@
+import BibleLean.Linguistics.SyntaxTextSupport
+
+namespace BibleLean.Linguistics.SyntaxText.H_Dan
+
+set_option maxRecDepth 16384
+
+def txt007680 : String := "תַּלְתָּ֖א"
+def txt007681 : String := "תַּעֲלֶ֜נָה"
+def txt007682 : String := "תַּפֵּ֥ל"
+def txt007683 : String := "תַּקִּיף"
+def txt007684 : String := "תַּרְשִׁישׁ"
+def txt007685 : String := "תַדְּקִנַּֽ"
+def txt007686 : String := "תַחֲנוּנִ֑ים"
+def txt007687 : String := "תַלְתִּ֥י"
+def txt007688 : String := "תַלְתָּ֥א"
+def txt007689 : String := "תַעְצֹ֞ר"
+def txt007690 : String := "תַעֲמֹ֖ד"
+def txt007691 : String := "תַעֲמֹ֥ד"
+def txt007692 : String := "תַקִּיפִ֑ין"
+def txt007693 : String := "תַקִּיפָ֔ה"
+def txt007694 : String := "תַקִּיפָ֖ה"
+def txt007695 : String := "תַקִּיפָ֜א"
+def txt007696 : String := "תַקָּפָ֖ה"
+def txt007697 : String := "תַרְשִׁ֗ישׁ"
+def txt007698 : String := "תַרְתֵּֽין"
+def txt007699 : String := "תַשְׁלֵ֤ךְ"
+def txt007700 : String := "תַשְׂכֵּ֜ל"
+def txt007701 : String := "תָּבוֹא֙"
+def txt007702 : String := "תָּמִ֔יד"
+def txt007703 : String := "תָּמִ֖יד"
+def txt007704 : String := "תָּמִיד"
+def txt007705 : String := "תָּמִיד֙"
+def txt007706 : String := "תָּמַם"
+def txt007707 : String := "תָּשׁוּב֙"
+def txt007708 : String := "תָנ֛וּחַ"
+def txt007709 : String := "תָסֵיף֙"
+def txt007710 : String := "תָקְפָּ֥"
+def txt007711 : String := "תֹ֧קֶף"
+def txt007712 : String := "תֹּקֶף"
+def txt007713 : String := "תּ֣וֹרָתֶ֔"
+def txt007714 : String := "תּוֹר"
+def txt007715 : String := "תּוֹרָה"
+def txt007716 : String := "תּוּב"
+def txt007717 : String := "תֽוֹרֹתָי"
+def txt007718 : String := "תוֹרִ֣ין"
+def txt007719 : String := "תוֹרִין֙"
+def txt007720 : String := "תוֹרַ֣ת"
+def txt007721 : String := "תוֹרַת֙"
+def values030 : Vector String 42 := ⟨#[txt007680,txt007681,txt007682,txt007683,txt007684,txt007685,txt007686,txt007687,txt007688,txt007689,txt007690,txt007691,txt007692,txt007693,txt007694,txt007695,txt007696,txt007697,txt007698,txt007699,txt007700,txt007701,txt007702,txt007703,txt007704,txt007705,txt007706,txt007707,txt007708,txt007709,txt007710,txt007711,txt007712,txt007713,txt007714,txt007715,txt007716,txt007717,txt007718,txt007719,txt007720,txt007721], by decide⟩
+
+end BibleLean.Linguistics.SyntaxText.H_Dan

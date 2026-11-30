@@ -1,0 +1,51 @@
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk000
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk001
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk002
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk003
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk004
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk005
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk006
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk007
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk008
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk009
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk010
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk011
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk012
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk013
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk014
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk015
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk016
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk017
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk018
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk019
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk020
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk021
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk022
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk023
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk024
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk025
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk026
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk027
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk028
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk029
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk030
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk031
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk032
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk033
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk034
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk035
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk036
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk037
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk038
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk039
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk040
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk041
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk042
+import BibleLean.Linguistics.SyntaxText.H_Lev.Chunk043
+import BibleLean.FiniteTable
+
+namespace BibleLean.Linguistics.SyntaxText.H_Lev
+set_option maxRecDepth 16384
+def textValues : Vector String 11173 := (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector (BibleLean.FiniteTable.appendVector values000 values001) values002) values003) values004) values005) values006) values007) values008) values009) values010) values011) values012) values013) values014) values015) values016) values017) values018) values019) values020) values021) values022) values023) values024) values025) values026) values027) values028) values029) values030) values031) values032) values033) values034) values035) values036) values037) values038) values039) values040) values041) values042) values043)
+def getText (id : Fin 11173) : String := textValues.get id
+end BibleLean.Linguistics.SyntaxText.H_Lev

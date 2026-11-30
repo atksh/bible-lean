@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-11-29",
+  "format_version": 1,
+  "independence_policy": "Vatican, OPC and OCA are three independent ecclesial authorities for their own stated scopes. The two OCA pages are not independent authorities. Individual source features have a single authoritative owner.",
+  "retrieval_limitations": [
+    {
+      "action": "Use the currently accessible OCA diocesan educational copy, with its separate authority scope.",
+      "source": "https://orthinc.oca.org/article/The%2BOld%2BTestament%2BApocrypha",
+      "status": "redirected_to_institutional_chaplaincy_page"
+    }
+  ],
+  "sources": [
+    {
+      "authority": "Holy See",
+      "authority_scope": "Roman Catholic canon, not all Christian canons",
+      "evidence_kind": "official_doctrinal_book_enumeration",
+      "locator": "Catechism 120",
+      "short_evidence": "46 books for the Old Testament; 27 for the New.",
+      "source_id": "vatican_ccc120",
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html"
+    },
+    {
+      "authority": "Orthodox Presbyterian Church",
+      "authority_scope": "The OPC-adopted Westminster Confession, not every Protestant church",
+      "evidence_kind": "official_confessional_book_enumeration",
+      "locator": "Westminster Confession I.2, I.3, I.8",
+      "short_evidence": "The listed Old and New Testament books; Apocrypha excluded from the canon.",
+      "source_id": "opc_wcf1",
+      "url": "https://opc.org/wcf.html#Chapter_01"
+    },
+    {
+      "authority": "Orthodox Church in America",
+      "authority_scope": "OCA public teaching; does not enumerate every Orthodox local church or all Maccabean book numbers",
+      "evidence_kind": "official_scope_explanation_not_complete_book_enumeration",
+      "locator": "Answer, paragraphs 1–3",
+      "short_evidence": "Tobit, Judith, additions to Esther and Daniel, Maccabees, Wisdom, Sirach, Baruch, Prayer of Manasseh.",
+      "source_id": "oca_qa_canon",
+      "url": "https://www.oca.org/questions/scripture/canon-of-scripture"
+    },
+    {
+      "authority": "Diocese of New York and New Jersey, Orthodox Church in America",
+      "authority_scope": "An educational presentation citing These Truths We Hold; not a universal Orthodox synodal decree",
+      "evidence_kind": "official_diocesan_educational_excerpt",
+      "locator": "Greek Additions list; Esdras and Fourth Maccabees notes",
+      "short_evidence": "Greek and Russian uses of Esdras and Fourth Maccabees are distinguished.",
+      "source_id": "oca_nynj_apocrypha",
+      "url": "https://nynjoca.org/article/the-old-testament-apocrypha"
+    }
+  ]
+}

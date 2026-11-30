@@ -1,0 +1,1765 @@
+{
+  "format_version": 1,
+  "id": "PsalmOne",
+  "title": "Ps 1: explicit original-Hebrew reading",
+  "authorship": "AI-authored compositional interpretation inspected against every pinned source verse; no independent human philological review.",
+  "source_lock": {
+    "path": "sources/morphhb/wlc/Ps.xml",
+    "sha256": "f8ca52eb40aff5bbcc69f5d9a4e6a668d93a5756d616e233986fa6602abec334"
+  },
+  "conditions": [
+    {
+      "id": "P_source",
+      "description": "Use the exact OSHB/WLC main words of Psalm 1; no Greek, modern translation, or punctuation replacement is used as original text."
+    },
+    {
+      "id": "P_portrait",
+      "description": "Read the singular man of verses1-3 as a designated exemplary discourse person. This does not quantify over all historical righteous persons."
+    },
+    {
+      "id": "P_simile",
+      "description": "Represent tree and chaff imagery with intensional compares(holder, profile). The profile's witnesses are not asserted to exist or to be identical with the compared person."
+    },
+    {
+      "id": "P_generic",
+      "description": "Plural wicked/sinners are assigned the existing nonvacuous normal-instance generic reading; this is an explicit alternative to unrestricted universal quantification."
+    },
+    {
+      "id": "P_way",
+      "description": "Way denotes a course of life, judgment standing denotes successful standing, and knowing a way is a lexical attention/recognition relation. These lexical choices are not unique-meaning theorems."
+    }
+  ],
+  "constants": [
+    {
+      "id": "exemplary_person",
+      "sort": "entity",
+      "description": "The singular exemplary person of the poem.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "YHWH",
+      "sort": "entity",
+      "description": "YHWH as named in Psalm1.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "wicked_group",
+      "sort": "entity",
+      "description": "Discourse group of the wicked.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "sinners_group",
+      "sort": "entity",
+      "description": "Discourse group of sinners.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "scoffers_group",
+      "sort": "entity",
+      "description": "Discourse group of scoffers.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "righteous_group",
+      "sort": "entity",
+      "description": "Discourse group of the righteous.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "torah",
+      "sort": "entity",
+      "description": "The instruction/torah of YHWH.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "daytime",
+      "sort": "entity",
+      "description": "Daytime as a recurring period.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "nighttime",
+      "sort": "entity",
+      "description": "Night as a recurring period.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "meditation_activity",
+      "sort": "event",
+      "description": "The habitual meditation activity in the portrait.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "righteous_congregation",
+      "sort": "entity",
+      "description": "The congregation of the righteous.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "righteous_way",
+      "sort": "entity",
+      "description": "The life-course of the righteous.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    },
+    {
+      "id": "wicked_way",
+      "sort": "entity",
+      "description": "The life-course of the wicked.",
+      "identity_policy": "Discourse designation; neither unique names nor actual-world existence is inferred."
+    }
+  ],
+  "predicates": [
+    {
+      "id": "blessed",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "person"
+      ],
+      "description": "Person has the blessed/flourishing status expressed by ashrei in the selected portrayal.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "member",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "group"
+      ],
+      "description": "Person belongs to the designated discourse group; explicit clauses connect named groups to classifications.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "scoffer",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "person"
+      ],
+      "description": "Person is a scoffer under the selected lexical classification.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "walks_counsel",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "group"
+      ],
+      "description": "Person follows the counsel of the designated group; selected idiomatic rather than physical walking reading.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "stands_way",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "group"
+      ],
+      "description": "Person stands/participates in the designated group's way in the selected idiomatic reading.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "sits_company",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "group"
+      ],
+      "description": "Person sits/associates in the company of the designated group.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "delights_in",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "object"
+      ],
+      "description": "Person delights in the object.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "instruction_of",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "instruction",
+        "author"
+      ],
+      "description": "Instruction is designated as belonging to the author/deity.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "meditates",
+      "args": [
+        "event",
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "event",
+        "person",
+        "text"
+      ],
+      "description": "Person meditates/murmurs on the text in the event.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "habitual_period",
+      "args": [
+        "event",
+        "entity"
+      ],
+      "argument_roles": [
+        "activity",
+        "period"
+      ],
+      "description": "Activity characteristically occurs during the designated time-of-day category.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "tree",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "object"
+      ],
+      "description": "Object is a tree in the comparison profile.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "planted_beside",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "tree",
+        "watercourse"
+      ],
+      "description": "Tree is planted beside the watercourse.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "water_streams",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "watercourse"
+      ],
+      "description": "The watercourse consists of channels/streams of water in the profile.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "fruit_of",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "fruit",
+        "tree"
+      ],
+      "description": "Fruit belongs to tree.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "yields_in_season",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "tree",
+        "fruit"
+      ],
+      "description": "Tree yields the fruit in its appropriate season.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "leaf_of",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "leaf",
+        "tree"
+      ],
+      "description": "Leaf belongs to tree.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "withers",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "leaf"
+      ],
+      "description": "Leaf withers at the evaluation situation.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "does",
+      "args": [
+        "event",
+        "entity"
+      ],
+      "argument_roles": [
+        "activity",
+        "person"
+      ],
+      "description": "Person undertakes the activity within the selected portrait's context.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "prospers",
+      "args": [
+        "event"
+      ],
+      "argument_roles": [
+        "activity"
+      ],
+      "description": "The undertaken activity succeeds/prospers.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "wicked",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "person"
+      ],
+      "description": "Person is wicked under the selected moral classification.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "sinner",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "person"
+      ],
+      "description": "Person is a sinner under the selected moral classification.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "chaff",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "object"
+      ],
+      "description": "Object is chaff in the comparison profile.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "wind",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "agent"
+      ],
+      "description": "Agent is wind in the comparison profile.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "drives_away",
+      "args": [
+        "event",
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "event",
+        "agent",
+        "patient"
+      ],
+      "description": "Agent drives patient away in the event.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "stands_judgment",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "person"
+      ],
+      "description": "Person stands successfully in judgment; physical standing is not imposed.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "stands_congregation",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "person",
+        "assembly"
+      ],
+      "description": "Person stands in the designated assembly.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "righteous_assembly",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "assembly"
+      ],
+      "description": "The designated assembly is the congregation of the righteous.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "way_of",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "course",
+        "group"
+      ],
+      "description": "The course of life characterizes the group.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "knows_way",
+      "args": [
+        "entity",
+        "entity"
+      ],
+      "argument_roles": [
+        "knower",
+        "course"
+      ],
+      "description": "Knower attends to/recognizes the course; this nominal object is not a propositional knowledge complement.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    },
+    {
+      "id": "perishes",
+      "args": [
+        "entity"
+      ],
+      "argument_roles": [
+        "course"
+      ],
+      "description": "The course of life perishes/comes to ruin in the selected metaphorical reading.",
+      "primitive_kind": "lexical_relation",
+      "time_dependence": "Evaluated at the surrounding site; no hidden timeless truth.",
+      "interpretation": "A declared primitive in the selected reading; no axiom asserts it or identifies its extensions."
+    }
+  ],
+  "verses": [
+    {
+      "ref": "Ps.1.1",
+      "source_words": [
+        "אַ֥שְֽׁרֵי",
+        "הָ/אִ֗ישׁ",
+        "אֲשֶׁ֤ר",
+        "לֹ֥א",
+        "הָלַךְ֮",
+        "בַּ/עֲצַ֪ת",
+        "רְשָׁ֫עִ֥ים",
+        "וּ/בְ/דֶ֣רֶךְ",
+        "חַ֭טָּאִים",
+        "לֹ֥א",
+        "עָמָ֑ד",
+        "וּ/בְ/מוֹשַׁ֥ב",
+        "לֵ֝צִ֗ים",
+        "לֹ֣א",
+        "יָשָֽׁב"
+      ],
+      "source_original_sha256": "954d323ac15299223e33dd90ce74656802c637d0d7de35476b377f7963e5e744",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_1_1",
+          "spans": [
+            [
+              1,
+              7
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "forall",
+                "sort": "entity",
+                "body": {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "wicked_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "wicked",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "wicked",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "wicked_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "op": "atom",
+                "predicate": "blessed",
+                "args": [
+                  {
+                    "const": "exemplary_person",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "not",
+                "body": {
+                  "op": "atom",
+                  "predicate": "walks_counsel",
+                  "args": [
+                    {
+                      "const": "exemplary_person",
+                      "sort": "entity"
+                    },
+                    {
+                      "const": "wicked_group",
+                      "sort": "entity"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "note": "The named wicked group and wicked classification are explicitly coextensive in this reading; blessing and nonparticipation remain separate claims."
+        },
+        {
+          "id": "PsalmOne_1_1_2",
+          "spans": [
+            [
+              8,
+              11
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "forall",
+                "sort": "entity",
+                "body": {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "sinners_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "sinner",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "sinner",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "sinners_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "op": "not",
+                "body": {
+                  "op": "atom",
+                  "predicate": "stands_way",
+                  "args": [
+                    {
+                      "const": "exemplary_person",
+                      "sort": "entity"
+                    },
+                    {
+                      "const": "sinners_group",
+                      "sort": "entity"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "note": "The sinners group is tied to the sinner classification before the negative participation claim."
+        },
+        {
+          "id": "PsalmOne_1_1_3",
+          "spans": [
+            [
+              12,
+              15
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "forall",
+                "sort": "entity",
+                "body": {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "scoffers_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "scoffer",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "op": "imp",
+                      "antecedent": {
+                        "op": "atom",
+                        "predicate": "scoffer",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      "consequent": {
+                        "op": "atom",
+                        "predicate": "member",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "const": "scoffers_group",
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "op": "not",
+                "body": {
+                  "op": "atom",
+                  "predicate": "sits_company",
+                  "args": [
+                    {
+                      "const": "exemplary_person",
+                      "sort": "entity"
+                    },
+                    {
+                      "const": "scoffers_group",
+                      "sort": "entity"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "note": "The scoffers group is tied to its lexical classification before the negative association claim."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": true,
+      "unresolved": [],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    },
+    {
+      "ref": "Ps.1.2",
+      "source_words": [
+        "כִּ֤י",
+        "אִ֥ם",
+        "בְּ/תוֹרַ֥ת",
+        "יְהוָ֗ה",
+        "חֶ֫פְצ֥/וֹ",
+        "וּֽ/בְ/תוֹרָת֥/וֹ",
+        "יֶהְגֶּ֗ה",
+        "יוֹמָ֥ם",
+        "וָ/לָֽיְלָה"
+      ],
+      "source_original_sha256": "45b8ca1fb0a2da51a7fb3bbc569ef9ddff3f033802eeb0d0c92e715f50e70685",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_2_1",
+          "spans": [
+            [
+              1,
+              5
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "predicate": "instruction_of",
+                "args": [
+                  {
+                    "const": "torah",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "YHWH",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "atom",
+                "predicate": "delights_in",
+                "args": [
+                  {
+                    "const": "exemplary_person",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "torah",
+                    "sort": "entity"
+                  }
+                ]
+              }
+            ]
+          },
+          "note": "The contrastive delight is in YHWH's instruction."
+        },
+        {
+          "id": "PsalmOne_1_2_2",
+          "spans": [
+            [
+              6,
+              9
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "predicate": "meditates",
+                "args": [
+                  {
+                    "const": "meditation_activity",
+                    "sort": "event"
+                  },
+                  {
+                    "const": "exemplary_person",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "torah",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "atom",
+                "predicate": "habitual_period",
+                "args": [
+                  {
+                    "const": "meditation_activity",
+                    "sort": "event"
+                  },
+                  {
+                    "const": "daytime",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "atom",
+                "predicate": "habitual_period",
+                "args": [
+                  {
+                    "const": "meditation_activity",
+                    "sort": "event"
+                  },
+                  {
+                    "const": "nighttime",
+                    "sort": "entity"
+                  }
+                ]
+              }
+            ]
+          },
+          "note": "Day and night qualify the same habitual meditation activity; no claim of uninterrupted performance at every instant is added."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": true,
+      "unresolved": [],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    },
+    {
+      "ref": "Ps.1.3",
+      "source_words": [
+        "וְֽ/הָיָ֗ה",
+        "כְּ/עֵץ֮",
+        "שָׁת֪וּל",
+        "עַֽל",
+        "פַּלְגֵ֫י",
+        "מָ֥יִם",
+        "אֲשֶׁ֤ר",
+        "פִּרְי֨/וֹ",
+        "יִתֵּ֬ן",
+        "בְּ/עִתּ֗/וֹ",
+        "וְ/עָלֵ֥/הוּ",
+        "לֹֽא",
+        "יִבּ֑וֹל",
+        "וְ/כֹ֖ל",
+        "אֲשֶׁר",
+        "יַעֲשֶׂ֣ה",
+        "יַצְלִֽיחַ"
+      ],
+      "source_original_sha256": "f6c63f9386767c2489c2d70828973c1f85b3f295291fd2bc883bce1f170ee606",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_3_1",
+          "spans": [
+            [
+              1,
+              13
+            ]
+          ],
+          "formula": {
+            "op": "compares",
+            "holder": {
+              "const": "exemplary_person",
+              "sort": "entity"
+            },
+            "body": {
+              "op": "and",
+              "args": [
+                {
+                  "op": "atom",
+                  "predicate": "tree",
+                  "args": [
+                    {
+                      "var": 0,
+                      "sort": "entity"
+                    }
+                  ]
+                },
+                {
+                  "op": "exists",
+                  "sort": "entity",
+                  "body": {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "atom",
+                        "predicate": "water_streams",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "atom",
+                        "predicate": "planted_beside",
+                        "args": [
+                          {
+                            "var": 1,
+                            "sort": "entity"
+                          },
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": "exists",
+                  "sort": "entity",
+                  "body": {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "atom",
+                        "predicate": "fruit_of",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          },
+                          {
+                            "var": 1,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "atom",
+                        "predicate": "yields_in_season",
+                        "args": [
+                          {
+                            "var": 1,
+                            "sort": "entity"
+                          },
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": "exists",
+                  "sort": "entity",
+                  "body": {
+                    "op": "atom",
+                    "predicate": "leaf_of",
+                    "args": [
+                      {
+                        "var": 0,
+                        "sort": "entity"
+                      },
+                      {
+                        "var": 1,
+                        "sort": "entity"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": "forall",
+                  "sort": "entity",
+                  "body": {
+                    "op": "imp",
+                    "antecedent": {
+                      "op": "atom",
+                      "predicate": "leaf_of",
+                      "args": [
+                        {
+                          "var": 0,
+                          "sort": "entity"
+                        },
+                        {
+                          "var": 1,
+                          "sort": "entity"
+                        }
+                      ]
+                    },
+                    "consequent": {
+                      "op": "not",
+                      "body": {
+                        "op": "atom",
+                        "predicate": "withers",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "note": "The planted tree, water, seasonal fruit and nonwithering leaves are retained inside a comparison profile."
+        },
+        {
+          "id": "PsalmOne_1_3_2",
+          "spans": [
+            [
+              14,
+              17
+            ]
+          ],
+          "formula": {
+            "op": "forall",
+            "sort": "event",
+            "body": {
+              "op": "imp",
+              "antecedent": {
+                "op": "atom",
+                "predicate": "does",
+                "args": [
+                  {
+                    "var": 0,
+                    "sort": "event"
+                  },
+                  {
+                    "const": "exemplary_person",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              "consequent": {
+                "op": "atom",
+                "predicate": "prospers",
+                "args": [
+                  {
+                    "var": 0,
+                    "sort": "event"
+                  }
+                ]
+              }
+            }
+          },
+          "note": "The explicit all he does clause quantifies activities in the selected portrait context; its range is an interpretation parameter."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": true,
+      "unresolved": [],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    },
+    {
+      "ref": "Ps.1.4",
+      "source_words": [
+        "לֹא",
+        "כֵ֥ן",
+        "הָ/רְשָׁעִ֑ים",
+        "כִּ֥י",
+        "אִם",
+        "כַּ֝/מֹּ֗ץ",
+        "אֲֽשֶׁר",
+        "תִּדְּפֶ֥/נּוּ",
+        "רֽוּחַ"
+      ],
+      "source_original_sha256": "2d476ae83b0986e9ed982b0eb0ca0a495f317deb17ec766f80b09ee32e4d5cfb",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_4_1",
+          "spans": [
+            [
+              1,
+              9
+            ]
+          ],
+          "formula": {
+            "op": "generic",
+            "sort": "entity",
+            "restrictor": {
+              "op": "atom",
+              "predicate": "wicked",
+              "args": [
+                {
+                  "var": 0,
+                  "sort": "entity"
+                }
+              ]
+            },
+            "body": {
+              "op": "and",
+              "args": [
+                {
+                  "op": "not",
+                  "body": {
+                    "op": "compares",
+                    "holder": {
+                      "var": 0,
+                      "sort": "entity"
+                    },
+                    "body": {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "atom",
+                          "predicate": "tree",
+                          "args": [
+                            {
+                              "var": 0,
+                              "sort": "entity"
+                            }
+                          ]
+                        },
+                        {
+                          "op": "exists",
+                          "sort": "entity",
+                          "body": {
+                            "op": "and",
+                            "args": [
+                              {
+                                "op": "atom",
+                                "predicate": "water_streams",
+                                "args": [
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "atom",
+                                "predicate": "planted_beside",
+                                "args": [
+                                  {
+                                    "var": 1,
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "op": "exists",
+                          "sort": "entity",
+                          "body": {
+                            "op": "and",
+                            "args": [
+                              {
+                                "op": "atom",
+                                "predicate": "fruit_of",
+                                "args": [
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 1,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "atom",
+                                "predicate": "yields_in_season",
+                                "args": [
+                                  {
+                                    "var": 1,
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "op": "exists",
+                          "sort": "entity",
+                          "body": {
+                            "op": "atom",
+                            "predicate": "leaf_of",
+                            "args": [
+                              {
+                                "var": 0,
+                                "sort": "entity"
+                              },
+                              {
+                                "var": 1,
+                                "sort": "entity"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "op": "forall",
+                          "sort": "entity",
+                          "body": {
+                            "op": "imp",
+                            "antecedent": {
+                              "op": "atom",
+                              "predicate": "leaf_of",
+                              "args": [
+                                {
+                                  "var": 0,
+                                  "sort": "entity"
+                                },
+                                {
+                                  "var": 1,
+                                  "sort": "entity"
+                                }
+                              ]
+                            },
+                            "consequent": {
+                              "op": "not",
+                              "body": {
+                                "op": "atom",
+                                "predicate": "withers",
+                                "args": [
+                                  {
+                                    "var": 0,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "op": "compares",
+                  "holder": {
+                    "var": 0,
+                    "sort": "entity"
+                  },
+                  "body": {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "atom",
+                        "predicate": "chaff",
+                        "args": [
+                          {
+                            "var": 0,
+                            "sort": "entity"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "exists",
+                        "sort": "entity",
+                        "body": {
+                          "op": "and",
+                          "args": [
+                            {
+                              "op": "atom",
+                              "predicate": "wind",
+                              "args": [
+                                {
+                                  "var": 0,
+                                  "sort": "entity"
+                                }
+                              ]
+                            },
+                            {
+                              "op": "exists",
+                              "sort": "event",
+                              "body": {
+                                "op": "atom",
+                                "predicate": "drives_away",
+                                "args": [
+                                  {
+                                    "var": 0,
+                                    "sort": "event"
+                                  },
+                                  {
+                                    "var": 1,
+                                    "sort": "entity"
+                                  },
+                                  {
+                                    "var": 2,
+                                    "sort": "entity"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "note": "The selected generic denies the preceding tree comparison and gives the wind-driven-chaff comparison for normal wicked instances."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": false,
+      "unresolved": [
+        "The antecedent of 'not so' may include the entire blessed portrait, not only the immediately preceding tree comparison. This complete-scope alternative is not yet represented."
+      ],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    },
+    {
+      "ref": "Ps.1.5",
+      "source_words": [
+        "עַל",
+        "כֵּ֤ן",
+        "לֹא",
+        "יָקֻ֣מוּ",
+        "רְ֭שָׁעִים",
+        "בַּ/מִּשְׁפָּ֑ט",
+        "וְ֝/חַטָּאִ֗ים",
+        "בַּ/עֲדַ֥ת",
+        "צַדִּיקִֽים"
+      ],
+      "source_original_sha256": "49b3778c2dfe33aeb8bacc9029ca9985de205b1d2b693ecbbfe4df59893a2fbc",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_5_1",
+          "spans": [
+            [
+              1,
+              6
+            ]
+          ],
+          "formula": {
+            "op": "generic",
+            "sort": "entity",
+            "restrictor": {
+              "op": "atom",
+              "predicate": "wicked",
+              "args": [
+                {
+                  "var": 0,
+                  "sort": "entity"
+                }
+              ]
+            },
+            "body": {
+              "op": "not",
+              "body": {
+                "op": "atom",
+                "predicate": "stands_judgment",
+                "args": [
+                  {
+                    "var": 0,
+                    "sort": "entity"
+                  }
+                ]
+              }
+            }
+          },
+          "note": "Normal wicked instances do not stand successfully in judgment under the chosen generic reading."
+        },
+        {
+          "id": "PsalmOne_1_5_2",
+          "spans": [
+            [
+              7,
+              9
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "predicate": "righteous_assembly",
+                "args": [
+                  {
+                    "const": "righteous_congregation",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "generic",
+                "sort": "entity",
+                "restrictor": {
+                  "op": "atom",
+                  "predicate": "sinner",
+                  "args": [
+                    {
+                      "var": 0,
+                      "sort": "entity"
+                    }
+                  ]
+                },
+                "body": {
+                  "op": "not",
+                  "body": {
+                    "op": "atom",
+                    "predicate": "stands_congregation",
+                    "args": [
+                      {
+                        "var": 0,
+                        "sort": "entity"
+                      },
+                      {
+                        "const": "righteous_congregation",
+                        "sort": "entity"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "note": "Normal sinners do not stand in the specified righteous assembly."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": false,
+      "unresolved": [
+        "The explicit inferential 'therefore' is annotated but not represented as a discourse-inference relation in the object language."
+      ],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    },
+    {
+      "ref": "Ps.1.6",
+      "source_words": [
+        "כִּֽי",
+        "יוֹדֵ֣עַ",
+        "יְ֭הוָה",
+        "דֶּ֣רֶךְ",
+        "צַדִּיקִ֑ים",
+        "וְ/דֶ֖רֶךְ",
+        "רְשָׁעִ֣ים",
+        "תֹּאבֵֽד"
+      ],
+      "source_original_sha256": "10f219310b20a3ed8cfee83bc20dfeca987fc838b0c197eaa0868a5ba798a435",
+      "clauses": [
+        {
+          "id": "PsalmOne_1_6_1",
+          "spans": [
+            [
+              1,
+              5
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "predicate": "way_of",
+                "args": [
+                  {
+                    "const": "righteous_way",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "righteous_group",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "atom",
+                "predicate": "knows_way",
+                "args": [
+                  {
+                    "const": "YHWH",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "righteous_way",
+                    "sort": "entity"
+                  }
+                ]
+              }
+            ]
+          },
+          "note": "The nominal way is known/attended to by YHWH under the selected lexical interpretation."
+        },
+        {
+          "id": "PsalmOne_1_6_2",
+          "spans": [
+            [
+              6,
+              8
+            ]
+          ],
+          "formula": {
+            "op": "and",
+            "args": [
+              {
+                "op": "atom",
+                "predicate": "way_of",
+                "args": [
+                  {
+                    "const": "wicked_way",
+                    "sort": "entity"
+                  },
+                  {
+                    "const": "wicked_group",
+                    "sort": "entity"
+                  }
+                ]
+              },
+              {
+                "op": "atom",
+                "predicate": "perishes",
+                "args": [
+                  {
+                    "const": "wicked_way",
+                    "sort": "entity"
+                  }
+                ]
+              }
+            ]
+          },
+          "note": "The wicked life-course perishes; no literal road destruction is inferred."
+        }
+      ],
+      "reading_conditions": [
+        "P_source",
+        "P_portrait",
+        "P_simile",
+        "P_generic",
+        "P_way"
+      ],
+      "full_translation": false,
+      "unresolved": [
+        "The ki explanatory link from the preceding judgment contrast to YHWH's knowing of the righteous way is annotated but not yet a typed discourse relation."
+      ],
+      "notes": "",
+      "semantic_review": {
+        "status": "not_performed",
+        "independent_human_review": false
+      }
+    }
+  ],
+  "semantic_contract": {
+    "full_translation": "Authored claim that the selected at-issue profile is represented; not independent review or unique meaning.",
+    "speech": "Records a speech force and intensional content. Command/prohibition never entails performance/nonperformance.",
+    "prohibition": "Its content is the positive conduct prohibited; negation is not silently added twice.",
+    "sources": "One pinned Hebrew edition. Three independent primary analyses of every lexical decision are not available; mirrors are not counted as independent witnesses.",
+    "presupposition": "Accommodation and projection beyond explicitly represented at-issue content remain outside the implemented profile.",
+    "review": "All linguistic adoption decisions await independent philological review."
+  }
+}

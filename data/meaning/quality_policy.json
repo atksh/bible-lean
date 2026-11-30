@@ -1,0 +1,34 @@
+{
+  "format_version": 1,
+  "scope": "Documentation and completeness-claim audit of the registered authored reading bundles; not a proof of natural-language faithfulness.",
+  "primitive_requirements": {
+    "argument_roles": "One nonempty role description per declared argument, in the same order.",
+    "description": "A lexical explanation, not merely the predicate identifier with spaces.",
+    "minimum_description_nonspace_characters": 12,
+    "time_dependence": "Explain how the predicate depends on the evaluation site or why it does not.",
+    "primitive_kind": "lexical_relation"
+  },
+  "independent_human_reviewers": [],
+  "component_grounding": {
+    "location": "Each clause may provide component_grounding, a list with one entry for every semantic formula and term JSON node, addressed from clause.formula as $ using .field and [index].",
+    "entry": "path, spans (one-based inclusive), exact source_words flattened over spans, contribution, rationale, optional condition_ids, optional lexeme_evidence.",
+    "contribution": ["lexical", "grammatical", "referential", "discourse", "interpretive_inference"],
+    "interpretive_inference": "Requires one or more declared verse reading_conditions. All-inference mapping is not lexical grounding.",
+    "lexeme_evidence": "Entries {word_index,source_attributes}; they must refer to covered source positions. Non-inferred predicate and constant nodes require lexical evidence. Hebrew attributes are {lemma,morph,source_word_id}; Greek attributes are {lemma,functional_morphology,form_morphology,strongs}, with raw values preserved.",
+    "precision": "Copying the same complete clause span to every component leaves a coarse-mapping gap. At least one actual lexical anchor is required per clause, and all clause word positions must be covered.",
+    "boundary": "These checks validate recorded correspondence and exact source metadata at runtime. They do not prove that the correspondence is linguistically correct or that component mappings have been rechecked by Lean."
+  },
+  "human_review_evidence": {
+    "reviewer_registration": "A human reviewer must be registered here with an identity_evidence path and SHA256 and an explicit independent_of_authorship=true attestation. An AI process is never an independent human reviewer.",
+    "verse_record": "semantic_review.status=completed, independent_human_review=true, reviewer_id, and evidence={path,sha256}.",
+    "artifact": "The JSON evidence artifact must name the same reviewer_id, reviewer_type=human, independent_of_authorship=true, reviewed_content_sha256, reviewed_source_refs, outcome=accepted, reviewed_utc, and a substantive summary.",
+    "reviewed_content_hash": "SHA256 of sorted-key compact UTF-8 JSON for the full bundle after removing only its top-level semantic_review and each verse's semantic_review. Review pointers are excluded to avoid a circular self-hash; all authored formulas, conditions, source locks, and lexical documentation remain included.",
+    "boundary": "File hashes, scope and registration are checked. The script does not prove a person's identity, expertise, actual independence, or the correctness of their philological judgment. Records require external corroboration. The default registry is empty."
+  },
+  "completion_policy": {
+    "legacy_documentation_gaps": "Report and exclude from strict readiness; do not reject otherwise valid legacy Lean compilation.",
+    "full_profile": "An author claim about a recorded interpretation. It is distinct from independent review and proof of faithful translation.",
+    "strict_semantic_ready": "Author full profile, no unresolved material, exact structural/source checks, documented used lexical primitives, complete subformula/source mappings with lexical provenance, and recorded independent human review evidence covering that content. Conditional-universal scope flags remain visible review obligations, not automatic failures. Logical proof verification remains a separate acceptance gate.",
+    "unsupported_semantics": "Keep partial or untranslated. A truth constant, false constant, exact logical constant in disguise, or verse-shaped opaque predicate does not substitute for translation."
+  }
+}

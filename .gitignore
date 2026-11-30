@@ -1,0 +1,29 @@
+.lake/
+__pycache__/
+*.pyc
+.cache/
+.bootstrap*
+data/corpus.jsonl
+data/semantic_coverage.jsonl
+data/hebrew_morphology/tokens/
+data/greek_morphology/tokens_*.jsonl
+data/syntax/hebrew/graphs/
+data/syntax/greek/graphs/
+.DS_Store
+.env
+.env.local
+*.pem
+*.key
+.venv/
+node_modules/
+*.swp
+
+# Local verification output can contain personal paths.
+evidence/*
+!evidence/README.md
+!evidence/public/
+
+# Morphology verification reports are local run output, not source inputs.
+data/greek_morphology/lean_axiom_audit.json
+data/greek_morphology/lean_build_audit.json
+data/hebrew_morphology/lean_tokens_verification.json

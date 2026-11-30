@@ -1,0 +1,88 @@
+{
+  "alternate_official_copy": {
+    "edition_date": "2020-09-07",
+    "record_url": "https://epapers.bham.ac.uk/id/eprint/3306/",
+    "version_label": "1.05",
+    "xml_bytes": 30238942,
+    "xml_sha256": "22a520d094fc64972d2ee41e17d091310667c1e43ea70bd133a21939b1ec131e",
+    "zip_member": "FINAL_TRANSCRIPTION_version105.xml"
+  },
+  "bundled_files": [
+    {
+      "bytes": 30239153,
+      "edition_date": "2023-01-14",
+      "path": "sources/codex-sinaiticus/itsee-v105-2023.xml",
+      "repository_blob_sha": "3a15575f0aaaa2116f6a0b89ed41ec75f5b16165",
+      "repository_commit": "af1633b5102cbe6200e79053cc618ac447e1bb16",
+      "sha256": "4452ffa4b397f4d97fe2ae871c4322779ea47ebc309d2b26617af765b5e9f9d7",
+      "url": "https://raw.githubusercontent.com/itsee-birmingham/codex-sinaiticus/af1633b5102cbe6200e79053cc618ac447e1bb16/archive/FINAL_TRANSCRIPTION_version105.xml",
+      "version_label": "1.05"
+    },
+    {
+      "bytes": 4631748,
+      "path": "sources/codex-sinaiticus/FINAL_TRANSCRIPTION_version105.xml.zip",
+      "sha256": "f0a47bc8d9da2e46d3d00895c539aa09b96f54336f0a72a4afab8e096efceffa",
+      "url": "https://epapers.bham.ac.uk/id/eprint/3306/1/FINAL_TRANSCRIPTION_version105.xml.zip"
+    },
+    {
+      "bytes": 240,
+      "path": "sources/codex-sinaiticus/LICENSE.upstream.md",
+      "sha256": "23eed4c7ebcd6f3985b6f0cf36c82322c102ffa97e7a0337da3e658bfd1962fa",
+      "url": "https://raw.githubusercontent.com/itsee-birmingham/codex-sinaiticus/af1633b5102cbe6200e79053cc618ac447e1bb16/license.md"
+    },
+    {
+      "bytes": 1387,
+      "path": "sources/codex-sinaiticus/README.upstream.md",
+      "sha256": "53e428c332a3f4ff8f9cf69f94d8c5beaa7d86710cab403097e6d122c6d0fac5",
+      "url": "https://raw.githubusercontent.com/itsee-birmingham/codex-sinaiticus/af1633b5102cbe6200e79053cc618ac447e1bb16/README.md"
+    },
+    {
+      "bytes": 209324,
+      "path": "sources/codex-sinaiticus/XMLspecs_sinaiticus.pdf",
+      "sha256": "3f46e0d9a0ccbca402d6a7af25bf9428b4dba71274853e0fccfd77d178a7b405",
+      "url": "https://raw.githubusercontent.com/itsee-birmingham/codex-sinaiticus/af1633b5102cbe6200e79053cc618ac447e1bb16/archive/XMLspecs_sinaiticus.pdf"
+    }
+  ],
+  "discrepancies": [
+    {
+      "explanation": "The selected 2023 header records a hyphenation correction at Mark 1:33 and a verse-boundary correction between Revelation 6:3 and 6:4. Both sources call the version 1.05. Compare v105-official-copy-comparison.json; never silently substitute the two files.",
+      "kind": "same_version_label_different_bytes",
+      "size_delta": 211
+    },
+    {
+      "explanation": "The upstream README labels the archived website v1.05 March 2014 and describes current v1.94 while the repository root contains v1.95. The selected XML header and immutable hash, not that prose shorthand, define this import.",
+      "kind": "upstream_readme_version_description"
+    },
+    {
+      "explanation": "UBIRA metadata explicitly states CC BY-NC-SA 3.0, but one rendered license link points to 2.5. The official ITSEE repository license explicitly states 3.0. Preserve this discrepancy; the selected repository source is distributed under its explicit 3.0 license.",
+      "kind": "ubira_license_link"
+    }
+  ],
+  "excluded_claims": [
+    "autograph",
+    "critical reconstruction of a unique original text",
+    "complete natural-language meaning formalization",
+    "complete Christian canon"
+  ],
+  "format_version": 1,
+  "independence": "UBIRA and ITSEE GitHub are official copies of the same project transcription, not independent manuscript witnesses.",
+  "language": "grc (with paratext and editorial comments in other languages)",
+  "license": {
+    "applies_to": "Official transcription and derived witness indexes; not a license for manuscript images or unrelated project code.",
+    "attribution": "The Codex Sinaiticus Project; University of Birmingham / ITSEE and participating institutions.",
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+  },
+  "record_layer": "diplomatic_transcription_of_one_physical_witness",
+  "selected_source": {
+    "bytes": 30239153,
+    "edition_date": "2023-01-14",
+    "path": "sources/codex-sinaiticus/itsee-v105-2023.xml",
+    "repository_blob_sha": "3a15575f0aaaa2116f6a0b89ed41ec75f5b16165",
+    "repository_commit": "af1633b5102cbe6200e79053cc618ac447e1bb16",
+    "sha256": "4452ffa4b397f4d97fe2ae871c4322779ea47ebc309d2b26617af765b5e9f9d7",
+    "url": "https://raw.githubusercontent.com/itsee-birmingham/codex-sinaiticus/af1633b5102cbe6200e79053cc618ac447e1bb16/archive/FINAL_TRANSCRIPTION_version105.xml",
+    "version_label": "1.05"
+  },
+  "witness_id": "codex_sinaiticus_v105_20230114"
+}

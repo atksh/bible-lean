@@ -1,0 +1,11 @@
+name = "bible-lean"
+version = "0.3.0"
+defaultTargets = ["BibleLean"]
+weakLeanArgs = ["--tstack=65536"]
+
+[[lean_lib]]
+name = "BibleLean"
+
+[[lean_exe]]
+name = "bible-audit"
+root = "Main"

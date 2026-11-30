@@ -1,0 +1,95 @@
+{
+  "format_version": 2,
+  "repository": "leanprover/lean4",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "tag": "v4.36.0",
+  "upstream_toolchain": "leanprover/lean4:v4.36.0",
+  "implementation": "Lean.Kernel.Environment.replay",
+  "integration": "unmodified built-in toolchain module",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "scope": "toolchain",
+      "path": "src/lean/Lean/Replay.lean",
+      "source_path": "src/Lean/Replay.lean",
+      "bytes": 8000,
+      "sha256": "251ed00e1cedd95c5d1fc4104ac191beb1de618abbc2fc49319ff0e37d139329",
+      "git_blob_sha1": "0f93e850f8ec078e7cd15a8995363bdc5baa839b",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Lean/Replay.lean"
+    },
+    {
+      "scope": "toolchain",
+      "path": "src/lean/LeanChecker.lean",
+      "source_path": "src/LeanChecker.lean",
+      "bytes": 6673,
+      "sha256": "4a406b8ed95da0377206600b7b00a03bedc05102c0fadad641ffe0bfdb95122f",
+      "git_blob_sha1": "aa69c77767cfab76fdb95a7cafb170d36b9950c2",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/LeanChecker.lean"
+    },
+    {
+      "scope": "toolchain",
+      "path": "src/lean/Lean/Environment.lean",
+      "source_path": "src/Lean/Environment.lean",
+      "bytes": 157148,
+      "sha256": "e7b97a029388b84c3f69c58e8df9e30064415e34a863781e1843e8c6c15e0e8f",
+      "git_blob_sha1": "1dc15fcc135f8898ece3bf5e31cad04235268585",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Lean/Environment.lean"
+    },
+    {
+      "scope": "toolchain",
+      "path": "src/lean/Lean/Util/FoldConsts.lean",
+      "source_path": "src/Lean/Util/FoldConsts.lean",
+      "bytes": 2440,
+      "sha256": "bc3748d1faae55d11cc0fcf3e9d74935c01187c499d36ceadffcb0df46bbfbf3",
+      "git_blob_sha1": "5429906bfda3805967920ea17f77e68611007fdf",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Lean/Util/FoldConsts.lean"
+    },
+    {
+      "scope": "toolchain",
+      "path": "src/lean/Lean/Expr.lean",
+      "source_path": "src/Lean/Expr.lean",
+      "bytes": 87913,
+      "sha256": "c2483cdc2c5d7444b27b2e4018444b271f1d32571d6740a05946b8d7fe07222b",
+      "git_blob_sha1": "fed5307e77dafbc437a79f6c9a5803495764c64a",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Lean/Expr.lean"
+    },
+    {
+      "scope": "reference",
+      "path": "src/kernel/inductive.cpp",
+      "source_path": "src/kernel/inductive.cpp",
+      "bytes": 69106,
+      "sha256": "a1c4abb566eeb7c230567b246daeeb85c0a6ed99ddfde50fa4fc1e46d84cb247",
+      "git_blob_sha1": "a06f942395a8e755639989eaf444930c0fecc3fa",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/kernel/inductive.cpp"
+    },
+    {
+      "scope": "reference",
+      "path": "src/kernel/type_checker.cpp",
+      "source_path": "src/kernel/type_checker.cpp",
+      "bytes": 50381,
+      "sha256": "c6e8c2e7aa6d76efcc7b6d79cc8030496ab084de212c7e224cd3d655f38edc8e",
+      "git_blob_sha1": "544c70925b73fe6225b7ace7d813d1c052d80bfb",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/kernel/type_checker.cpp"
+    },
+    {
+      "scope": "project",
+      "path": "licenses/lean4checker-LICENSE",
+      "source_path": "LICENSE",
+      "bytes": 9160,
+      "sha256": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+      "git_blob_sha1": "813da297567374691eaae7a88739dbbefd2afdfd",
+      "source_url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/LICENSE"
+    }
+  ],
+  "modified": false,
+  "allowed_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "previous_standard_axiom_policy": "Lean 4.19.0 accepted propext only. Lean 4.36.0 String/JSON definitions introduce legitimate standard dependencies; each audit records its actual dependency set. Custom project assumptions remain forbidden.",
+  "purpose": "Recheck complete project dependency closures in an empty environment using the same Lean kernel; not an independent kernel implementation or proof oracle.",
+  "module_visibility": "Private import information is loaded explicitly; current-file declarations and private BibleLean names are included.",
+  "source_guard_exception": "No vendored exception is needed: the official replay implementation is part of the pinned toolchain, not authored proof/data source.",
+  "verification_boundary": "Installed toolchain source hashes and version are checked. This is not a reproducible-build proof that the installed binary was built from those source files."
+}

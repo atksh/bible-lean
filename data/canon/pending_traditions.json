@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "pending": [
+    {
+      "complete": false,
+      "label_en": "Individual Greek-speaking Orthodox churches",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "greek_orthodox_local"
+    },
+    {
+      "complete": false,
+      "label_en": "Russian Orthodox Church",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "russian_orthodox_local"
+    },
+    {
+      "complete": false,
+      "label_en": "Ethiopian Orthodox Tewahedo Church",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "ethiopian_tewahedo"
+    },
+    {
+      "complete": false,
+      "label_en": "Eritrean Orthodox Tewahedo Church",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "eritrean_tewahedo"
+    },
+    {
+      "complete": false,
+      "label_en": "Syriac churches",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "syriac_churches"
+    },
+    {
+      "complete": false,
+      "label_en": "Coptic Orthodox Church",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "coptic_orthodox"
+    },
+    {
+      "complete": false,
+      "label_en": "Armenian Apostolic Church",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "armenian_apostolic"
+    },
+    {
+      "complete": false,
+      "label_en": "Anglican canonical and liturgical reading scope",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "anglican"
+    },
+    {
+      "complete": false,
+      "label_en": "Reformation churches other than the OPC",
+      "status": "primary_scope_document_and_text_profile_not_selected",
+      "tradition_id": "other_reformation_traditions"
+    }
+  ],
+  "policy": "Pending is a scope gap, not exclusion of a community or a claim that its scriptures do not exist.",
+  "universal_scope_complete": false
+}

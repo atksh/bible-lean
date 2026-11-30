@@ -1,0 +1,720 @@
+{
+  "format_version": 1,
+  "source_id": "morphhb@db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "scope": "Every w node in the 39 pinned OSHB book XML files, including nested note words",
+  "all_word_records": 306785,
+  "main_word_records": 305507,
+  "note_word_records": 1278,
+  "distinct_morphology_codes": 3464,
+  "typed_morphology_codes": 3464,
+  "failed_morphology_codes": 0,
+  "distinct_raw_lemma_strings": 21070,
+  "language_word_counts": {
+    "H": 301837,
+    "A": 4948
+  },
+  "proper_name_word_records": 34084,
+  "proper_name_morpheme_mentions": 34084,
+  "distinct_proper_lexeme_keys": 2784,
+  "proper_name_index_groups": 2785,
+  "proper_name_lemma_alignment_unresolved_count": 1,
+  "proper_name_entity_identity_resolved": false,
+  "explicit_unspecified_word_records": 2687,
+  "short_particle_or_pronoun_records": 14,
+  "missing_required_attributes": {},
+  "source_files": [
+    {
+      "book": "Gen",
+      "path": "sources/morphhb/wlc/Gen.xml",
+      "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "bytes": 1859928
+    },
+    {
+      "book": "Exod",
+      "path": "sources/morphhb/wlc/Exod.xml",
+      "sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "bytes": 1524391
+    },
+    {
+      "book": "Lev",
+      "path": "sources/morphhb/wlc/Lev.xml",
+      "sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "bytes": 1085066
+    },
+    {
+      "book": "Num",
+      "path": "sources/morphhb/wlc/Num.xml",
+      "sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+      "bytes": 1496830
+    },
+    {
+      "book": "Deut",
+      "path": "sources/morphhb/wlc/Deut.xml",
+      "sha256": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f",
+      "bytes": 1315399
+    },
+    {
+      "book": "Josh",
+      "path": "sources/morphhb/wlc/Josh.xml",
+      "sha256": "a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006",
+      "bytes": 919916
+    },
+    {
+      "book": "Judg",
+      "path": "sources/morphhb/wlc/Judg.xml",
+      "sha256": "3b3a909f04041dbd52dc6b7293a96ce75d94db8a90fdeda878943db7b8fac57f",
+      "bytes": 904347
+    },
+    {
+      "book": "Ruth",
+      "path": "sources/morphhb/wlc/Ruth.xml",
+      "sha256": "fb6a2660383c7176941cb87b2be182ef634b66d49d057635869f4d9cb1f0a11e",
+      "bytes": 136188
+    },
+    {
+      "book": "1Sam",
+      "path": "sources/morphhb/wlc/1Sam.xml",
+      "sha256": "960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb",
+      "bytes": 1206608
+    },
+    {
+      "book": "2Sam",
+      "path": "sources/morphhb/wlc/2Sam.xml",
+      "sha256": "e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333",
+      "bytes": 1013552
+    },
+    {
+      "book": "1Kgs",
+      "path": "sources/morphhb/wlc/1Kgs.xml",
+      "sha256": "832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e",
+      "bytes": 1189874
+    },
+    {
+      "book": "2Kgs",
+      "path": "sources/morphhb/wlc/2Kgs.xml",
+      "sha256": "056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449",
+      "bytes": 1115537
+    },
+    {
+      "book": "1Chr",
+      "path": "sources/morphhb/wlc/1Chr.xml",
+      "sha256": "8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4",
+      "bytes": 1014881
+    },
+    {
+      "book": "2Chr",
+      "path": "sources/morphhb/wlc/2Chr.xml",
+      "sha256": "507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb",
+      "bytes": 1222694
+    },
+    {
+      "book": "Ezra",
+      "path": "sources/morphhb/wlc/Ezra.xml",
+      "sha256": "fb28ff697d0ee17eba5b4db47fb7261ee1870cea0d5701bfc77c9e28d4138129",
+      "bytes": 369918
+    },
+    {
+      "book": "Neh",
+      "path": "sources/morphhb/wlc/Neh.xml",
+      "sha256": "be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a",
+      "bytes": 512876
+    },
+    {
+      "book": "Esth",
+      "path": "sources/morphhb/wlc/Esth.xml",
+      "sha256": "f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019",
+      "bytes": 292184
+    },
+    {
+      "book": "Job",
+      "path": "sources/morphhb/wlc/Job.xml",
+      "sha256": "7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f",
+      "bytes": 813715
+    },
+    {
+      "book": "Ps",
+      "path": "sources/morphhb/wlc/Ps.xml",
+      "sha256": "f8ca52eb40aff5bbcc69f5d9a4e6a668d93a5756d616e233986fa6602abec334",
+      "bytes": 1925090
+    },
+    {
+      "book": "Prov",
+      "path": "sources/morphhb/wlc/Prov.xml",
+      "sha256": "964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161",
+      "bytes": 678669
+    },
+    {
+      "book": "Eccl",
+      "path": "sources/morphhb/wlc/Eccl.xml",
+      "sha256": "2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb",
+      "bytes": 285122
+    },
+    {
+      "book": "Song",
+      "path": "sources/morphhb/wlc/Song.xml",
+      "sha256": "5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca",
+      "bytes": 138554
+    },
+    {
+      "book": "Isa",
+      "path": "sources/morphhb/wlc/Isa.xml",
+      "sha256": "0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2",
+      "bytes": 1548674
+    },
+    {
+      "book": "Jer",
+      "path": "sources/morphhb/wlc/Jer.xml",
+      "sha256": "1a7ad7bc26a2cae1d3964230e8eb73043bc1f32505cb86cd69a25261dc39f493",
+      "bytes": 1977728
+    },
+    {
+      "book": "Lam",
+      "path": "sources/morphhb/wlc/Lam.xml",
+      "sha256": "be68fc6a913313367280c2596e28733ee8cf877c12a65227237733b40d0248c4",
+      "bytes": 167766
+    },
+    {
+      "book": "Ezek",
+      "path": "sources/morphhb/wlc/Ezek.xml",
+      "sha256": "90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46",
+      "bytes": 1724378
+    },
+    {
+      "book": "Dan",
+      "path": "sources/morphhb/wlc/Dan.xml",
+      "sha256": "bc69d0fa9708dacb11ea6d587509250bf1bcc1b4343eac2d6e97f8b41518fc0d",
+      "bytes": 569236
+    },
+    {
+      "book": "Hos",
+      "path": "sources/morphhb/wlc/Hos.xml",
+      "sha256": "f38ae44a3a97d142768bd5f4d40e77b69265184f9a5aec9e6af1b9b226e8daae",
+      "bytes": 236712
+    },
+    {
+      "book": "Joel",
+      "path": "sources/morphhb/wlc/Joel.xml",
+      "sha256": "c0fefc6881afe949b023968106cdccc05a690734b8bb6e9aa48914d77e5369af",
+      "bytes": 105277
+    },
+    {
+      "book": "Amos",
+      "path": "sources/morphhb/wlc/Amos.xml",
+      "sha256": "6ad94c6a18076762f1a458720c62156d354e5111ee25719b7792b70792d0084d",
+      "bytes": 201588
+    },
+    {
+      "book": "Obad",
+      "path": "sources/morphhb/wlc/Obad.xml",
+      "sha256": "1e893e552a7ed7e2e6d4048637ff5da8a2853a9e4432f4095cede80b959d850c",
+      "bytes": 44626
+    },
+    {
+      "book": "Jonah",
+      "path": "sources/morphhb/wlc/Jonah.xml",
+      "sha256": "1e1afcc3aaba1399d5c884ee106894c6bfca87c8c81fa57783ab75a923eee17d",
+      "bytes": 80534
+    },
+    {
+      "book": "Mic",
+      "path": "sources/morphhb/wlc/Mic.xml",
+      "sha256": "267e111adc1b941e32444816af07aa136ecde02cb315cd42597f78b393e67a01",
+      "bytes": 145482
+    },
+    {
+      "book": "Nah",
+      "path": "sources/morphhb/wlc/Nah.xml",
+      "sha256": "5993b28bdbee3c922e3e93002d343a655493e8bd45e3472f3b62d77beadcb62c",
+      "bytes": 69823
+    },
+    {
+      "book": "Hab",
+      "path": "sources/morphhb/wlc/Hab.xml",
+      "sha256": "2592b212d816775adc8dac46bd0c46263982c308a186dde64dfb8239c57bd2d1",
+      "bytes": 79467
+    },
+    {
+      "book": "Zeph",
+      "path": "sources/morphhb/wlc/Zeph.xml",
+      "sha256": "eb5bd2a745fba1ffeed31dfafd834ce7c290929c992390be1a2b9451d22dea2e",
+      "bytes": 87313
+    },
+    {
+      "book": "Hag",
+      "path": "sources/morphhb/wlc/Hag.xml",
+      "sha256": "26ebbae4fe491cf89ce70e1264cbcbf66a562b497cb214b677e67a9a43ad545c",
+      "bytes": 71754
+    },
+    {
+      "book": "Zech",
+      "path": "sources/morphhb/wlc/Zech.xml",
+      "sha256": "2e287c8d0e0abd3bf601eb8ef9b4ee6ca3ae12cf36c0ed1612a7dcca54a2e777",
+      "bytes": 300202
+    },
+    {
+      "book": "Mal",
+      "path": "sources/morphhb/wlc/Mal.xml",
+      "sha256": "1583e6a701406dce7b8c2bf85e3522ec31383756de130685fc7c2eb6df8964b2",
+      "bytes": 95722
+    }
+  ],
+  "token_shards": [
+    {
+      "path": "data/hebrew_morphology/tokens/Gen.jsonl",
+      "bytes": 7690536,
+      "sha256": "6eceb7cec07c4723760f48110a7208492a43ce533fb46f4fb9d408ade9c9ba07",
+      "records": 20629
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Exod.jsonl",
+      "bytes": 6272946,
+      "sha256": "264f8c26ae727174cbe6552796f74364de9bafcb7d1ffd4bae719f1bfb28e3df",
+      "records": 16726
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Lev.jsonl",
+      "bytes": 4454798,
+      "sha256": "f8fac3fb5171a240ba2ce7bdb22144908fbb4cae7a4dbc0e962aced87b1bcf71",
+      "records": 11955
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Num.jsonl",
+      "bytes": 6127306,
+      "sha256": "439274b83a0a13371c0c4d78cbf5cd85366abe2314372ecc466223ab3566307b",
+      "records": 16422
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Deut.jsonl",
+      "bytes": 5378501,
+      "sha256": "de42f12e774bda64479acc9086a4a0141e2cb58631e111532eb60a3624e4cc0d",
+      "records": 14320
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Josh.jsonl",
+      "bytes": 3787551,
+      "sha256": "7f883dbab5a6aeb16ca573dcbb9c322f2b31c76d9bf24e7ea0ff3364cbfb3d43",
+      "records": 10083
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Judg.jsonl",
+      "bytes": 3718820,
+      "sha256": "c70f8d87d4703d19b1037cfc5d85fea12a35565ddc54a43039925ff401f70b32",
+      "records": 9905
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Ruth.jsonl",
+      "bytes": 490565,
+      "sha256": "a5f93997169cf11103e52780e93d1043a3d61e0f9ee4f4d708e88e3586bf00a4",
+      "records": 1306
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/1Sam.jsonl",
+      "bytes": 5011621,
+      "sha256": "6885f416397f02708acaa3fd7c0495e06cf228633701a1777f5c810f2cc3171b",
+      "records": 13335
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/2Sam.jsonl",
+      "bytes": 4183513,
+      "sha256": "819f21e2eb0759e463202b5d378c5879611fb0ac77d758e0b6a3d28afa57e23f",
+      "records": 11130
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/1Kgs.jsonl",
+      "bytes": 4950749,
+      "sha256": "427d6e7cf1b0540d72fa3017beeb7e6bb4a24b4fd876dd4f5e45408358280dda",
+      "records": 13186
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/2Kgs.jsonl",
+      "bytes": 4642123,
+      "sha256": "1cbd4c490bd03e812c54517cd98d57e165bf382a816c84f9c6191c12c394663c",
+      "records": 12354
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/1Chr.jsonl",
+      "bytes": 4057208,
+      "sha256": "617d25459b94f7406be46e6cae590b1ff00f51251734bdb9896de6047d1a9d0e",
+      "records": 10790
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/2Chr.jsonl",
+      "bytes": 5029855,
+      "sha256": "139f4d9c8c861d9a633bd2c08ec43fde082928df8ec05e6a477f5ebaab138d96",
+      "records": 13354
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Ezra.jsonl",
+      "bytes": 1428416,
+      "sha256": "19661dd3fc27a9e36922220b167ec33999ff80f3622eee8363afa3e44069b2ab",
+      "records": 3791
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Neh.jsonl",
+      "bytes": 2001106,
+      "sha256": "d60cdca03715b72966dafd1e9695cf3fbf1a54fd07971f81ece696a5295089f8",
+      "records": 5336
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Esth.jsonl",
+      "bytes": 1148779,
+      "sha256": "b017a691a63d8646a9a6b2fbed67790bba1ee5002ef64aa0d2603f2fc6ef8a6e",
+      "records": 3057
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Job.jsonl",
+      "bytes": 3125512,
+      "sha256": "7c36fd0baa1043f1c0aa581aac7d90ff44e61963f0955385bf53c408294c624b",
+      "records": 8399
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Ps.jsonl",
+      "bytes": 7301322,
+      "sha256": "ff824170d236dead72aab76ac6fcf79a5d482e3883a6c5d9fe0e59544ade00ee",
+      "records": 19657
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Prov.jsonl",
+      "bytes": 2613053,
+      "sha256": "5a114178300936fe0d45a632108e92453076bff1ff80571c106f94d1cd56a0f1",
+      "records": 6984
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Eccl.jsonl",
+      "bytes": 1120253,
+      "sha256": "d92a90ad71abf59a318e3a530bb3655cccc7a5f4cca3b30d5f351a5006cfe6c7",
+      "records": 2999
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Song.jsonl",
+      "bytes": 472916,
+      "sha256": "19308384f76f70b206881b7c8f8c37a5b6032f0dc18cc557691cff9bc27f6e5f",
+      "records": 1255
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Isa.jsonl",
+      "bytes": 6350747,
+      "sha256": "06e2168e0e3840925857c0a392ee6df5edef628933015f9538b3f2f7eb27f1ce",
+      "records": 16988
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Jer.jsonl",
+      "bytes": 8211789,
+      "sha256": "97b24fc1b4481648a33eaa29ff86e1abe2303ffa80a036171a042bef02183994",
+      "records": 21976
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Lam.jsonl",
+      "bytes": 585922,
+      "sha256": "191789382cbe0405b108e3a4c50244da1914226bdefeedb357c6e72a08c7af8f",
+      "records": 1564
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Ezek.jsonl",
+      "bytes": 7113660,
+      "sha256": "950b1ad94fb3d232365f65d806c54b22c51943d3c4072e76f4c0240efd9512f8",
+      "records": 18866
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Dan.jsonl",
+      "bytes": 2269897,
+      "sha256": "fcddd1fdc758c70ff314fd11fc942d242719bc107438c4bf30895ac70087e3d1",
+      "records": 6035
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Hos.jsonl",
+      "bytes": 889978,
+      "sha256": "ce4c9c2ed4394fafb4c1657711babac85b63811329a62ccbc5425e843851f1ae",
+      "records": 2386
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Joel.jsonl",
+      "bytes": 359489,
+      "sha256": "9e0cb832b9ef07ba862127569de7bcc01c3f5a1c624181b4ecce09014880dc41",
+      "records": 958
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Amos.jsonl",
+      "bytes": 764847,
+      "sha256": "7d80ae6cbcde43295cbe3fa07e2a0d27226d3880873adf73baaa6c92ee5aadb4",
+      "records": 2045
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Obad.jsonl",
+      "bytes": 109208,
+      "sha256": "1e41ddd40530a28c821ab343166babb0472e2179ce31ef28132e6de023424b1b",
+      "records": 292
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Jonah.jsonl",
+      "bytes": 258893,
+      "sha256": "6bad02908ee169853394d4ff5268f0642539624bd45fe431eca912bb25e80556",
+      "records": 688
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Mic.jsonl",
+      "bytes": 522453,
+      "sha256": "281ce40a71ee079dff43060f9df662780a779a5fe643508f887b4f02ee32c49a",
+      "records": 1400
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Nah.jsonl",
+      "bytes": 210513,
+      "sha256": "7fe4a3231aa0b7521946de9d4a0305e8b2be62ca6d04d3e1b71282df013cffeb",
+      "records": 562
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Hab.jsonl",
+      "bytes": 250344,
+      "sha256": "9d805c77feaddf107b7449ef0d14840240be6725dfb7a526da0055a53fed4da3",
+      "records": 672
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Zeph.jsonl",
+      "bytes": 288170,
+      "sha256": "39476390307054d325886af22cb398cea335701c927d241332099e9605ea8b5e",
+      "records": 769
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Hag.jsonl",
+      "bytes": 223404,
+      "sha256": "ec21b520f01926217f7faba51f5c2abba24ff9ec016b674e9b1816974c007e8b",
+      "records": 601
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Zech.jsonl",
+      "bytes": 1175557,
+      "sha256": "84dcd0217052fa642e6b53ea74487d0176d47aab55dd106dbbc65f72b8b76672",
+      "records": 3134
+    },
+    {
+      "path": "data/hebrew_morphology/tokens/Mal.jsonl",
+      "bytes": 326149,
+      "sha256": "fc409aed6e190bb5b1d0611c98f9fc22b19a3d76a832f22f7a0108b892c3d43b",
+      "records": 876
+    }
+  ],
+  "books": {
+    "Gen": {
+      "all": 20629,
+      "main": 20612,
+      "note": 17
+    },
+    "Exod": {
+      "all": 16726,
+      "main": 16713,
+      "note": 13
+    },
+    "Lev": {
+      "all": 11955,
+      "main": 11950,
+      "note": 5
+    },
+    "Num": {
+      "all": 16422,
+      "main": 16413,
+      "note": 9
+    },
+    "Deut": {
+      "all": 14320,
+      "main": 14294,
+      "note": 26
+    },
+    "Josh": {
+      "all": 10083,
+      "main": 10051,
+      "note": 32
+    },
+    "Judg": {
+      "all": 9905,
+      "main": 9885,
+      "note": 20
+    },
+    "Ruth": {
+      "all": 1306,
+      "main": 1294,
+      "note": 12
+    },
+    "1Sam": {
+      "all": 13335,
+      "main": 13264,
+      "note": 71
+    },
+    "2Sam": {
+      "all": 11130,
+      "main": 11039,
+      "note": 91
+    },
+    "1Kgs": {
+      "all": 13186,
+      "main": 13140,
+      "note": 46
+    },
+    "2Kgs": {
+      "all": 12354,
+      "main": 12281,
+      "note": 73
+    },
+    "1Chr": {
+      "all": 10790,
+      "main": 10747,
+      "note": 43
+    },
+    "2Chr": {
+      "all": 13354,
+      "main": 13316,
+      "note": 38
+    },
+    "Ezra": {
+      "all": 3791,
+      "main": 3754,
+      "note": 37
+    },
+    "Neh": {
+      "all": 5336,
+      "main": 5312,
+      "note": 24
+    },
+    "Esth": {
+      "all": 3057,
+      "main": 3045,
+      "note": 12
+    },
+    "Job": {
+      "all": 8399,
+      "main": 8343,
+      "note": 56
+    },
+    "Ps": {
+      "all": 19657,
+      "main": 19587,
+      "note": 70
+    },
+    "Prov": {
+      "all": 6984,
+      "main": 6915,
+      "note": 69
+    },
+    "Eccl": {
+      "all": 2999,
+      "main": 2987,
+      "note": 12
+    },
+    "Song": {
+      "all": 1255,
+      "main": 1251,
+      "note": 4
+    },
+    "Isa": {
+      "all": 16988,
+      "main": 16932,
+      "note": 56
+    },
+    "Jer": {
+      "all": 21976,
+      "main": 21836,
+      "note": 140
+    },
+    "Lam": {
+      "all": 1564,
+      "main": 1542,
+      "note": 22
+    },
+    "Ezek": {
+      "all": 18866,
+      "main": 18730,
+      "note": 136
+    },
+    "Dan": {
+      "all": 6035,
+      "main": 5919,
+      "note": 116
+    },
+    "Hos": {
+      "all": 2386,
+      "main": 2381,
+      "note": 5
+    },
+    "Joel": {
+      "all": 958,
+      "main": 957,
+      "note": 1
+    },
+    "Amos": {
+      "all": 2045,
+      "main": 2042,
+      "note": 3
+    },
+    "Obad": {
+      "all": 292,
+      "main": 291,
+      "note": 1
+    },
+    "Jonah": {
+      "all": 688,
+      "main": 688,
+      "note": 0
+    },
+    "Mic": {
+      "all": 1400,
+      "main": 1396,
+      "note": 4
+    },
+    "Nah": {
+      "all": 562,
+      "main": 558,
+      "note": 4
+    },
+    "Hab": {
+      "all": 672,
+      "main": 671,
+      "note": 1
+    },
+    "Zeph": {
+      "all": 769,
+      "main": 767,
+      "note": 2
+    },
+    "Hag": {
+      "all": 601,
+      "main": 600,
+      "note": 1
+    },
+    "Zech": {
+      "all": 3134,
+      "main": 3128,
+      "note": 6
+    },
+    "Mal": {
+      "all": 876,
+      "main": 876,
+      "note": 0
+    }
+  },
+  "reference_files": [
+    {
+      "path": "parsing/README.md",
+      "sha256": "282f76791cc658e4a90843742ce0930e3a4f2091dbe94ed4bc4a993f60235fc1",
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/parsing/README.md"
+    },
+    {
+      "path": "parsing/HebrewMorphologyCodes.html",
+      "sha256": "2bcbd256223d5761dea27c31aa53fa5bb252f66d02fe2a62b02b4d51989e4942",
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/parsing/HebrewMorphologyCodes.html"
+    },
+    {
+      "path": "parsing/Oshm.xml",
+      "sha256": "5e558dd4729e5c06165df839dcf3f9d1ab71e9f06c5b63a5e1568637b73070e8",
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/parsing/Oshm.xml"
+    },
+    {
+      "path": "read/Script/MorphologyParser.js",
+      "sha256": "658c1b899d5635bfd70a39520ea42caacc81ca5f9c26b035f3f8ff248c24a0a0",
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/read/Script/MorphologyParser.js"
+    }
+  ],
+  "tei_gloss_matches": 3456,
+  "tei_gloss_absent_but_rule_decoded": 8,
+  "proof_scope": "Every observed distinct morphology code decodes to its explicit typed AST; source-to-code inventory correspondence is checked by the reproducible importer.",
+  "unproved": "Annotation linguistic truth, all sentence meanings, all syntactic dependencies, lexeme glosses, and referential identity of proper names."
+}

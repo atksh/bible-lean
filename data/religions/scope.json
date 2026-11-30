@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "universe_of_all_religions_defined": false,
+  "all_religions_completed": false,
+  "selection_policy": "A work is admitted only with a named tradition, authority or usage community, original-language edition, exact version/hash, provenance and rights record, unit denominator and semantic reading specification. The pending labels below are research queues, not claims of one universal canon per religion.",
+  "theory_policy": "Each corpus has a separate object theory. A shared deity label or translated name does not identify objects across theories. Cross-theory identity, time, concept or truth-transfer assumptions require a separately versioned bridge.",
+  "registered_cross_theory_bridges": [],
+  "active": [
+    {"id": "christian_bible", "scope_registry": "data/canon", "status": "implementation_in_progress", "complete": false}
+  ],
+  "pending_scope_definitions": [
+    "Jewish textual traditions beyond the current Christian-corpus scope",
+    "Islamic textual and reading traditions",
+    "Buddhist Pali, Sanskrit, Chinese and Tibetan textual traditions",
+    "Hindu textual and recensional traditions",
+    "Jain textual traditions",
+    "Sikh textual traditions",
+    "Zoroastrian textual traditions",
+    "Daoist textual traditions",
+    "Confucian textual traditions",
+    "Shinto textual traditions",
+    "Bahai textual traditions",
+    "Further traditions and oral corpora not yet individually scoped"
+  ],
+  "pending_status": "No edition, complete denominator, semantic translation or theological inference is claimed for these queues.",
+  "priority": "Continue reducing unimplemented biblical meaning and missing Christian scope, while registering additional traditions without mixing their theories."
+}

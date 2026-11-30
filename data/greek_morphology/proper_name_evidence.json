@@ -1,0 +1,3046 @@
+{
+  "explicit_indeclinable_proper_noun_token_count": 773,
+  "explicit_indeclinable_proper_noun_lemma_count": 180,
+  "explicit_lemmas": [
+    {
+      "lemma_id": "gr-lemma-00004",
+      "lemma": "Αἰνών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00008",
+      "lemma": "Βαλαάμ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00009",
+      "lemma": "Βαλάκ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00014",
+      "lemma": "Βαριωνᾶ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00018",
+      "lemma": "Βαράκ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00019",
+      "lemma": "Βεελζεβούλ",
+      "explicit_tagged_token_count": 7,
+      "all_token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-00020",
+      "lemma": "Βελιάρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00021",
+      "lemma": "Βενιαμίν",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00025",
+      "lemma": "Βηθζαθά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00026",
+      "lemma": "Βηθλέεμ",
+      "explicit_tagged_token_count": 8,
+      "all_token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00027",
+      "lemma": "Βηθσαϊδά",
+      "explicit_tagged_token_count": 7,
+      "all_token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-00028",
+      "lemma": "Βηθφαγή",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00031",
+      "lemma": "Βοανηργές",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00032",
+      "lemma": "Βοσόρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00033",
+      "lemma": "Βάαλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00035",
+      "lemma": "Βόες",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00036",
+      "lemma": "Γαββαθά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00037",
+      "lemma": "Γαβριήλ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00045",
+      "lemma": "Γαμαλιήλ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00046",
+      "lemma": "Γεδεών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00047",
+      "lemma": "Γεθσημανί",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00048",
+      "lemma": "Γεννησαρέτ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00050",
+      "lemma": "Γολγοθᾶ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00051",
+      "lemma": "Γάδ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00055",
+      "lemma": "Γώγ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00056",
+      "lemma": "Δαλμανουθά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00060",
+      "lemma": "Δανιήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00061",
+      "lemma": "Δαυίδ",
+      "explicit_tagged_token_count": 59,
+      "all_token_count": 59
+    },
+    {
+      "lemma_id": "gr-lemma-00080",
+      "lemma": "Ζαβουλών",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00086",
+      "lemma": "Ζοροβαβέλ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00087",
+      "lemma": "Ζάρα",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00089",
+      "lemma": "Θαμάρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00096",
+      "lemma": "Θάρα",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00100",
+      "lemma": "Κανά",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00102",
+      "lemma": "Καφαρναούμ",
+      "explicit_tagged_token_count": 16,
+      "all_token_count": 16
+    },
+    {
+      "lemma_id": "gr-lemma-00103",
+      "lemma": "Καϊνάμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00106",
+      "lemma": "Καῦδα",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00108",
+      "lemma": "Κεδρών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00128",
+      "lemma": "Κωσάμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00130",
+      "lemma": "Κάϊν",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00131",
+      "lemma": "Κίς",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00132",
+      "lemma": "Κόρε",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00141",
+      "lemma": "Λευί",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00155",
+      "lemma": "Λάμεχ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00159",
+      "lemma": "Λώτ",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00160",
+      "lemma": "Μαγαδάν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00162",
+      "lemma": "Μαγώγ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00163",
+      "lemma": "Μαδιάμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00165",
+      "lemma": "Μαθθάτ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00167",
+      "lemma": "Μαθουσαλά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00170",
+      "lemma": "Μαλελεήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00172",
+      "lemma": "Μαναήν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00173",
+      "lemma": "Μαρία",
+      "explicit_tagged_token_count": 26,
+      "all_token_count": 54
+    },
+    {
+      "lemma_id": "gr-lemma-00174",
+      "lemma": "Ματθάν",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00175",
+      "lemma": "Ματταθά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00177",
+      "lemma": "Μελεά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00178",
+      "lemma": "Μελχισέδεκ",
+      "explicit_tagged_token_count": 8,
+      "all_token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00179",
+      "lemma": "Μελχί",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00181",
+      "lemma": "Μεννά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00185",
+      "lemma": "Μιχαήλ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00189",
+      "lemma": "Μάαθ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00193",
+      "lemma": "Μόλοχ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00197",
+      "lemma": "Ναασσών",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00198",
+      "lemma": "Ναγγαί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00200",
+      "lemma": "Ναζαρά",
+      "explicit_tagged_token_count": 12,
+      "all_token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00202",
+      "lemma": "Ναθαναήλ",
+      "explicit_tagged_token_count": 6,
+      "all_token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00203",
+      "lemma": "Ναθάμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00204",
+      "lemma": "Ναιμάν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00205",
+      "lemma": "Ναούμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00206",
+      "lemma": "Ναχώρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00207",
+      "lemma": "Ναΐν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00208",
+      "lemma": "Νεφθαλίμ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00210",
+      "lemma": "Νηρί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00218",
+      "lemma": "Νίγερ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00220",
+      "lemma": "Νῶε",
+      "explicit_tagged_token_count": 8,
+      "all_token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00251",
+      "lemma": "Σαδώκ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00252",
+      "lemma": "Σαλαθιήλ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00254",
+      "lemma": "Σαλείμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00255",
+      "lemma": "Σαλμών",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00257",
+      "lemma": "Σαλά",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00258",
+      "lemma": "Σαλήμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00263",
+      "lemma": "Σαμουήλ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00264",
+      "lemma": "Σαμψών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00266",
+      "lemma": "Σαούλ",
+      "explicit_tagged_token_count": 9,
+      "all_token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00272",
+      "lemma": "Σεμεΐν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00273",
+      "lemma": "Σερούχ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00277",
+      "lemma": "Σιλωάμ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00279",
+      "lemma": "Σινᾶ",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00280",
+      "lemma": "Σιών",
+      "explicit_tagged_token_count": 7,
+      "all_token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-00291",
+      "lemma": "Συμεών",
+      "explicit_tagged_token_count": 7,
+      "all_token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-00296",
+      "lemma": "Συχάρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00297",
+      "lemma": "Συχέμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00306",
+      "lemma": "Σήθ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00307",
+      "lemma": "Σήμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00313",
+      "lemma": "Ταβιθά",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00334",
+      "lemma": "Φανουήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00335",
+      "lemma": "Φαραώ",
+      "explicit_tagged_token_count": 5,
+      "all_token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00347",
+      "lemma": "Φάλεκ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00348",
+      "lemma": "Φάρες",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00357",
+      "lemma": "Χανάαν",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00358",
+      "lemma": "Χαρράν",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00359",
+      "lemma": "Χερούβ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00361",
+      "lemma": "Χοραζίν",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-03445",
+      "lemma": "ἀββά",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04188",
+      "lemma": "Ἀαρών",
+      "explicit_tagged_token_count": 5,
+      "all_token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04189",
+      "lemma": "Ἀβαδδών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04190",
+      "lemma": "Ἀβιαθάρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04192",
+      "lemma": "Ἀβιούδ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04193",
+      "lemma": "Ἀβιά",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04194",
+      "lemma": "Ἀβραάμ",
+      "explicit_tagged_token_count": 73,
+      "all_token_count": 73
+    },
+    {
+      "lemma_id": "gr-lemma-04196",
+      "lemma": "Ἀδδί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04197",
+      "lemma": "Ἀδμίν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04200",
+      "lemma": "Ἀδάμ",
+      "explicit_tagged_token_count": 9,
+      "all_token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-04201",
+      "lemma": "Ἀζώρ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04208",
+      "lemma": "Ἀμιναδάβ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04211",
+      "lemma": "Ἀμώς",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04228",
+      "lemma": "Ἀρνί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04230",
+      "lemma": "Ἀρφαξάδ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04232",
+      "lemma": "Ἀράμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04236",
+      "lemma": "Ἀσάφ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04237",
+      "lemma": "Ἀσήρ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04243",
+      "lemma": "Ἀχάζ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04244",
+      "lemma": "Ἀχίμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04245",
+      "lemma": "Ἁγάρ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04246",
+      "lemma": "Ἁκελδαμάχ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04250",
+      "lemma": "Ἁρμαγεδών",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04257",
+      "lemma": "Ἅβελ",
+      "explicit_tagged_token_count": 4,
+      "all_token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-04846",
+      "lemma": "Ἐλεάζαρ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04847",
+      "lemma": "Ἐλιακίμ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04848",
+      "lemma": "Ἐλιούδ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04850",
+      "lemma": "Ἐλισάβετ",
+      "explicit_tagged_token_count": 9,
+      "all_token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-04851",
+      "lemma": "Ἐλιέζερ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04852",
+      "lemma": "Ἐλμαδάμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04854",
+      "lemma": "Ἐμμανουήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04855",
+      "lemma": "Ἐμμαοῦς",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04856",
+      "lemma": "Ἐνώς",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04861",
+      "lemma": "Ἐφραίμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04872",
+      "lemma": "Ἑμμώρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04873",
+      "lemma": "Ἑνώχ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04877",
+      "lemma": "Ἑσλί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04878",
+      "lemma": "Ἑσρώμ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04879",
+      "lemma": "Ἔβερ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04917",
+      "lemma": "Ἠλί",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04920",
+      "lemma": "Ἠσαῦ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04925",
+      "lemma": "Ἤρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04981",
+      "lemma": "Ἰακώβ",
+      "explicit_tagged_token_count": 27,
+      "all_token_count": 27
+    },
+    {
+      "lemma_id": "gr-lemma-04983",
+      "lemma": "Ἰανναί",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04985",
+      "lemma": "Ἰεζάβελ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04987",
+      "lemma": "Ἰεριχώ",
+      "explicit_tagged_token_count": 7,
+      "all_token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-04988",
+      "lemma": "Ἰεσσαί",
+      "explicit_tagged_token_count": 5,
+      "all_token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04989",
+      "lemma": "Ἰεφθάε",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05006",
+      "lemma": "Ἰσαάκ",
+      "explicit_tagged_token_count": 20,
+      "all_token_count": 20
+    },
+    {
+      "lemma_id": "gr-lemma-05007",
+      "lemma": "Ἰσκαριώθ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-05009",
+      "lemma": "Ἰσραήλ",
+      "explicit_tagged_token_count": 68,
+      "all_token_count": 68
+    },
+    {
+      "lemma_id": "gr-lemma-05010",
+      "lemma": "Ἰσσαχάρ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05014",
+      "lemma": "Ἰωαθάμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05015",
+      "lemma": "Ἰωανάν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05016",
+      "lemma": "Ἰωβήδ",
+      "explicit_tagged_token_count": 3,
+      "all_token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-05017",
+      "lemma": "Ἰωδά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05018",
+      "lemma": "Ἰωνάμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05020",
+      "lemma": "Ἰωράμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05021",
+      "lemma": "Ἰωρίμ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05022",
+      "lemma": "Ἰωσαφάτ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05023",
+      "lemma": "Ἰωσήφ",
+      "explicit_tagged_token_count": 35,
+      "all_token_count": 35
+    },
+    {
+      "lemma_id": "gr-lemma-05024",
+      "lemma": "Ἰωσήχ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05029",
+      "lemma": "Ἰωήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05032",
+      "lemma": "Ἰάρετ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05036",
+      "lemma": "Ἰώβ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05038",
+      "lemma": "Ἱεροσόλυμα",
+      "explicit_tagged_token_count": 76,
+      "all_token_count": 139
+    },
+    {
+      "lemma_id": "gr-lemma-05341",
+      "lemma": "Ὡσηέ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05384",
+      "lemma": "Ῥαγαύ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05385",
+      "lemma": "Ῥαιφάν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05386",
+      "lemma": "Ῥαμά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05387",
+      "lemma": "Ῥαχάβ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05388",
+      "lemma": "Ῥαχήλ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05389",
+      "lemma": "Ῥαάβ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05391",
+      "lemma": "Ῥησά",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05392",
+      "lemma": "Ῥοβοάμ",
+      "explicit_tagged_token_count": 2,
+      "all_token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05393",
+      "lemma": "Ῥουβήν",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05394",
+      "lemma": "Ῥούθ",
+      "explicit_tagged_token_count": 1,
+      "all_token_count": 1
+    }
+  ],
+  "capitalized_but_not_explicitly_tagged_lemma_count": 390,
+  "capitalization_candidates": [
+    {
+      "lemma_id": "gr-lemma-00001",
+      "lemma": "Αἰγύπτιος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00002",
+      "lemma": "Αἰθίοψ",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00003",
+      "lemma": "Αἰνέας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00005",
+      "lemma": "Αἴγυπτος",
+      "token_count": 25
+    },
+    {
+      "lemma_id": "gr-lemma-00006",
+      "lemma": "Αὐγοῦστος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00007",
+      "lemma": "Βαβυλών",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00010",
+      "lemma": "Βαραββᾶς",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00011",
+      "lemma": "Βαραχίας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00012",
+      "lemma": "Βαρθολομαῖος",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00013",
+      "lemma": "Βαριησοῦς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00015",
+      "lemma": "Βαρναβᾶς",
+      "token_count": 28
+    },
+    {
+      "lemma_id": "gr-lemma-00016",
+      "lemma": "Βαρσαββᾶς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00017",
+      "lemma": "Βαρτιμαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00022",
+      "lemma": "Βερνίκη",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00023",
+      "lemma": "Βεροιαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00024",
+      "lemma": "Βηθανία",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00029",
+      "lemma": "Βιθυνία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00030",
+      "lemma": "Βλάστος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00034",
+      "lemma": "Βέροια",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00038",
+      "lemma": "Γαδαρηνός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00039",
+      "lemma": "Γαλατικός",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00040",
+      "lemma": "Γαλατία",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00041",
+      "lemma": "Γαλιλαία",
+      "token_count": 61
+    },
+    {
+      "lemma_id": "gr-lemma-00042",
+      "lemma": "Γαλιλαῖος",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00043",
+      "lemma": "Γαλλίων",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00044",
+      "lemma": "Γαλάτης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00049",
+      "lemma": "Γερασηνός",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00052",
+      "lemma": "Γάζα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00053",
+      "lemma": "Γάϊος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00054",
+      "lemma": "Γόμορρα",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00057",
+      "lemma": "Δαλματία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00058",
+      "lemma": "Δαμασκηνός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00059",
+      "lemma": "Δαμασκός",
+      "token_count": 15
+    },
+    {
+      "lemma_id": "gr-lemma-00062",
+      "lemma": "Δεκάπολις",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00063",
+      "lemma": "Δερβαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00064",
+      "lemma": "Δημήτριος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00065",
+      "lemma": "Δημᾶς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00066",
+      "lemma": "Διονύσιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00067",
+      "lemma": "Διοτρέφης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00068",
+      "lemma": "Διόσκουροι",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00069",
+      "lemma": "Δορκάς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00070",
+      "lemma": "Δρούσιλλα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00071",
+      "lemma": "Δάμαρις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00072",
+      "lemma": "Δέρβη",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00073",
+      "lemma": "Δίδυμος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00074",
+      "lemma": "Εὐνίκη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00075",
+      "lemma": "Εὐοδία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00076",
+      "lemma": "Εὐφράτης",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00077",
+      "lemma": "Εὔβουλος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00078",
+      "lemma": "Εὔτυχος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00079",
+      "lemma": "Εὕα",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00081",
+      "lemma": "Ζακχαῖος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00082",
+      "lemma": "Ζαχαρίας",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00083",
+      "lemma": "Ζεβεδαῖος",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00084",
+      "lemma": "Ζεύς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00085",
+      "lemma": "Ζηνᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00088",
+      "lemma": "Θαδδαῖος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00090",
+      "lemma": "Θεσσαλονικεύς",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00091",
+      "lemma": "Θεσσαλονίκη",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00092",
+      "lemma": "Θευδᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00093",
+      "lemma": "Θεόφιλος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00094",
+      "lemma": "Θυάτειρα",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00095",
+      "lemma": "Θωμᾶς",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00097",
+      "lemma": "Καισάρεια",
+      "token_count": 17
+    },
+    {
+      "lemma_id": "gr-lemma-00098",
+      "lemma": "Καναναῖος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00099",
+      "lemma": "Κανδάκη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00101",
+      "lemma": "Καππαδοκία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00104",
+      "lemma": "Καϊάφας",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00105",
+      "lemma": "Καῖσαρ",
+      "token_count": 29
+    },
+    {
+      "lemma_id": "gr-lemma-00107",
+      "lemma": "Κεγχρεαί",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00109",
+      "lemma": "Κηφᾶς",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00110",
+      "lemma": "Κιλικία",
+      "token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00111",
+      "lemma": "Κλαυδία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00112",
+      "lemma": "Κλαύδιος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00113",
+      "lemma": "Κλεοπᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00114",
+      "lemma": "Κλωπᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00115",
+      "lemma": "Κλήμης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00116",
+      "lemma": "Κνίδος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00117",
+      "lemma": "Κολοσσαί",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00118",
+      "lemma": "Κορνήλιος",
+      "token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00119",
+      "lemma": "Κορίνθιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00120",
+      "lemma": "Κούαρτος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00121",
+      "lemma": "Κρής",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00122",
+      "lemma": "Κρήσκης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00123",
+      "lemma": "Κρήτη",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00124",
+      "lemma": "Κρίσπος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00125",
+      "lemma": "Κυρηναῖος",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00126",
+      "lemma": "Κυρήνη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00127",
+      "lemma": "Κυρήνιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00129",
+      "lemma": "Κάρπος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00133",
+      "lemma": "Κόρινθος",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00134",
+      "lemma": "Κύπριος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00135",
+      "lemma": "Κύπρος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00136",
+      "lemma": "Κώς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00137",
+      "lemma": "Λαοδικεύς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00138",
+      "lemma": "Λαοδίκεια",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00139",
+      "lemma": "Λασαία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00140",
+      "lemma": "Λευιτικός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00142",
+      "lemma": "Λευίτης",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00143",
+      "lemma": "Λιβερτῖνος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00144",
+      "lemma": "Λιβύη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00145",
+      "lemma": "Λουκᾶς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00146",
+      "lemma": "Λούκιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00147",
+      "lemma": "Λυδία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00148",
+      "lemma": "Λυκαονιστί",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00149",
+      "lemma": "Λυκαονία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00150",
+      "lemma": "Λυκία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00151",
+      "lemma": "Λυσανίας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00152",
+      "lemma": "Λυσίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00153",
+      "lemma": "Λωΐς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00154",
+      "lemma": "Λάζαρος",
+      "token_count": 15
+    },
+    {
+      "lemma_id": "gr-lemma-00156",
+      "lemma": "Λίνος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00157",
+      "lemma": "Λύδδα",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00158",
+      "lemma": "Λύστρα",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00161",
+      "lemma": "Μαγδαληνή",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00164",
+      "lemma": "Μαθθαῖος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00166",
+      "lemma": "Μαθθίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00168",
+      "lemma": "Μακεδονία",
+      "token_count": 22
+    },
+    {
+      "lemma_id": "gr-lemma-00169",
+      "lemma": "Μακεδών",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00171",
+      "lemma": "Μανασσῆ",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00176",
+      "lemma": "Ματταθίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00180",
+      "lemma": "Μελίτη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00182",
+      "lemma": "Μεσοποταμία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00183",
+      "lemma": "Μεσσίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00184",
+      "lemma": "Μιτυλήνη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00186",
+      "lemma": "Μνάσων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00187",
+      "lemma": "Μυσία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00188",
+      "lemma": "Μωϋσῆς",
+      "token_count": 80
+    },
+    {
+      "lemma_id": "gr-lemma-00190",
+      "lemma": "Μάλχος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00191",
+      "lemma": "Μάρθα",
+      "token_count": 13
+    },
+    {
+      "lemma_id": "gr-lemma-00192",
+      "lemma": "Μίλητος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00194",
+      "lemma": "Μύρα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00195",
+      "lemma": "Μᾶρκος",
+      "token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00196",
+      "lemma": "Μῆδος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00199",
+      "lemma": "Ναζαρηνός",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00201",
+      "lemma": "Ναζωραῖος",
+      "token_count": 13
+    },
+    {
+      "lemma_id": "gr-lemma-00209",
+      "lemma": "Νηρεύς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00211",
+      "lemma": "Νικολαΐτης",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00212",
+      "lemma": "Νικάνωρ",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00213",
+      "lemma": "Νικόδημος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00214",
+      "lemma": "Νικόλαος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00215",
+      "lemma": "Νικόπολις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00216",
+      "lemma": "Νινευίτης",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00217",
+      "lemma": "Νάρκισσος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00219",
+      "lemma": "Νύμφα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00221",
+      "lemma": "Οὐρβανός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00222",
+      "lemma": "Οὐρίας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00223",
+      "lemma": "Παμφυλία",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00224",
+      "lemma": "Παρμενᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00225",
+      "lemma": "Πατροβᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00226",
+      "lemma": "Παῦλος",
+      "token_count": 158
+    },
+    {
+      "lemma_id": "gr-lemma-00227",
+      "lemma": "Περσίς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00228",
+      "lemma": "Πιλᾶτος",
+      "token_count": 55
+    },
+    {
+      "lemma_id": "gr-lemma-00229",
+      "lemma": "Πισιδία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00230",
+      "lemma": "Πισίδιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00231",
+      "lemma": "Ποντικός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00232",
+      "lemma": "Ποτίολοι",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00233",
+      "lemma": "Πούδης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00234",
+      "lemma": "Πρίσκα",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00235",
+      "lemma": "Πρόχορος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00236",
+      "lemma": "Πτολεμαΐς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00237",
+      "lemma": "Πάρθος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00238",
+      "lemma": "Πάταρα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00239",
+      "lemma": "Πάτμος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00240",
+      "lemma": "Πάφος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00241",
+      "lemma": "Πέργαμος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00242",
+      "lemma": "Πέργη",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00243",
+      "lemma": "Πέτρος",
+      "token_count": 156
+    },
+    {
+      "lemma_id": "gr-lemma-00244",
+      "lemma": "Πόντιος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00245",
+      "lemma": "Πόντος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00246",
+      "lemma": "Πόπλιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00247",
+      "lemma": "Πόρκιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00248",
+      "lemma": "Πύρρος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00249",
+      "lemma": "Σαβαώθ",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00250",
+      "lemma": "Σαδδουκαῖος",
+      "token_count": 14
+    },
+    {
+      "lemma_id": "gr-lemma-00253",
+      "lemma": "Σαλαμίς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00256",
+      "lemma": "Σαλμώνη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00259",
+      "lemma": "Σαλώμη",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00260",
+      "lemma": "Σαμαρίτης",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00261",
+      "lemma": "Σαμαρῖτις",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00262",
+      "lemma": "Σαμοθρᾴκη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00265",
+      "lemma": "Σαμάρεια",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00267",
+      "lemma": "Σαρών",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00268",
+      "lemma": "Σατανᾶς",
+      "token_count": 36
+    },
+    {
+      "lemma_id": "gr-lemma-00269",
+      "lemma": "Σαῦλος",
+      "token_count": 15
+    },
+    {
+      "lemma_id": "gr-lemma-00270",
+      "lemma": "Σεκοῦνδος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00271",
+      "lemma": "Σελεύκεια",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00274",
+      "lemma": "Σιδών",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00275",
+      "lemma": "Σιδώνιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00276",
+      "lemma": "Σιλουανός",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00278",
+      "lemma": "Σιλᾶς",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00281",
+      "lemma": "Σκευᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00282",
+      "lemma": "Σκύθης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00283",
+      "lemma": "Σμύρνα",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00284",
+      "lemma": "Σολομών",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-00285",
+      "lemma": "Σουσάννα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00286",
+      "lemma": "Σπανία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00287",
+      "lemma": "Στεφανᾶς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00288",
+      "lemma": "Στοϊκός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00289",
+      "lemma": "Στάχυς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00290",
+      "lemma": "Στέφανος",
+      "token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-00292",
+      "lemma": "Συντύχη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00293",
+      "lemma": "Συροφοινίκισσα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00294",
+      "lemma": "Συράκουσαι",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00295",
+      "lemma": "Συρία",
+      "token_count": 8
+    },
+    {
+      "lemma_id": "gr-lemma-00298",
+      "lemma": "Σωσθένης",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00299",
+      "lemma": "Σωσίπατρος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00300",
+      "lemma": "Σάμος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00301",
+      "lemma": "Σάπφιρα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00302",
+      "lemma": "Σάρδεις",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00303",
+      "lemma": "Σάρεπτα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00304",
+      "lemma": "Σάρρα",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00305",
+      "lemma": "Σέργιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00308",
+      "lemma": "Σίμων",
+      "token_count": 75
+    },
+    {
+      "lemma_id": "gr-lemma-00309",
+      "lemma": "Σόδομα",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00310",
+      "lemma": "Σύρος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00311",
+      "lemma": "Σύρτις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00312",
+      "lemma": "Σώπατρος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00314",
+      "lemma": "Ταρσεύς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00315",
+      "lemma": "Ταρσός",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00316",
+      "lemma": "Τιβεριάς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00317",
+      "lemma": "Τιβέριος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00318",
+      "lemma": "Τιμαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00319",
+      "lemma": "Τιμόθεος",
+      "token_count": 24
+    },
+    {
+      "lemma_id": "gr-lemma-00320",
+      "lemma": "Τραχωνῖτις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00321",
+      "lemma": "Τρυφῶσα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00322",
+      "lemma": "Τρόφιμος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00323",
+      "lemma": "Τρύφαινα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00324",
+      "lemma": "Τρῳάς",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-00325",
+      "lemma": "Τυχικός",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-00326",
+      "lemma": "Τέρτιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00327",
+      "lemma": "Τέρτυλλος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00328",
+      "lemma": "Τίμων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00329",
+      "lemma": "Τίτιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00330",
+      "lemma": "Τίτος",
+      "token_count": 13
+    },
+    {
+      "lemma_id": "gr-lemma-00331",
+      "lemma": "Τύραννος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00332",
+      "lemma": "Τύριος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00333",
+      "lemma": "Τύρος",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-00336",
+      "lemma": "Φαρισαῖος",
+      "token_count": 98
+    },
+    {
+      "lemma_id": "gr-lemma-00337",
+      "lemma": "Φιλαδέλφεια",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-00338",
+      "lemma": "Φιλιππήσιος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00339",
+      "lemma": "Φιλήμων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00340",
+      "lemma": "Φιλόλογος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00341",
+      "lemma": "Φλέγων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00342",
+      "lemma": "Φοινίκη",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00343",
+      "lemma": "Φορτουνᾶτος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00344",
+      "lemma": "Φοίβη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00345",
+      "lemma": "Φοῖνιξ",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00346",
+      "lemma": "Φρυγία",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00349",
+      "lemma": "Φίλητος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00350",
+      "lemma": "Φίλιπποι",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-00351",
+      "lemma": "Φίλιππος",
+      "token_count": 36
+    },
+    {
+      "lemma_id": "gr-lemma-00352",
+      "lemma": "Φύγελος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00353",
+      "lemma": "Φῆλιξ",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-00354",
+      "lemma": "Φῆστος",
+      "token_count": 13
+    },
+    {
+      "lemma_id": "gr-lemma-00355",
+      "lemma": "Χαλδαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00356",
+      "lemma": "Χαναναῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00360",
+      "lemma": "Χλόη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00362",
+      "lemma": "Χουζᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-00363",
+      "lemma": "Χριστιανός",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-00364",
+      "lemma": "Χριστός",
+      "token_count": 529
+    },
+    {
+      "lemma_id": "gr-lemma-00365",
+      "lemma": "Χίος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04191",
+      "lemma": "Ἀβιληνή",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04195",
+      "lemma": "Ἀγρίππας",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-04198",
+      "lemma": "Ἀδραμυττηνός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04199",
+      "lemma": "Ἀδρίας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04202",
+      "lemma": "Ἀθηναῖος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04203",
+      "lemma": "Ἀθῆναι",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-04204",
+      "lemma": "Ἀκύλας",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-04205",
+      "lemma": "Ἀλεξανδρεύς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04206",
+      "lemma": "Ἀλεξανδρῖνος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04207",
+      "lemma": "Ἀλέξανδρος",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-04209",
+      "lemma": "Ἀμπλιᾶτος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04210",
+      "lemma": "Ἀμφίπολις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04212",
+      "lemma": "Ἀνδρέας",
+      "token_count": 13
+    },
+    {
+      "lemma_id": "gr-lemma-04213",
+      "lemma": "Ἀνδρόνικος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04214",
+      "lemma": "Ἀντιοχεύς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04215",
+      "lemma": "Ἀντιπατρίς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04216",
+      "lemma": "Ἀντιπᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04217",
+      "lemma": "Ἀντιόχεια",
+      "token_count": 18
+    },
+    {
+      "lemma_id": "gr-lemma-04218",
+      "lemma": "Ἀπελλῆς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04219",
+      "lemma": "Ἀπολλωνία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04220",
+      "lemma": "Ἀπολλύων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04221",
+      "lemma": "Ἀπολλῶς",
+      "token_count": 10
+    },
+    {
+      "lemma_id": "gr-lemma-04222",
+      "lemma": "Ἀππίου Φόρον",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04223",
+      "lemma": "Ἀπφία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04224",
+      "lemma": "Ἀραβία",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04225",
+      "lemma": "Ἀρεοπαγίτης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04226",
+      "lemma": "Ἀριμαθαία",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04227",
+      "lemma": "Ἀριστόβουλος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04229",
+      "lemma": "Ἀρτεμᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04231",
+      "lemma": "Ἀρχέλαος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04233",
+      "lemma": "Ἀρίσταρχος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04234",
+      "lemma": "Ἀσιανός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04235",
+      "lemma": "Ἀσιάρχης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04238",
+      "lemma": "Ἀσία",
+      "token_count": 18
+    },
+    {
+      "lemma_id": "gr-lemma-04239",
+      "lemma": "Ἀσύγκριτος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04240",
+      "lemma": "Ἀττάλεια",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04241",
+      "lemma": "Ἀχαϊκός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04242",
+      "lemma": "Ἀχαΐα",
+      "token_count": 10
+    },
+    {
+      "lemma_id": "gr-lemma-04247",
+      "lemma": "Ἁλφαῖος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04248",
+      "lemma": "Ἁνανίας",
+      "token_count": 11
+    },
+    {
+      "lemma_id": "gr-lemma-04249",
+      "lemma": "Ἁριμαθαία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04251",
+      "lemma": "Ἁρέτας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04252",
+      "lemma": "Ἄζωτος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04253",
+      "lemma": "Ἄραψ",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04254",
+      "lemma": "Ἄρειος Πάγος",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-04255",
+      "lemma": "Ἄρτεμις",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04256",
+      "lemma": "Ἄρχιππος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04258",
+      "lemma": "Ἅγαβος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04259",
+      "lemma": "Ἅννα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04260",
+      "lemma": "Ἅννας",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-04845",
+      "lemma": "Ἐλαμίτης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04849",
+      "lemma": "Ἐλισαῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04853",
+      "lemma": "Ἐλύμας",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04857",
+      "lemma": "Ἐπαφρόδιτος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04858",
+      "lemma": "Ἐπαφρᾶς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04859",
+      "lemma": "Ἐπαίνετος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04860",
+      "lemma": "Ἐπικούρειος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04862",
+      "lemma": "Ἐφέσιος",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-04863",
+      "lemma": "Ἑβραϊστί",
+      "token_count": 7
+    },
+    {
+      "lemma_id": "gr-lemma-04864",
+      "lemma": "Ἑβραΐς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04865",
+      "lemma": "Ἑβραῖος",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-04866",
+      "lemma": "Ἑζεκίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04867",
+      "lemma": "Ἑλληνικός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04868",
+      "lemma": "Ἑλληνιστής",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04869",
+      "lemma": "Ἑλληνιστί",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04870",
+      "lemma": "Ἑλληνίς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04871",
+      "lemma": "Ἑλλάς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04874",
+      "lemma": "Ἑρμογένης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04875",
+      "lemma": "Ἑρμᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04876",
+      "lemma": "Ἑρμῆς",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04880",
+      "lemma": "Ἔραστος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04881",
+      "lemma": "Ἔφεσος",
+      "token_count": 16
+    },
+    {
+      "lemma_id": "gr-lemma-04882",
+      "lemma": "Ἕλλην",
+      "token_count": 26
+    },
+    {
+      "lemma_id": "gr-lemma-04918",
+      "lemma": "Ἠλίας",
+      "token_count": 29
+    },
+    {
+      "lemma_id": "gr-lemma-04919",
+      "lemma": "Ἠσαΐας",
+      "token_count": 22
+    },
+    {
+      "lemma_id": "gr-lemma-04921",
+      "lemma": "Ἡρῳδιανοί",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04922",
+      "lemma": "Ἡρῳδιάς",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-04923",
+      "lemma": "Ἡρῳδίων",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04924",
+      "lemma": "Ἡρῴδης",
+      "token_count": 43
+    },
+    {
+      "lemma_id": "gr-lemma-04982",
+      "lemma": "Ἰαμβρῆς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04984",
+      "lemma": "Ἰδουμαία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04986",
+      "lemma": "Ἰερεμίας",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-04990",
+      "lemma": "Ἰεχονίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04991",
+      "lemma": "Ἰησοῦς",
+      "token_count": 913
+    },
+    {
+      "lemma_id": "gr-lemma-04992",
+      "lemma": "Ἰκόνιον",
+      "token_count": 6
+    },
+    {
+      "lemma_id": "gr-lemma-04993",
+      "lemma": "Ἰλλυρικόν",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04994",
+      "lemma": "Ἰορδάνης",
+      "token_count": 15
+    },
+    {
+      "lemma_id": "gr-lemma-04995",
+      "lemma": "Ἰουδαϊκός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04996",
+      "lemma": "Ἰουδαϊκῶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-04997",
+      "lemma": "Ἰουδαϊσμός",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-04998",
+      "lemma": "Ἰουδαία",
+      "token_count": 44
+    },
+    {
+      "lemma_id": "gr-lemma-04999",
+      "lemma": "Ἰουδαΐζω",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05000",
+      "lemma": "Ἰουδαῖος",
+      "token_count": 194
+    },
+    {
+      "lemma_id": "gr-lemma-05001",
+      "lemma": "Ἰουλία",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05002",
+      "lemma": "Ἰουνιᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05003",
+      "lemma": "Ἰούδας",
+      "token_count": 44
+    },
+    {
+      "lemma_id": "gr-lemma-05004",
+      "lemma": "Ἰούλιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05005",
+      "lemma": "Ἰοῦστος",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-05008",
+      "lemma": "Ἰσραηλίτης",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-05011",
+      "lemma": "Ἰταλικός",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05012",
+      "lemma": "Ἰταλία",
+      "token_count": 4
+    },
+    {
+      "lemma_id": "gr-lemma-05013",
+      "lemma": "Ἰτουραῖος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05019",
+      "lemma": "Ἰωνᾶς",
+      "token_count": 9
+    },
+    {
+      "lemma_id": "gr-lemma-05025",
+      "lemma": "Ἰωσίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05026",
+      "lemma": "Ἰωσῆς",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-05027",
+      "lemma": "Ἰωάννα",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05028",
+      "lemma": "Ἰωάννης",
+      "token_count": 134
+    },
+    {
+      "lemma_id": "gr-lemma-05030",
+      "lemma": "Ἰάκωβος",
+      "token_count": 42
+    },
+    {
+      "lemma_id": "gr-lemma-05031",
+      "lemma": "Ἰάννης",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05033",
+      "lemma": "Ἰάσων",
+      "token_count": 5
+    },
+    {
+      "lemma_id": "gr-lemma-05034",
+      "lemma": "Ἰάϊρος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05035",
+      "lemma": "Ἰόππη",
+      "token_count": 10
+    },
+    {
+      "lemma_id": "gr-lemma-05037",
+      "lemma": "Ἱεροσολυμίτης",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05039",
+      "lemma": "Ἱεράπολις",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05196",
+      "lemma": "Ὀζίας",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05197",
+      "lemma": "Ὀλυμπᾶς",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05198",
+      "lemma": "Ὀνησίφορος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05199",
+      "lemma": "Ὀνήσιμος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05319",
+      "lemma": "Ὑμέναιος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05342",
+      "lemma": "Ὦ",
+      "token_count": 3
+    },
+    {
+      "lemma_id": "gr-lemma-05390",
+      "lemma": "Ῥεβέκκα",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05395",
+      "lemma": "Ῥοῦφος",
+      "token_count": 2
+    },
+    {
+      "lemma_id": "gr-lemma-05396",
+      "lemma": "Ῥωμαϊστί",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05397",
+      "lemma": "Ῥωμαῖος",
+      "token_count": 12
+    },
+    {
+      "lemma_id": "gr-lemma-05398",
+      "lemma": "Ῥήγιον",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05399",
+      "lemma": "Ῥόδη",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05400",
+      "lemma": "Ῥόδος",
+      "token_count": 1
+    },
+    {
+      "lemma_id": "gr-lemma-05401",
+      "lemma": "Ῥώμη",
+      "token_count": 8
+    }
+  ],
+  "limits": [
+    "N-PRI explicitly marks indeclinable proper nouns only; declinable names may carry ordinary N-case-number-gender tags.",
+    "Absence of N-PRI is not evidence that a token is not a proper name.",
+    "Capitalization is a candidate-generation heuristic, not verified entity classification.",
+    "No person/place distinction, coreference, aliases, historical identity, or homonym resolution is asserted.",
+    "Raw lemma labels with spaces or parenthesized sense labels are kept intact; no Unicode normalization or lemma merging."
+  ]
+}

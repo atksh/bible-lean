@@ -1,0 +1,670 @@
+{
+  "components": [
+    {
+      "canonical_status_inferred": false,
+      "evidence": "The source chapter label is 151; all its ab units are selected, including any source title unit.",
+      "mapping_status": "exact_source_chapter_selector",
+      "section": "b026_ps",
+      "source_chapter_n": "151",
+      "work_id": "Ps151"
+    },
+    {
+      "canonical_status_inferred": false,
+      "evidence": "All Greek Esther source units are retained. Source lettered verse labels are not by themselves a critical edition alignment.",
+      "mapping_status": "addition_bearing_section_exact_unit_partition_pending",
+      "section": "b009_est",
+      "work_id": "AddEsth"
+    }
+  ],
+  "format_version": 1,
+  "policy": "Mapping is an explicit editorial catalogue decision. Presence in this witness is not canon authority; absence is not exclusion. Fragmentary sections are not complete original works.",
+  "sections": [
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "unidentified_fragments_unassigned",
+      "note": "Editorial descriptions of unidentified fragments remain unassigned, with no invented biblical identity.",
+      "section": "b000_frag",
+      "work_ids": []
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b001_gen",
+      "work_ids": [
+        "Gen"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b002_lev",
+      "work_ids": [
+        "Lev"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b003_num",
+      "work_ids": [
+        "Num"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b004_deut",
+      "work_ids": [
+        "Deut"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b005_josh",
+      "work_ids": [
+        "Josh"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b006_judg",
+      "work_ids": [
+        "Judg"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div n=70 id=B-B70K17V14-07-1CHR; distinct from n=7",
+      "mapping_status": "source_book_label_mapping_separate_fragment_section",
+      "section": "b070_1chr",
+      "work_ids": [
+        "1Chr"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b007_1chr",
+      "work_ids": [
+        "1Chr"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "compound_work_mapping_unit_alignment_pending",
+      "note": "The source label 2ESD is mapped to Greek Esdras B / Ezra-Nehemiah, not the distinct Latin 2 Esdras. Exact Ezra/Nehemiah unit alignment remains pending.",
+      "section": "b008_2esd",
+      "work_ids": [
+        "EzraNehGr"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "note": "Greek Esther is imported in full as a witness section. The separate AddEsth unit partition is pending; no Hebrew-Esther extent is silently assumed.",
+      "section": "b009_est",
+      "work_ids": [
+        "Esth"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b010_tob",
+      "work_ids": [
+        "Tob"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b011_jdt",
+      "work_ids": [
+        "Jdt"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b012_1macc",
+      "work_ids": [
+        "1Macc"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b013_4macc",
+      "work_ids": [
+        "4Macc"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b014_isa",
+      "work_ids": [
+        "Isa"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b015_jer",
+      "work_ids": [
+        "Jer"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b016_lam",
+      "work_ids": [
+        "Lam"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b017_joel",
+      "work_ids": [
+        "Joel"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b018_obad",
+      "work_ids": [
+        "Obad"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b019_jonah",
+      "work_ids": [
+        "Jonah"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b020_nah",
+      "work_ids": [
+        "Nah"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b021_hab",
+      "work_ids": [
+        "Hab"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b022_zeph",
+      "work_ids": [
+        "Zeph"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b023_hag",
+      "work_ids": [
+        "Hag"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b024_zech",
+      "work_ids": [
+        "Zech"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b025_mal",
+      "work_ids": [
+        "Mal"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b026_ps",
+      "work_ids": [
+        "Ps"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b027_prov",
+      "work_ids": [
+        "Prov"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b028_eccl",
+      "work_ids": [
+        "Eccl"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b029_cant",
+      "work_ids": [
+        "Song"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b030_wis",
+      "work_ids": [
+        "Wis"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b031_sir",
+      "work_ids": [
+        "Sir"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b032_job",
+      "work_ids": [
+        "Job"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b033_matt",
+      "work_ids": [
+        "Matt"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b034_mark",
+      "work_ids": [
+        "Mark"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b035_luke",
+      "work_ids": [
+        "Luke"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b036_john",
+      "work_ids": [
+        "John"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b037_rom",
+      "work_ids": [
+        "Rom"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b038_1cor",
+      "work_ids": [
+        "1Cor"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b039_2cor",
+      "work_ids": [
+        "2Cor"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b040_gal",
+      "work_ids": [
+        "Gal"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b041_eph",
+      "work_ids": [
+        "Eph"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b042_phil",
+      "work_ids": [
+        "Phil"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b043_col",
+      "work_ids": [
+        "Col"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b044_1thess",
+      "work_ids": [
+        "1Thess"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b045_2thess",
+      "work_ids": [
+        "2Thess"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b046_heb",
+      "work_ids": [
+        "Heb"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b047_1tim",
+      "work_ids": [
+        "1Tim"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b048_2tim",
+      "work_ids": [
+        "2Tim"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b049_titus",
+      "work_ids": [
+        "Titus"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b050_phlm",
+      "work_ids": [
+        "Phlm"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b051_acts",
+      "work_ids": [
+        "Acts"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b052_jas",
+      "work_ids": [
+        "Jas"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b053_1pet",
+      "work_ids": [
+        "1Pet"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b054_2pet",
+      "work_ids": [
+        "2Pet"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b055_1john",
+      "work_ids": [
+        "1John"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b056_2john",
+      "work_ids": [
+        "2John"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b057_3john",
+      "work_ids": [
+        "3John"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b058_jude",
+      "work_ids": [
+        "Jude"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b059_rev",
+      "work_ids": [
+        "Rev"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b060_barn",
+      "work_ids": [
+        "Barn"
+      ]
+    },
+    {
+      "canonical_status_inferred": false,
+      "complete_original_work_asserted": false,
+      "evidence": "source div type=book n/id/title in the byte-locked XML",
+      "mapping_status": "source_book_label_mapping",
+      "section": "b061_herm",
+      "work_ids": [
+        "Herm"
+      ]
+    }
+  ],
+  "source_sha256": "4452ffa4b397f4d97fe2ae871c4322779ea47ebc309d2b26617af765b5e9f9d7",
+  "unresolved": [
+    {
+      "id": "greek_esther_additions_alignment",
+      "reason": "Exact component partitions and equivalences with Catholic/Orthodox editions have not been established."
+    },
+    {
+      "id": "esdras_b_component_alignment",
+      "reason": "Ezra and Nehemiah unit correspondences require an explicit mapping; Latin 2 Esdras is a distinct work."
+    },
+    {
+      "id": "fragmentary_extent",
+      "reason": "A present section can be fragmentary; no surviving-witness gap is filled from another edition."
+    }
+  ],
+  "witness_id": "codex_sinaiticus_v105_20230114"
+}

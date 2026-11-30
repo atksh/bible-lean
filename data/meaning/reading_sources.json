@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "bundles": [
+    "data/meaning/genesis_1_2.json",
+    "data/meaning/ruth.json",
+    "data/meaning/annotations/John.11.35.json",
+    "data/meaning/exodus_20.json",
+    "data/meaning/psalm_1.json",
+    "data/meaning/first_john.json",
+    "data/meaning/philemon.json",
+    "data/meaning/second_john.json",
+    "data/meaning/third_john.json"
+  ]
+}

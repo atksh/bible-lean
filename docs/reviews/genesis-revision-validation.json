@@ -1,0 +1,32 @@
+{
+  "kind": "authoring and source-data checks, not a Lean kernel verdict",
+  "annotation_sha256": "af36feffae149869d2851df5c660a42ab2b621816a7e3342b6e6951971b251bc",
+  "authoring_sha256": "c02cd3c2ca6d468590b7b9214b79026f7f7f22675264384b8552621958b45a99",
+  "strict_validator": "PASS",
+  "source_word_identity_to_review_snapshot": "PASS",
+  "source_xml_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+  "token_extract_sha256": "7e6bd6319a0ea35d29466840a4573316c93d5b990f4fc49d5e5363fa1c5a8b20",
+  "coverage": {
+    "verse_count": 56,
+    "main_word_count": 762,
+    "clause_count": 144,
+    "speech_context_count": 16,
+    "reading_condition_count": 43,
+    "predicate_count": 184,
+    "complete_token_assignment": true,
+    "natural_language_semantic_equivalence_proved": false
+  },
+  "constants": 216,
+  "full_translation_true": 56,
+  "full_translation_false": 0,
+  "unresolved_entries": 0,
+  "named_before_edges": 47,
+  "named_before_graph_acyclic": true,
+  "source_word_morph_discrepancy_preserved": "Gen.2.17 words7,11 HR/Sp1cp retained; tree reference chosen by condition",
+  "independent_targeted_review": "G1-G8 addressed in 4fea6c0e8b65704a8d9b8baa79468fbe6031f7622ab04536c6991896fa3dd7f2; final change adds nonempty green-herb domain and vegetation connection at reviewer request",
+  "remaining_boundary": "Lexical interpretation and the selected natural-language reading are explicit model inputs; no unique/correct Hebrew-equivalence theorem or full-model SAT proof claimed.",
+  "record_status": "HISTORICAL_AUTHORING_CHECKS_NOT_CURRENT_ACCEPTANCE",
+  "current_acceptance": false,
+  "source_extract_matches": true,
+  "review_kind": "Separate AI targeted review; no independent human review"
+}
