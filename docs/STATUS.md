@@ -55,11 +55,21 @@ binds those outcomes to the inspected inputs. These results do not establish ful
 controller acceptance or independent human review.
 
 The subsequent cold full-controller attempt recorded a witness chunk build
-terminating with exit code 137. Its cause is not established by that exit code;
-the queued run was stopped after the failure and a separate full retry uses
-`--witness-jobs 1`. Every required chunk, export, and aggregate replay remains
-mandatory. The hosted full workflow uses the same lower concurrency. No full
-acceptance PASS is established by this retry's launch.
+terminating with exit code 137. Its cause is not established by that exit code.
+A separate retry with `--witness-jobs 1` passed that module and completed 42 of
+86 witness chunk builds and exact exports: 10,752 of 21,975 units. The registered
+meaning, Philemon-alternative, semantic-quality, and finite-work control checks
+also passed again. The retry was interrupted at the publication handoff boundary;
+it did not complete aggregate witness replay or the later full-corpus gates.
+The scoped record preserves the exact partial state and input fingerprints.
+Every required chunk, export, replay, and later gate remains mandatory for full
+acceptance. The hosted full workflow uses the same lower concurrency.
+
+Portable contribution checks passed on both **Ubuntu 24.04 and macOS 15** for
+clean baseline `a756f173b49b64a7d12f931c03d509ca5e03f248` in workflow run
+`46343115773`. The final status-record update changes no fingerprinted proof,
+generator, or source input. Complete-corpus acceptance and independent human
+review remain pending.
 
 Read current aggregate verification (`evidence/verification.json`),
 meaning verification (`evidence/meaning-verification.json`), and

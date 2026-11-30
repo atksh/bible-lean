@@ -114,11 +114,88 @@
       "meaning_input_inventory_sha256": "7d65977242e47d92a6376a68a54f4b38bc854682ed18c580bb8592c964174689"
     },
     {
-      "status": "RETRY_STARTED",
+      "status": "INTERRUPTED",
+      "reason": "Stopped at the publication handoff boundary after scoped checks; complete-corpus acceptance remains pending.",
       "witness_jobs": 1,
       "all_required_gates_retained": true,
       "same_fingerprinted_inputs": true,
-      "full_acceptance": false
+      "full_acceptance": false,
+      "started_utc": "2026-11-30T02:34:37.520841+00:00",
+      "stopped_observed_utc": "2026-11-30T03:24:55.672743+00:00",
+      "stop_time_precision": "Observed stopped; no exact controller-finalization timestamp was emitted after the requested interrupt.",
+      "controller_report_finalized": false,
+      "input_binding": {
+        "fingerprinted_files": 5476,
+        "canonical_inventory_sha256": "7d65977242e47d92a6376a68a54f4b38bc854682ed18c580bb8592c964174689",
+        "unchanged_after_interruption_and_cache_cleanup": true
+      },
+      "completed_scoped_results": {
+        "meaning": {
+          "status": "PASS",
+          "report_sha256": "14e4be9638679514c024fe1f5787b82c57bc3c75d8525da7b50c543eea823cbd",
+          "bundles": 9,
+          "readings": 332,
+          "clauses": 722,
+          "compiled_ast_round_trip": "PASS",
+          "fresh_kernel_replay": "PASS",
+          "negative_controls": 18,
+          "all_bible_meanings_complete": false
+        },
+        "philemon_alternatives": {
+          "status": "PASS",
+          "report_sha256": "880fcbc4837f23323bb232a867757d96184b75b3748436246f3c0118e22d7ea3"
+        },
+        "semantic_quality_audit": {
+          "status": "PASS",
+          "report_sha256": "f5c18651fb9526bb9cb8dec8155f28b6526de985b33d7412ba5d216186ec3471"
+        },
+        "finite_work_controls": {
+          "status": "PASS",
+          "report_sha256": "85ee587f530395d46832b5cbe26b9303563c8e696032a3d6228559d47171f211"
+        },
+        "finite_meaning_work": {
+          "status": "AUDITED_INCOMPLETE",
+          "report_sha256": "e31abb50dd3ac36b7e2f2dfde7c192c12631a31a9b4ed53b8fa15b88364c2237"
+        }
+      },
+      "partial_witness_verification": {
+        "status": "INTERRUPTED",
+        "completed_chunk_builds_and_exact_exports": 42,
+        "required_chunks": 86,
+        "compiled_units_compared": 10752,
+        "required_units": 21975,
+        "fresh_chunk_compilations": 25,
+        "cached_chunk_builds_reused": 17,
+        "aggregate_fresh_kernel_replay_completed": false,
+        "partial_report_sha256": "18f6ea8041c7939c509f1d6dd129085d66a70eadd0198a53283321e3b91410f0"
+      },
+      "pending_full_acceptance_work": [
+        "Aggregate witness kernel replay and complete witness acceptance",
+        "Remaining full-corpus builds, morphology kernel audits and aggregate replays",
+        "Core kernel replay, corpus round trip, and remaining rejection controls",
+        "Full 66-book syntax kernel verification",
+        "Full 66-book source projection verification and 1,189 chapter builds",
+        "Final complete-scope report binding and per-theorem axiom aggregation"
+      ]
     }
-  ]
+  ],
+  "portable_contribution_ci": {
+    "status": "PASS_FOR_PORTABLE_CONTRIBUTION_CHECKS_ONLY",
+    "workflow": "Portable contribution checks",
+    "run_id": 46343115773,
+    "verified_commit": "a756f173b49b64a7d12f931c03d509ca5e03f248",
+    "verified_tree": "5a8c61c18b7655636005e2bdfae1982b061d606d",
+    "jobs": [
+      {
+        "os": "ubuntu-24.04",
+        "conclusion": "success"
+      },
+      {
+        "os": "macos-15",
+        "conclusion": "success"
+      }
+    ],
+    "full_acceptance": false,
+    "record_update_scope": "Only verification-status documentation and this record are updated after that CI run; the fingerprinted proof, generator, and source inputs remain identical."
+  }
 }
