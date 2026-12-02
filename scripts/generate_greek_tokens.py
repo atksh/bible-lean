@@ -452,14 +452,14 @@ def export_books(lake: str, directory: Path, codes: list[dict], lemmas: list[dic
         with tempfile.TemporaryDirectory(prefix=f"greek-kernel-audit-{book}-") as temporary:
             audit_path = Path(temporary) / "Audit.lean"
             audit_path.write_text(f'import {module}\nimport BibleLean.AuditSupport\nrun_cmd blAuditProject "greek:{book}"\n')
-            checked = subprocess.run([lake, "env", "lean", "--tstack=65536", "--trust=0", str(audit_path)], cwd=ROOT,
+            checked = subprocess.run([lake, "env", "lean", "--threads=1", "--tstack=65536", "--trust=0", str(audit_path)], cwd=ROOT,
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         lines = [line.strip() for line in checked.stdout.splitlines() if "AUDIT_PASS" in line]
         if checked.returncode or len(lines) != 1 or 'fresh_kernel_replay=true' not in lines[0]:
             raise ValueError(f"book kernel audit failed: {book}\n{checked.stdout[-5000:]}")
         bootstrap = require_literal_bootstrap(lines[0][lines[0].index('AUDIT_PASS'):], checked.stdout)
         output = directory / f"{book}.tsv"
-        exported = subprocess.run([lake, "env", "lean", "--tstack=65536", "--run", f"scripts/ExportGreekTokens_B_{book}.lean", str(output)],
+        exported = subprocess.run([lake, "env", "lean", "--threads=1", "--tstack=65536", "--run", f"scripts/ExportGreekTokens_B_{book}.lean", str(output)],
             cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         if exported.returncode:
             raise ValueError(f"book export failed: {book}\n{exported.stdout[-5000:]}")
@@ -486,7 +486,7 @@ def export_books(lake: str, directory: Path, codes: list[dict], lemmas: list[dic
 
 def audit_axioms(lake: str) -> None:
     from verify import printed_axiom_dependencies, ALLOWED_TRANSITIVE_AXIOMS, require_literal_bootstrap
-    result = subprocess.run([lake, "env", "lean", "--tstack=65536", "--trust=0", "scripts/AuditGreekTokens.lean"],
+    result = subprocess.run([lake, "env", "lean", "--threads=1", "--tstack=65536", "--trust=0", "scripts/AuditGreekTokens.lean"],
         cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     lines = [line for line in result.stdout.splitlines() if line.strip()]
     expected=re.findall(r'^#print axioms ([A-Za-z0-9_.]+)$',

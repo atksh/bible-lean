@@ -56,6 +56,8 @@ def save(report: dict) -> None:
 
 
 def command(args: list[str], path: Path) -> str:
+    if args[:2] == ['lake', 'build']:
+        args = ['lake', '--rehash', '--no-cache', *args[1:]]
     with path.open('w', encoding='utf-8') as log:
         log.write('$ '+ ' '.join(args)+'\n')
         log.flush()
@@ -107,14 +109,27 @@ def validate_manifest(manifest: dict) -> list[dict]:
 
 
 def build_chapter(chapter: dict) -> dict:
+    from verification_receipts import restored_result
+    book = chapter['module'].split('.')[2].removeprefix('B_')
+    restored = restored_result(ROOT, 'source:' + book)
+    if restored is not None:
+        matches = [c for c in restored['built_chapters'] if c['module'] == chapter['module']]
+        if len(matches) != 1:
+            raise ValueError('Missing/duplicate restored chapter')
+        return matches[0]
     name = chapter['module'].removeprefix('BibleLean.FullSourceCertificates.').replace('.', '-')
     start = time.monotonic()
     command(['lake', 'build', chapter['module']], LOGS/(name+'-build.log'))
     return {'module': chapter['module'], 'status': 'PASS',
+            'logs': {'build': (LOGS/(name+'-build.log')).relative_to(ROOT).as_posix()},
             'elapsed_seconds': round(time.monotonic()-start, 3)}
 
 
 def audit_book(book: dict) -> dict:
+    from verification_receipts import restored_result
+    restored = restored_result(ROOT, 'source:' + book['book'])
+    if restored is not None:
+        return restored
     name = book['book']
     start = time.monotonic()
     command(['lake', 'build', book['module']], LOGS/(name+'-build.log'))
@@ -133,7 +148,7 @@ def audit_book(book: dict) -> dict:
     with tempfile.TemporaryDirectory(prefix='bible-lean-source-'+name+'-') as directory:
         path = Path(directory)/'SourceAudit.lean'
         path.write_text(driver, encoding='utf-8')
-        output = command(['lake', 'env', 'lean', '--tstack=65536', '--trust=0', str(path)],
+        output = command(['lake', 'env', 'lean', '--threads=1', '--tstack=65536', '--trust=0', str(path)],
                          LOGS/(name+'-audit.log'))
     summaries = re.findall(r'AUDIT_PASS[^\n]*', output)
     if len(summaries) != 1 or not summaries[0].startswith('AUDIT_PASS label=source:'+name+' '):
@@ -180,7 +195,7 @@ def main() -> None:
         inputs = projection_inputs()
         report['checker_source_integrity'] = validate_checker_source()
         report['source_guard'] = source_guard()
-        version = command(['lake', 'env', 'lean', '--tstack=65536', '--version'],
+        version = command(['lake', 'env', 'lean', '--threads=1', '--tstack=65536', '--version'],
                           LOGS/'lean-version.log').splitlines()[-1].strip()
         if not re.search(r'version 4\.36\.0(?:,|\s)', version):
             raise ValueError('Wrong Lean toolchain for source projection: '+version)

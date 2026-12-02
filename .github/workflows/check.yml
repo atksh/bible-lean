@@ -21,6 +21,8 @@ jobs:
       matrix:
         os: [ubuntu-24.04, macos-15]
     runs-on: ${{ matrix.os }}
+    env:
+      LEAN_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -44,22 +46,62 @@ jobs:
                      "initialized_utc": datetime.now(timezone.utc).isoformat()}
           for name in ["portable-check.json", "reproduction.json", "meaning-verification.json"]:
               (evidence / name).write_text(json.dumps(pending, indent=2) + "\n")
-          for pattern in ["meaning-*.log", "reproduce-*.log"]:
+          for pattern in ["meaning-*.log", "reproduce-*.log", "resumable-*.log",
+                          "resumable-execution-profile.json"]:
               for path in evidence.glob(pattern):
                   path.unlink()
           identity = {key: pending[key] for key in ["workflow_run_id", "workflow_run_attempt", "commit", "initialized_utc"]}
           (evidence / "ci-run.json").write_text(json.dumps(identity, indent=2) + "\n")
           PYCI
+      - name: Check authenticated receipts and real-process resource controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -p 'test_verification_*.py' -v 2>&1 | tee evidence/resumable-python-tests.log
       - name: Prepare pinned tools and regenerate from bundled sources
         run: python3 scripts/dev.py setup
       - name: Require committed source and generated data to reproduce exactly
         run: git diff --exit-code -- BibleLean data analysis scripts lean-toolchain lakefile.toml lake-manifest.json
+      - name: Record actual resumable execution profile for coordinator review
+        shell: bash
+        run: |
+          set -euo pipefail
+          # setup-python's Linux build embeds its library RPATH. Start Python
+          # without its exported override; keep the verifier's rejection policy.
+          unset LD_LIBRARY_PATH
+          export ELAN_HOME="$GITHUB_WORKSPACE/.cache/development/elan"
+          export PATH="$ELAN_HOME/bin:$PATH"
+          python3 scripts/resumable_verify.py profile --output evidence/resumable-execution-profile.json 2>&1 | tee evidence/resumable-execution-profile.log
+      - name: Retain execution profile before later checks
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: resumable-profile-${{ matrix.os }}-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            evidence/ci-run.json
+            evidence/resumable-execution-profile.json
+            evidence/resumable-execution-profile.log
+          if-no-files-found: error
+          retention-days: 30
       - name: Check repository and source integrity
         run: python3 scripts/dev.py check
       - name: Check publication and checkpoint-restoration controls
         run: |
           python3 -m unittest discover -s tests -p 'test_public_repository.py'
           python3 -m unittest discover -s tests -p 'test_checkpoint_restore.py'
+      - name: Build finite-coverage and replay support
+        shell: bash
+        run: |
+          set -euo pipefail
+          export ELAN_HOME="$GITHUB_WORKSPACE/.cache/development/elan"
+          export PATH="$ELAN_HOME/bin:$PATH"
+          lake --rehash --no-cache build BibleLean.AuditSupport BibleLean.Verification.ExactCover 2>&1 | tee evidence/resumable-lean-build.log
+      - name: Check finite-coverage controls and fresh kernel replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          export ELAN_HOME="$GITHUB_WORKSPACE/.cache/development/elan"
+          export PATH="$ELAN_HOME/bin:$PATH"
+          lake env lean --threads=1 --tstack=65536 --trust=0 tests/VerificationExactCover.lean 2>&1 | tee evidence/resumable-lean-exact-cover.log
       - name: Check meaning AST, rejection controls and fresh kernel replay
         shell: bash
         run: |
@@ -77,5 +119,7 @@ jobs:
             evidence/reproduction.json
             evidence/meaning-verification.json
             evidence/meaning-*.log
+            evidence/resumable-execution-profile.json
+            evidence/resumable-*.log
           if-no-files-found: warn
           retention-days: 30

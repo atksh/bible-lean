@@ -20,6 +20,8 @@ not a current acceptance report.
 - [Proof, provenance, and completion policy](PROOF_POLICY.md): the preserved project rules.
 - [Persistent requirements](PROJECT_REQUIREMENTS.md): scope and completion conditions.
 - [Verification](VERIFICATION.md): gates, reports, and interpretation of evidence.
+- [Resumable verification](design/resumable-verification.md): authenticated finite work, cross-environment evidence, and mandatory final replay.
+- [Resumable verification implementation plan](exec-plans/active/resumable-verification.md): changes, measured validation, and remaining full-corpus acceptance.
 - [Roadmap](ROADMAP.md): research work and its acceptance criteria.
 
 ## Understand sources and meaning

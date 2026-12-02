@@ -27,13 +27,15 @@ Expanded-canon, witness, and other-tradition obligations remain in
 
 ## Verification state
 
-**No current full acceptance PASS is established.** The preceding full workflow
-ended in failure; available evidence did not establish its cause. English
-translation, privacy normalization, and generator changes produce a new input set,
-so prior scoped results cannot certify it. The full controller must complete for
-those exact inputs before full engineering acceptance can be reported.
+**No current full acceptance PASS is established.** The latest main inspected on
+2026-12-02 is `499593b979137c3a4d3a8fef4ea6d4d3ae49aba0`. Its visible Actions
+history contains portable checks and no full-verification run; deleted or
+unavailable history is not ruled out. The historical full-controller attempts
+below are partial local evidence. Changed verification inputs require their own
+validation and a complete input-bound controller result before full engineering
+acceptance can be reported.
 
-The current English inputs completed all **22 reproduction steps**, from
+The historical English baseline completed all **22 reproduction steps**, from
 2026-11-30 00:43:21 to 00:51:03 UTC, as recorded in
 `evidence/reproduction.json`. Source-preservation comparisons
 found `BibleLean/`, `sources/`, and `licenses/` byte-for-byte unchanged. The seven
@@ -44,7 +46,7 @@ acceptance remains pending for the final frozen inputs.
 The committed [scoped reproduction record](../evidence/public/english-reproduction.json)
 preserves these outcomes without local paths or raw execution logs.
 
-The frozen English inputs also passed the registered-meaning gate on
+That frozen English baseline also passed the registered-meaning gate on
 2026-11-30 at 02:14 UTC: nine bundles, 332 readings, and 722 clauses matched their
 compiled ASTs, all 18 rejection controls passed, and fresh replay checked 18,269
 project roots and 23,352 declarations. Philemon alternatives, semantic-quality
@@ -66,10 +68,52 @@ Every required chunk, export, replay, and later gate remains mandatory for full
 acceptance. The hosted full workflow uses the same lower concurrency.
 
 Portable contribution checks passed on both **Ubuntu 24.04 and macOS 15** for
-clean baseline `a756f173b49b64a7d12f931c03d509ca5e03f248` in workflow run
-`46343115773`. The final status-record update changes no fingerprinted proof,
-generator, or source input. Complete-corpus acceptance and independent human
-review remain pending.
+`499593b979137c3a4d3a8fef4ea6d4d3ae49aba0` in
+[workflow run 46347511859](https://github.com/atksh/bible-lean/actions/runs/46347511859).
+These successful baseline checks do not certify the subsequent resumable verifier
+changes or establish complete-corpus acceptance.
+
+### Resumable verification publication phase, 2026-12-02
+
+The changes are published for review in
+[pull request 1](https://github.com/atksh/bible-lean/pull/1). Platform jobs record
+fresh outcomes for each published commit. The
+[current scoped validation record](../evidence/public/resumable-verification.json)
+records **56 passing Python tests** after the process-cleanup correction
+(44 receipt/protocol and 12 resource tests, 4.724 seconds). Fresh Lean protocol
+execution completed in 12.961 seconds: 64 safe project roots, 35 named theorem reports, 1,840 replayed
+declarations, and the 377-declaration literal bootstrap. Reported axiom
+dependencies remain within `propext`, `Classical.choice`, and `Quot.sound`.
+The earlier 50-test result and prebuild remain historical records for their own
+pre-correction context; current platform completion and full acceptance are pending.
+
+The actual macOS run exposed a cleanup error: probing an owned process group with
+`killpg(group, 0)` raised `EPERM`, masking the original resource-limit or interrupt
+outcome. The correction preserves the original cause and observed process exit,
+and records unconfirmed cleanup as unknown. The receipt/resource tests now run
+immediately after report initialization, before tool download and regeneration;
+they use Python, OpenSSL and operating-system process observation without Lean.
+
+The pre-cleanup-fix input context also received two measured resource probes.
+Witness `C_084` exceeded the configured 7 GiB sampled-RSS budget after 177.091
+seconds. A full-controller attempt on the same frozen input context passed the
+registered meaning checks (nine bundles, 332 readings and 722 clauses), Philemon
+alternatives, semantic-quality and finite-work gates, then exceeded that budget
+during the first `C_000` build after 1,699.623 seconds, with zero completed witness
+chunks. These were supervisor policy stops, not established OS OOM events. They
+do not establish full acceptance or validate the subsequent cleanup correction;
+the public record preserves their input identity and telemetry.
+
+Finalization now streams receipt validation, keeping frozen envelope hashes while
+the controller runs and only the finite-certificate fields after revalidation.
+It does not retain all large receipt payloads alongside the aggregate process.
+Signature, evidence-byte, exact-inventory, axiom and fresh aggregate checks remain
+mandatory. Streaming and cleanup changes create new verification contexts: the three real units
+and moved-store controls from the earlier v3 review are historical results, not
+accepted receipts for the current modified inputs. A fresh approved plan and
+matching receipts are required. Complete leaf coverage, current cross-platform
+execution and final full acceptance remain pending; see the
+[resumable execution plan](exec-plans/active/resumable-verification.md).
 
 Read current aggregate verification (`evidence/verification.json`),
 meaning verification (`evidence/meaning-verification.json`), and
@@ -81,7 +125,10 @@ research-review documents describe only the versions and checks named in them.
 
 The [portable workflow](../.github/workflows/check.yml) targets Ubuntu 24.04 and
 macOS 15 and checks all 22 reproduction steps, exact generated output, repository
-integrity, and scoped meaning AST/rejection/replay behavior. The
+integrity, and scoped meaning AST/rejection/replay behavior. It additionally runs
+the receipt/resource suite and fresh Lean finite-coverage replay on both platforms,
+retaining logs and each actual execution profile for explicit coordinator approval.
+A captured profile is not automatically trusted and is not a completed unit. The
 [full workflow](../.github/workflows/full-verification.yml) separately runs complete
 acceptance, including the exact 203 normal audit labels and required controls.
 Neither workflow's success would remove unfinished interpretation or review work.
@@ -116,7 +163,9 @@ with a draft's small isolated registry.
 
 ## Next concrete work
 
-1. Reproduce current main and obtain an input-bound full-controller outcome.
+1. Validate the published resumable changes on both platforms, approve the exact
+   execution profiles, and obtain complete leaf coverage plus an input-bound
+   full-controller outcome without reducing any acceptance obligation.
 2. Inspect and repair the operator/First John drafts in separate restored directories.
 3. Integrate Jude with the complete registry, source spans, and alternatives intact;
    then address epistle assertion repair and Obadiah under their own criteria.

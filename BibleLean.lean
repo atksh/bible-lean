@@ -7,3 +7,4 @@ import BibleLean.Linguistics.HebrewLexicon
 import BibleLean.Linguistics.GreekLexicon
 import BibleLean.Linguistics.PackedSyntax
 import BibleLean.Meaning
+import BibleLean.Verification.ExactCover

@@ -316,7 +316,7 @@ def kernel_second_pass(root,lake):
         for record in report['books']:
             book=record['book'];path=Path(tmp)/(book+'.lean')
             write(path,'import BibleLean.Linguistics.HebrewTokens.B_'+book+'\nimport BibleLean.AuditSupport\n\nrun_cmd blAuditProject '+q('hebrew:'+book)+'\n')
-            p=subprocess.run([lake,'env','lean','--tstack=65536','--trust=0',str(path)],cwd=root,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+            p=subprocess.run([lake,'env','lean','--threads=1','--tstack=65536','--trust=0',str(path)],cwd=root,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
             if p.returncode:raise RuntimeError(p.stdout)
             record['kernel_audit']=parse_kernel_summary(p.stdout,book)
     report['format_version']=2;report['kernel_audit']='pass';report['trust_level']=0
@@ -358,7 +358,7 @@ def audit(root,lake,jobs,selected_book=None,audit_jobs=1):
                   'def main : IO Unit := do\n  let n ← BibleLean.Linguistics.HebrewLexicon.exportBooksJsonl '+
                   '#[BibleLean.Linguistics.HebrewTokens.B_'+book+'.book] '+q(str(target))+
                   '\n  IO.println n\n')
-            output=command(['env','lean','--tstack=65536','--trust=0','--run',str(exporter)])
+            output=command(['env','lean','--threads=1','--tstack=65536','--trust=0','--run',str(exporter)])
             kernel=parse_kernel_summary(output,book)
             result=verify_export(root,target,book)
             result['kernel_audit']=kernel
@@ -369,7 +369,7 @@ def audit(root,lake,jobs,selected_book=None,audit_jobs=1):
     # Each worker owns its source driver and export file until comparison completes.
     with concurrent.futures.ThreadPoolExecutor(max_workers=audit_jobs)as ex:
         results=list(ex.map(audit_book,books))
-    report={'format_version':2,'status':'pass','kernel_audit':'pass','trust_level':0,'lean_version':command(['env','lean','--tstack=65536','--version']).strip(),
+    report={'format_version':2,'status':'pass','kernel_audit':'pass','trust_level':0,'lean_version':command(['env','lean','--threads=1','--tstack=65536','--version']).strip(),
             'parallel_audit_jobs':audit_jobs,
             'book_count':len(results),'records_compared':sum(r['records_compared']for r in results),
             'books':results,'proof_scope':'Typed morphology decoding; Fin bounds for every lemma/code reference; exact batch lengths.',
