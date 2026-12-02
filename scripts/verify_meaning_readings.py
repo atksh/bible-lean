@@ -238,7 +238,7 @@ def negative_controls(root: Path, temporary: Path):
     }
     for name,(source,needles) in fixtures.items():
         path=temporary/(name+".lean");path.write_text(source)
-        proc=subprocess.run(["lake","env","lean","--tstack=65536","--trust=0",str(path)],cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+        proc=subprocess.run(["lake","env","lean","--threads=1","--tstack=65536","--trust=0",str(path)],cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
         (root/"evidence"/("meaning-negative-"+name+".log")).write_text(proc.stdout)
         if proc.returncode==0 or any(n not in proc.stdout for n in needles):
             raise ValueError("Did not obtain the expected Lean rejection for "+name+":\n"+proc.stdout[-3000:])
@@ -260,7 +260,7 @@ def main():
         controller=full_controller(root)
         report["checker_source_integrity"]=controller.validate_checker_source()
         report["source_guard"]=controller.source_guard()
-        version=run(root,"lean-version",["lake","env","lean","--version"]).strip()
+        version=run(root,"lean-version",["lake","env","lean","--threads=1","--version"]).strip()
         if not re.search(r"version 4\.36\.0(?:,|\s)",version):
             raise ValueError("Wrong Lean toolchain: "+version)
         report["lean_version"]=version
@@ -277,7 +277,7 @@ def main():
         run(root,"build",["lake","build","BibleLean.Meaning","BibleLean.AuditSupport"])
         with tempfile.TemporaryDirectory(prefix="bible-meaning-check-") as folder:
             temporary=Path(folder);export_path=temporary/"compiled-readings.json"
-            run(root,"compiled-export",["lake","env","lean","--tstack=65536","--run","scripts/ExportMeaning.lean",str(export_path)])
+            run(root,"compiled-export",["lake","env","lean","--threads=1","--tstack=65536","--run","scripts/ExportMeaning.lean",str(export_path)])
             actual=read_json(export_path);expected=expected_export(root)
             discrepancy=first_difference(expected,actual)
             if discrepancy:raise ValueError("Compiled meaning differs from input AST: "+discrepancy)
@@ -289,7 +289,7 @@ def main():
             report["negative_controls"]=negative_controls(root,temporary)
             audit=temporary/"MeaningAudit.lean"
             audit.write_text('import BibleLean.Meaning\nimport BibleLean.Meaning.Readings\nimport BibleLean.AuditSupport\nset_option maxRecDepth 100000\nset_option maxHeartbeats 0\nrun_cmd blAuditProject "meaning:all"\n')
-            output=run(root,"fresh-kernel-replay",["lake","env","lean","--tstack=65536","--trust=0",str(audit)])
+            output=run(root,"fresh-kernel-replay",["lake","env","lean","--threads=1","--tstack=65536","--trust=0",str(audit)])
             summaries=re.findall(r"AUDIT_PASS[^\n]*",output)
             if len(summaries)!=1 or "label=meaning:all" not in summaries[0].split() or "fresh_kernel_replay=true" not in summaries[0] or "replay_scope=project_safe_roots_and_complete_dependencies" not in summaries[0] or "kernel_literal_bootstrap=true" not in summaries[0].split():
                 raise ValueError("Meaning replay does not have the required complete fresh scope")

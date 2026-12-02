@@ -14,6 +14,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -73,6 +74,8 @@ def source_guard():
 
 
 def command(args, log, allow_failure=False):
+    if args[:2] == ["lake", "build"]:
+        args = ["lake", "--rehash", "--no-cache", *args[1:]]
     with log.open("w", encoding="utf-8") as stream:
         stream.write("$ " + " ".join(args) + "\n")
         stream.flush()
@@ -124,8 +127,15 @@ def expected_records(raw, manifest):
     return by_node
 
 
-def build_and_export(chunk, expected):
+def build_and_export(chunk, expected, retain_evidence=False):
     name = chunk["module"].rsplit(".", 1)[-1]
+    from verification_receipts import restored_result
+    restored = restored_result(ROOT, "witness:" + name)
+    if restored is not None:
+        # All still imports every chunk. Rebuild absent local binaries with the
+        # caller's bounded worker count; never import foreign native artifacts.
+        command(["lake", "build", chunk["module"]], LOGS / (name + "-resume-local-build.log"))
+        return restored
     began = time.monotonic()
     _, output = command(["lake", "build", chunk["module"]], LOGS / (name + "-build.log"))
     newly_compiled = "Built " + chunk["module"] in output
@@ -143,7 +153,7 @@ def main : IO Unit := do
         raw_output = Path(directory) / "compiled.jsonl"
         error_log = LOGS / (name + "-export.log")
         with raw_output.open("w", encoding="utf-8") as out, error_log.open("w", encoding="utf-8") as err:
-            process = subprocess.run(["lake", "env", "lean", "--tstack=65536", "--run", str(path)],
+            process = subprocess.run(["lake", "env", "lean", "--threads=1", "--tstack=65536", "--run", str(path)],
                                      cwd=ROOT, stdout=out, stderr=err, text=True)
         require(process.returncode == 0, "compiled witness export failed: " + name)
         with raw_output.open(encoding="utf-8") as stream:
@@ -153,8 +163,17 @@ def main : IO Unit := do
                 require(digest(actual["raw_xml"].encode("utf-8")) == actual["fragment_sha256"],
                         "compiled witness XML bytes differ from fragment digest")
                 compared += 1
+        retained = {}
+        if retain_evidence:
+            target = LOGS / (name + "-export.jsonl")
+            shutil.copyfile(raw_output, target)
+            driver_path = LOGS / (name + "-export.lean")
+            driver_path.write_text(driver, encoding="utf-8")
+            retained = {"export_file": target.relative_to(ROOT).as_posix(),
+                        "export_sha256": digest(target.read_bytes()),
+                        "export_driver_file": driver_path.relative_to(ROOT).as_posix()}
     require(compared == chunk["units"], "compiled witness export count differs")
-    return {"module": chunk["module"], "status": "PASS", "units": compared,
+    return {"module": chunk["module"], "status": "PASS", "units": compared, **retained,
             "source_build_command_passed": True, "new_source_compilation": newly_compiled,
             "cached_build_reused": not newly_compiled, "compiled_export_roundtrip": True,
             "generated_sha256": chunk["generated_sha256"],
@@ -162,6 +181,29 @@ def main : IO Unit := do
             "elapsed_seconds": round(time.monotonic() - began, 3),
             "logs": {"build": str((LOGS / (name + "-build.log")).relative_to(ROOT)),
                      "export": str(error_log.relative_to(ROOT))}}
+
+
+def verify_chunk_for_receipt(chunk, expected):
+    """An individually reusable witness needs replay in addition to its export."""
+    result = build_and_export(chunk, expected, retain_evidence=True)
+    name = chunk["module"].rsplit(".", 1)[-1]
+    driver = '\n'.join([
+        'import ' + chunk['module'], 'import BibleLean.AuditSupport',
+        'set_option maxRecDepth 100000', 'set_option maxHeartbeats 0',
+        'run_cmd blAuditProject "witness:chunk:' + name + '"', ''])
+    path = LOGS / (name + '-audit.lean')
+    path.write_text(driver, encoding='utf-8')
+    log = LOGS / (name + '-audit.log')
+    _, output = command(['lake', 'env', 'lean', '--threads=1', '--tstack=65536', '--trust=0', str(path)], log)
+    summaries = re.findall(r'AUDIT_PASS[^\n]*', output)
+    require(len(summaries) == 1 and summaries[0].startswith('AUDIT_PASS label=witness:chunk:' + name + ' '),
+            'Missing individual witness replay')
+    checked = require_literal_bootstrap(summaries[0], output)
+    result['audit_driver_file'] = path.relative_to(ROOT).as_posix()
+    result['unit_kernel_audit'] = {'fresh_kernel_replay': True, 'audit_summary': summaries[0],
+                                   'per_theorem_axioms': checked['per_theorem_axioms'],
+                                   'logs': {'audit': log.relative_to(ROOT).as_posix()}}
+    return result
 
 
 def audit_all(manifest):
@@ -186,7 +228,7 @@ run_cmd blAuditProject "witness:all"
     with tempfile.TemporaryDirectory(prefix="biblelean-witness-audit-") as directory:
         path = Path(directory) / "Audit.lean"
         path.write_text(driver, encoding="utf-8")
-        _, output = command(["lake", "env", "lean", "--tstack=65536", "--trust=0", str(path)], LOGS / "all-audit.log")
+        _, output = command(["lake", "env", "lean", "--threads=1", "--tstack=65536", "--trust=0", str(path)], LOGS / "all-audit.log")
     summaries = re.findall(r"AUDIT_PASS[^\n]*", output)
     require(len(summaries) == 1 and summaries[0].startswith("AUDIT_PASS label=witness:all "),
             "missing aggregate witness audit")
@@ -224,7 +266,7 @@ def main():
         report["input_sha256"] = inputs
         report["checker_source_integrity"] = validate_checker_source()
         report["source_guard"] = source_guard()
-        _, version = command(["lake", "env", "lean", "--version"], LOGS / "lean-version.log")
+        _, version = command(["lake", "env", "lean", "--threads=1", "--version"], LOGS / "lean-version.log")
         require(re.search(r"version 4\.36\.0(?:,|\s)", version) is not None, "wrong witness Lean version")
         report["lean_version"] = version.splitlines()[-1]
         command([sys.executable, "scripts/generate_witness_lean.py", "--check"], LOGS / "generation-check.log")

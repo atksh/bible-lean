@@ -2,6 +2,9 @@ name = "bible-lean"
 version = "0.3.0"
 defaultTargets = ["BibleLean"]
 weakLeanArgs = ["--tstack=65536"]
+# Limit the compiler's ordinary worker pool, not the total number of OS threads.
+# Lake's own runtime pool is separately pinned by the resumable runner.
+moreLeanArgs = ["--threads=1"]
 
 [[lean_lib]]
 name = "BibleLean"

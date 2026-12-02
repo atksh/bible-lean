@@ -153,6 +153,8 @@ def source_guard(paths: list[Path]) -> dict:
 
 
 def run_logged(name: str, args: list[str]) -> str:
+    if len(args) > 1 and args[1] == 'build':
+        args = [args[0], '--rehash', '--no-cache', *args[1:]]
     path = LOGS / (name + '.log')
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('w', encoding='utf-8') as output:
@@ -361,6 +363,10 @@ def discard_book_artifacts(book: dict) -> dict:
 
 
 def verify_book(lake: str, book: dict, shards: list[dict], discard_artifacts: bool = False) -> dict:
+    from verification_receipts import restored_result
+    restored = restored_result(ROOT, 'syntax:' + book['book'])
+    if restored is not None:
+        return restored
     started = time.monotonic()
     key = book['module'].rsplit('.', 1)[1]
     check_fingerprint(book)
@@ -371,7 +377,7 @@ def verify_book(lake: str, book: dict, shards: list[dict], discard_artifacts: bo
         audit_raw = audit_driver(book)
         audit_path.write_text(audit_raw, encoding='utf-8')
         audit = run_logged(key + '-audit',
-                           [lake, 'env', 'lean', '--tstack=65536', '--trust=0', str(audit_path)])
+                           [lake, 'env', 'lean', '--threads=1', '--tstack=65536', '--trust=0', str(audit_path)])
         summaries = re.findall(r'^.*?\bAUDIT_PASS\b[^\n]*', audit, flags=re.MULTILINE)
         if len(summaries) != 1:
             raise ValueError('Expected one successful kernel axiom audit for ' + key)
@@ -385,7 +391,7 @@ def verify_book(lake: str, book: dict, shards: list[dict], discard_artifacts: bo
         export_path.write_text(export_raw, encoding='utf-8')
         output_path = temp / 'compiled-syntax.jsonl'
         output = run_logged(key + '-export',
-                            [lake, 'env', 'lean', '--tstack=65536', '--run', str(export_path), str(output_path)])
+                            [lake, 'env', 'lean', '--threads=1', '--tstack=65536', '--run', str(export_path), str(output_path)])
         counts = re.findall(r'^SYNTAX_EXPORT_PASS sentences=([0-9]+)$', output, flags=re.MULTILINE)
         if counts != [str(book['sentences'])]:
             raise ValueError('Unexpected runtime export count for ' + key)
@@ -467,7 +473,7 @@ def main() -> int:
                 raise ValueError('Source changed during preflight: ' + relative)
             fingerprints[relative] = digest
         write_report(report)
-        version_log = run_logged('lean-version', [lake, 'env', 'lean', '--tstack=65536', '--version'])
+        version_log = run_logged('lean-version', [lake, 'env', 'lean', '--threads=1', '--tstack=65536', '--version'])
         version_lines = [line for line in version_log.splitlines() if line.startswith('Lean ')]
         if len(version_lines) != 1 or not re.search(r'version 4\.36\.0(?:,|\s)', version_lines[0]):
             raise RuntimeError('Expected Lean 4.36.0: ' + version_log[-500:])

@@ -1,0 +1,233 @@
+{
+  "schema": "bible-lean-resumable-scoped-record-v1",
+  "observed_date": "2026-12-02",
+  "status": "SCOPED_CHECKS_PASS_FULL_ACCEPTANCE_NOT_ESTABLISHED",
+  "full_acceptance": false,
+  "base_commit": "499593b979137c3a4d3a8fef4ea6d4d3ae49aba0",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "tested_source_sha256": {
+    "BibleLean.lean": "348e68ebff3dbbfa7a60164fc343ed0d5c9d4bbe081974199cdb1b12a4ef4658",
+    "BibleLean/Verification/ExactCover.lean": "c8605908fbc461608115c86725fdc72ba79829f5a45bbb15f915e3d008331135",
+    "lakefile.toml": "636ac00c2ee0c247fd03757113081c851314aa0bec302856fc3f6b9c07989e6f",
+    "scripts/generate_greek_tokens.py": "59ff317ca1ce8be9af8a1f5e06d41a9a6a6066027b9b7a8bcb7c690cff9ede8e",
+    "scripts/generate_hebrew_tokens.py": "07a7a1397b5f3727bdbbd012fcdc1a952c375b4f1e0126d0e9b9f2c98f3eb3a5",
+    "scripts/resumable_verify.py": "4a3996566d14810604bff42c508f110a166d062af67b582deb953f3498f6161d",
+    "scripts/verification_receipts.py": "24b03b4f44bf3d7238b2488812b39ac86fc03c0d28b964bef098c6fdcea6760d",
+    "scripts/verification_resources.py": "7554b2f2ab95b2363281ce151523d88cd0a0ecc3d2017155118323003ffb6dec",
+    "scripts/verify.py": "980c5604460e1a045d4da8a7814a4f357df04abe43e47e4260c8159bbb589c0e",
+    "scripts/verify_full_source_projection.py": "04c330447adc8585ec44b7a018cab2810e63d3f87f6d465ea7e0629b3994a05e",
+    "scripts/verify_meaning_readings.py": "06a84ca7a564f3e1fb219d37e9e31670f3e8c7559fa926714c907acfccb0f607",
+    "scripts/verify_syntax_trees.py": "cfda91b62099e205929cf511d3fd778d07bf9c46b92b9a816be9396fce289ea1",
+    "scripts/verify_witness_lean.py": "7460a91b83e4b3f2b9796eba135f4ac428f4d900348d2e31f76d3f2e1c792a7d",
+    "tests/VerificationExactCover.lean": "42e8df608fbee908c58e2b8664e487e7b936971ee1b46ab079eb04ae998116a9",
+    "tests/test_verification_receipts.py": "f433b9d8aee69414930817112a8298f22717ef606a21a914fe859b75a21cec51",
+    "tests/test_verification_resources.py": "6ddb2069cb66643aa040ccf82f603911374bb0461b69ef65b9469131923ae78e"
+  },
+  "verification_input_files": 6511,
+  "verification_input_map_sha256": "97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8",
+  "inventory": {
+    "leaf_units": 218,
+    "witness_chunks": 86,
+    "witness_units": 21975,
+    "syntax_books": 66,
+    "source_books": 66,
+    "source_chapters": 1189,
+    "original_required_replay_labels": 203,
+    "final_certificate_slots": 219
+  },
+  "current_local_validation": {
+    "platform": "Linux:x86_64",
+    "python_tests": {
+      "status": "PASS",
+      "tests": 50,
+      "seconds": 3.598,
+      "command": "python3 -m unittest discover -s tests -p 'test_verification_*.py' -v",
+      "log_sha256": "7cf1af8a50c7fa034b6667b69c38079b2681c350edf9a07638311a3bb16a3bef"
+    },
+    "lean_coverage": {
+      "status": "PASS",
+      "command": "lake env lean --threads=1 --tstack=65536 --trust=0 tests/VerificationExactCover.lean",
+      "audit_summary": "AUDIT_PASS label=verification-exact-cover project_declarations=64 all_safe_roots=64 theorems=35 runtime_helpers_excluded=0 actual_axioms=[propext,Classical.choice,Quot.sound] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=1840 replayed_theorems=783 replayed_project_roots=64 replay_input_declarations=1839 replay_environment_declarations=212637 replay_axioms=[propext,Classical.choice,Quot.sound] replay_runtime_excluded=1091 replay_partial_excluded=3117 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=421 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=377 kernel_literal_checked_declarations=377 replay_remaining_input_declarations=1462 full_private_imports=true private_project_roots=0 replay_engine=Lean.Kernel.Environment.replay replay_lean_version=4.36.0 per_theorem_axiom_reports=35 axiom_report_method=reverse_reachability_over_checked_closure",
+      "per_theorem_axiom_reports": 35,
+      "log_sha256": "0e921279fe9b2acb82cbbfb3081a4973decd3aafb377577ab961a4d030f3b5fa",
+      "full_corpus_execution": false
+    },
+    "coordinator_memory_regression": "The object-lifetime test passes with streamed authenticated receipts and fails with the former full-list implementation; all signature, raw-log and per-theorem axiom checks precede metadata reduction.",
+    "lean_prebuild": {
+      "status": "PASS",
+      "command": "lake --rehash --no-cache build BibleLean.Verification.ExactCover BibleLean.AuditSupport",
+      "seconds": 5.158
+    },
+    "execution_profile": {
+      "execution": {
+        "binaries": {
+          "lake": "42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2",
+          "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00"
+        },
+        "checker": {
+          "allowed_transitive_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "binary_source_correspondence_proved": false,
+          "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "file_sha256": {
+            "project:licenses/lean4checker-LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+            "toolchain:src/lean/Lean/Environment.lean": "e7b97a029388b84c3f69c58e8df9e30064415e34a863781e1843e8c6c15e0e8f",
+            "toolchain:src/lean/Lean/Expr.lean": "c2483cdc2c5d7444b27b2e4018444b271f1d32571d6740a05946b8d7fe07222b",
+            "toolchain:src/lean/Lean/Replay.lean": "251ed00e1cedd95c5d1fc4104ac191beb1de618abbc2fc49319ff0e37d139329",
+            "toolchain:src/lean/Lean/Util/FoldConsts.lean": "bc3748d1faae55d11cc0fcf3e9d74935c01187c499d36ceadffcb0df46bbfbf3",
+            "toolchain:src/lean/LeanChecker.lean": "4a406b8ed95da0377206600b7b00a03bedc05102c0fadad641ffe0bfdb95122f"
+          },
+          "implementation": "Lean.Kernel.Environment.replay",
+          "independent_kernel_implementation": false,
+          "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+          "reference_source_sha256": {
+            "src/kernel/inductive.cpp": "a1c4abb566eeb7c230567b246daeeb85c0a6ed99ddfde50fa4fc1e46d84cb247",
+            "src/kernel/type_checker.cpp": "c6e8c2e7aa6d76efcc7b6d79cc8030496ab084de212c7e224cd3d655f38edc8e"
+          },
+          "repository": "https://github.com/leanprover/lean4",
+          "scope": "fixed built-in replay/import/dependency source; private import information is restored before replay",
+          "status": "PASS",
+          "toolchain": "leanprover/lean4:v4.36.0"
+        },
+        "dependency_policy": "empty-package-lock-and-directory",
+        "flags": [
+          "--tstack=65536",
+          "--trust=0",
+          "--threads=1",
+          "lake --rehash --no-cache",
+          "LEAN_NUM_THREADS=1"
+        ],
+        "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "openssl_binary_sha256": "238d03b1d3a7f5aa3c9cf8171d483a32c227df0f5a606a55ab31f154c8aa60be",
+        "platform": "Linux:x86_64",
+        "python": "3.12.16",
+        "python_binary_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+        "runtime_files": 15626,
+        "runtime_sha256": "e84b3fa7efb5105653e27e82a2f73e5ed0ac1b82dcf1ce2f92c3f5db8bccf001"
+      },
+      "schema": "bible-lean-execution-profile-v1"
+    }
+  },
+  "prior_review_evidence": {
+    "date": "2026-12-01",
+    "candidate_tree": "eae2cbf9322ed031b8b1a554ab92a5b12bac615d",
+    "patch_sha256": "8958b19f00611612da309fd7715831b6025cf84fdc5f60b8c3595c443588d4df",
+    "plan_sha256": "bb749bb69f922298f71a4da965e7b8d1eec21e22ee0e767395b038da5f3693a1",
+    "verification_input_map_sha256": "9b5120fe92dc66b573fe95af8bbcf20de85de9e04068884bd3a76971ebd148bd",
+    "completed_units": [
+      {
+        "unit": "witness:C_050",
+        "status": "UNIT_VERIFIED",
+        "wall_seconds": 92.201,
+        "maximum_sampled_rss_bytes": 4211429376,
+        "source_guard_project_modules": 4,
+        "counts": {
+          "units": 256
+        },
+        "new_source_compilation": true,
+        "cached_build_reused": false,
+        "fresh_kernel_replay": true
+      },
+      {
+        "unit": "syntax:3John",
+        "status": "UNIT_VERIFIED",
+        "wall_seconds": 34.96,
+        "maximum_sampled_rss_bytes": 3936903168,
+        "source_guard_project_modules": 12,
+        "counts": {
+          "sentences": 21,
+          "nodes": 696,
+          "lexical_tokens": 219
+        },
+        "new_source_compilation": null,
+        "cached_build_reused": null,
+        "fresh_kernel_replay": true
+      },
+      {
+        "unit": "source:3John",
+        "status": "UNIT_VERIFIED",
+        "wall_seconds": 52.831,
+        "maximum_sampled_rss_bytes": 4153118720,
+        "source_guard_project_modules": 9,
+        "counts": {
+          "verses": 15,
+          "word_tokens": 219,
+          "chapter_count": 1
+        },
+        "new_source_compilation": null,
+        "cached_build_reused": null,
+        "fresh_kernel_replay": true
+      }
+    ],
+    "merge_and_resume": {
+      "context": "bb749bb69f922298f71a4da965e7b8d1eec21e22ee0e767395b038da5f3693a1",
+      "steps": [
+        {
+          "step": "merge",
+          "returncode": 0,
+          "expected_returncode": 0,
+          "wall_seconds": 3.639
+        },
+        {
+          "step": "resume",
+          "returncode": 0,
+          "expected_returncode": 0,
+          "wall_seconds": 7.118
+        },
+        {
+          "step": "duplicate-merge-rejection",
+          "returncode": 1,
+          "expected_returncode": 1,
+          "wall_seconds": 2.985
+        },
+        {
+          "step": "incomplete-finalization-rejection",
+          "returncode": 1,
+          "expected_returncode": 1,
+          "wall_seconds": 3.054
+        },
+        {
+          "step": "stale-policy-plan-rejection",
+          "returncode": 1,
+          "expected_returncode": 1,
+          "wall_seconds": 0.129
+        }
+      ],
+      "moved_store_reuse": true,
+      "accepted_units": 3,
+      "required_units": 218,
+      "full_acceptance": false,
+      "incomplete_finalization_started_controller": false,
+      "controller_report_unchanged": true,
+      "reused_store_new_unit_attempts": 0
+    },
+    "acceptance_for_current_inputs": false,
+    "reuse_limit": "The coordinator source changed after this review. The original demonstration private key is absent from the review archive. Historical receipts remain observations for their pinned plan and cannot be relabeled as current acceptance."
+  },
+  "observed_baseline_ci": {
+    "run_id": 46347511859,
+    "commit": "499593b979137c3a4d3a8fef4ea6d4d3ae49aba0",
+    "conclusion": "success",
+    "platforms": [
+      "ubuntu-24.04",
+      "macos-15"
+    ],
+    "url": "https://github.com/atksh/bible-lean/actions/runs/46347511859",
+    "full_controller": false
+  },
+  "current_complete_controller": {
+    "status": "NOT_RUN",
+    "full_acceptance": false
+  },
+  "remaining_obligations": [
+    "Run all 218 authenticated units under the final pinned plan.",
+    "Complete the original controller, every aggregate fresh replay, exact 203-label inventory and all negative controls.",
+    "Measure largest leaf and final aggregate resource requirements separately.",
+    "Complete a real multi-platform campaign before claiming executed cross-platform receipt integration."
+  ],
+  "source_independence": "Repository records and GitHub artifacts originate from this project and platform. Local results are measurements from one Linux environment. Three independent primary execution attestations are unavailable; different files are not counted as independent producers."
+}

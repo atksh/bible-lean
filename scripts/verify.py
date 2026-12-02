@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 import hashlib
 import itertools
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -74,7 +75,7 @@ def validate_checker_source(root: Path = ROOT) -> dict:
     if not lake:
         raise ValueError('lake is not on PATH for checker source validation')
     def lean_output(option):
-        result=subprocess.run([lake,'env','lean',option],cwd=root,
+        result=subprocess.run([lake,'env','lean','--threads=1',option],cwd=root,
             stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
         if result.returncode:
             raise ValueError('Cannot inspect the selected Lean toolchain: '+result.stderr[-2000:])
@@ -167,7 +168,7 @@ def require_literal_bootstrap(summary: str, audit_output: str | None = None) -> 
     return result
 
 def check_per_theorem_axiom_controls() -> dict:
-    output=run('per-theorem-axiom-controls',['lake','env','lean','--tstack=65536','--trust=0',
+    output=run('per-theorem-axiom-controls',['lake','env','lean','--threads=1','--tstack=65536','--trust=0',
         'tests/PerTheoremAxiomReports.lean'])
     summaries=re.findall(r'AUDIT_PASS[^\n]*',output)
     if len(summaries)!=1:raise ValueError('Per-theorem axiom control did not finish a fresh audit')
@@ -377,7 +378,7 @@ def run(name: str, args: list[str]) -> str:
 
 def check_replay_rejects_invalid_body() -> dict:
     """A specific malformed proof must fail in the kernel, not in test setup."""
-    result=subprocess.run(['lake','env','lean','--tstack=65536','--trust=0',
+    result=subprocess.run(['lake','env','lean','--threads=1','--tstack=65536','--trust=0',
         'tests/ReplayRejectsInvalidBody.lean'],cwd=ROOT,
         stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
     (EVIDENCE/'kernel-replay-negative.log').write_text(result.stdout,encoding='utf-8')
@@ -392,7 +393,7 @@ def check_replay_rejects_invalid_body() -> dict:
             'log':'evidence/kernel-replay-negative.log'}
 
 def check_replay_kernel_literals() -> dict:
-    output=run('kernel-literal-replay',['lake','env','lean','--tstack=65536',
+    output=run('kernel-literal-replay',['lake','env','lean','--threads=1','--tstack=65536',
         '--trust=0','tests/ReplayKernelLiterals.lean'])
     summaries=re.findall(r'AUDIT_PASS[^\n]*',output)
     if (len(summaries)!=1 or 'label=kernel-literals' not in summaries[0].split()
@@ -409,10 +410,10 @@ def check_replay_module_boundaries() -> dict:
     output_dir.mkdir(parents=True,exist_ok=True)
     for name in ['ReplayModuleFixture','ReplayModuleInvalidFixture']:
         run('kernel-module-'+name+'-build',[
-            'lake','env','lean','--tstack=65536','--trust=0','-o',
+            'lake','env','lean','--threads=1','--tstack=65536','--trust=0','-o',
             str(output_dir/(name+'.olean')),'tests/'+name+'.lean'])
     positive=run('kernel-module-private-positive',[
-        'lake','env','lean','--tstack=65536','--trust=0','tests/ReplayModuleBoundaries.lean'])
+        'lake','env','lean','--threads=1','--tstack=65536','--trust=0','tests/ReplayModuleBoundaries.lean'])
     summaries=re.findall(r'AUDIT_PASS[^\n]*',positive)
     if len(summaries)!=1 or not summaries[0].startswith('AUDIT_PASS label=module-private '):
         raise RuntimeError('Module/private positive control lacks its exact replay marker')
@@ -421,7 +422,7 @@ def check_replay_module_boundaries() -> dict:
             for part in summaries[0].split() if '=' in part}
     if int(fields['private_project_roots'])<2 or int(fields['all_safe_roots'])<4:
         raise RuntimeError('Module/private control omitted private proof/data roots')
-    negative=subprocess.run(['lake','env','lean','--tstack=65536','--trust=0',
+    negative=subprocess.run(['lake','env','lean','--threads=1','--tstack=65536','--trust=0',
         'tests/ReplayRejectsPrivateImport.lean'],cwd=ROOT,
         stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
     (EVIDENCE/'kernel-module-private-negative.log').write_text(negative.stdout,encoding='utf-8')
@@ -516,21 +517,21 @@ def source_guard() -> dict:
             'module_inventory_scope':'Static import coverage; kernel replay and named theorem coverage are checked separately.',
             'note':'Compiler-generated runtime helpers are distinct from authored unsafe code.'}
 
-def input_fingerprints() -> dict[str,str]:
+def input_fingerprints(root: Path = ROOT) -> dict[str,str]:
     """Bind one verification run to the exact proof, importer and source inputs."""
-    paths={ROOT/'BibleLean.lean',ROOT/'Audit.lean',ROOT/'Main.lean',
-           ROOT/'lean-toolchain',ROOT/'lakefile.toml',ROOT/'lake-manifest.json',ROOT/'.gitattributes'}
-    paths.update((ROOT/'BibleLean').rglob('*.lean'))
-    paths.update((ROOT/'tests').glob('*.lean'))
-    paths.update((ROOT/'scripts').glob('*.py'))
-    paths.update((ROOT/'scripts').glob('*.lean'))
-    paths.update((ROOT/'analysis').glob('*.py'))
-    paths.update(p for p in (ROOT/'data/meaning').rglob('*') if p.is_file())
-    paths.update(p for p in (ROOT/'data/canon').rglob('*') if p.is_file())
-    paths.update(p for p in (ROOT/'data/witnesses').rglob('*') if p.is_file())
-    paths.update(p for p in (ROOT/'data/religions').rglob('*') if p.is_file())
-    paths.update(p for p in (ROOT/'sources').rglob('*') if p.is_file())
-    paths.update(p for p in (ROOT/'licenses').rglob('*') if p.is_file())
+    paths={root/'BibleLean.lean',root/'Audit.lean',root/'Main.lean',
+           root/'lean-toolchain',root/'lakefile.toml',root/'lake-manifest.json',root/'.gitattributes'}
+    paths.update((root/'BibleLean').rglob('*.lean'))
+    paths.update((root/'tests').glob('*.lean'))
+    paths.update((root/'scripts').glob('*.py'))
+    paths.update((root/'scripts').glob('*.lean'))
+    paths.update((root/'analysis').glob('*.py'))
+    paths.update(p for p in (root/'data/meaning').rglob('*') if p.is_file())
+    paths.update(p for p in (root/'data/canon').rglob('*') if p.is_file())
+    paths.update(p for p in (root/'data/witnesses').rglob('*') if p.is_file())
+    paths.update(p for p in (root/'data/religions').rglob('*') if p.is_file())
+    paths.update(p for p in (root/'sources').rglob('*') if p.is_file())
+    paths.update(p for p in (root/'licenses').rglob('*') if p.is_file())
     for name in ['data/corpus.jsonl','data/corpus_manifest.json','data/age_extraction.json',
                  'data/full_source_projection/manifest.json',
                  'data/hebrew_morphology/source_reference_snapshot.json',
@@ -539,8 +540,8 @@ def input_fingerprints() -> dict[str,str]:
                  'data/greek_morphology/manifest.json',
                  'data/greek_morphology/lean_tokens_manifest.json',
                  'data/syntax/manifest.json','data/syntax/lean-trees.json']:
-        paths.add(ROOT/name)
-    return {p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
+        paths.add(root/name)
+    return {p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
             for p in sorted(paths)}
 
 def validate_semantic_quality(quality: dict, meaning: dict, fingerprints: dict) -> dict:
@@ -598,7 +599,7 @@ def check_finite_meaning_work(quality: dict, fingerprints: dict) -> dict:
         controls.get('controls')!=15 or len(controls.get('cases',[]))!=15 or
         any(case.get('passed') is not True for case in controls['cases'])):
         raise ValueError('Finite work-list rejection controls are incomplete')
-    run('finite-meaning-work',['lake','env','lean','--run',
+    run('finite-meaning-work',['lake','env','lean','--threads=1','--run',
         'scripts/CheckFiniteMeaning.lean',str(ROOT)])
     path=EVIDENCE/'finite-meaning-work.json'
     finite=json.loads(path.read_text())
@@ -642,7 +643,7 @@ def check_finite_meaning_work(quality: dict, fingerprints: dict) -> dict:
     expected_status='AUDITED_COMPLETE_FOR_SUPPLIED_CORPUS' if finite['complete'] else 'AUDITED_INCOMPLETE'
     if finite.get('status')!=expected_status:
         raise ValueError('Finite audit completion status is misleading')
-    gate=subprocess.run(['lake','env','lean','--run','scripts/CheckFiniteMeaning.lean',
+    gate=subprocess.run(['lake','env','lean','--threads=1','--run','scripts/CheckFiniteMeaning.lean',
         str(ROOT),'--require-complete'],cwd=ROOT,stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,text=True)
     (EVIDENCE/'finite-meaning-completion-gate.log').write_text(gate.stdout)
@@ -779,11 +780,20 @@ def main() -> None:
         raise RuntimeError('lake is not on PATH. Install the pinned Lean toolchain with elan first.')
     report={'format_version':3,'started_utc':datetime.now(timezone.utc).isoformat(),
             'requested_toolchain':(ROOT/'lean-toolchain').read_text().strip(), 'status':'running'}
+    if os.environ.get('BIBLE_LEAN_FINALIZATION_ID'):
+        report['finalization_id']=os.environ['BIBLE_LEAN_FINALIZATION_ID']
     (EVIDENCE/'verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     for artifact in ['finite-meaning-work.json','finite-work-controls.json','per-theorem-axioms.json']:
         invalidate_report('evidence/'+artifact,'current-input full acceptance')
     (EVIDENCE/'finite-meaning-work-queue.jsonl').write_text('')
     fingerprints=input_fingerprints()
+    from verification_receipts import resume_session, inventory
+    resumed=resume_session(ROOT)
+    if resumed is not None:
+        report['resumable_verification']={
+            'context':resumed.context,'authenticated_work_units':len(resumed.receipt_hashes()),
+            'native_caches_imported':False,'aggregate_replays_required_on_final_host':True,
+            'individual_replay_provenance':'Authenticated workers; every reused result retains its receipt identity.'}
     report['checker_source_integrity']=validate_checker_source()
     run('source-check',[sys.executable,'scripts/import_corpus.py','--check'])
     run('certificate-check',[sys.executable,'scripts/generate_age_certificates.py','--check'])
@@ -816,7 +826,7 @@ def main() -> None:
     report['source_guard']=source_guard()
     run('replay-support-build',['lake','build','BibleLean.AuditSupport'])
     report['per_theorem_axiom_controls']=check_per_theorem_axiom_controls()
-    version=run('lean-version',['lake','env','lean','--tstack=65536','--version']).strip()
+    version=run('lean-version',['lake','env','lean','--threads=1','--tstack=65536','--version']).strip()
     if not re.search(r'version 4\.36\.0(?:,|\s)',version):
         raise RuntimeError('Wrong Lean toolchain: '+version)
     report['lean_version']=version
@@ -891,7 +901,7 @@ def main() -> None:
                                  '--audit-jobs',str(args.morphology_audit_jobs)])
     run('hebrew-aggregate-build',['lake','build','BibleLean.Linguistics.HebrewTokens'])
     hebrew_aggregate_output=run('hebrew-aggregate-fresh-replay',[
-        'lake','env','lean','--tstack=65536','--trust=0','scripts/AuditHebrewAggregate.lean'])
+        'lake','env','lean','--threads=1','--tstack=65536','--trust=0','scripts/AuditHebrewAggregate.lean'])
     hebrew_aggregate_summaries=re.findall(r'AUDIT_PASS[^\n]*',hebrew_aggregate_output)
     if len(hebrew_aggregate_summaries)!=1 or not hebrew_aggregate_summaries[0].startswith('AUDIT_PASS label=hebrew:aggregate '):
         raise ValueError('Hebrew aggregate does not have its fresh replay')
@@ -914,7 +924,7 @@ def main() -> None:
     run('build',['lake','build'])
     # AuditSupport explicitly replays imported declarations into a fresh kernel
     # environment. The CLI trust flag alone does not recheck imported proof bodies.
-    audit=run('axiom-audit',['lake','env','lean','--tstack=65536','--trust=0','Audit.lean'])
+    audit=run('axiom-audit',['lake','env','lean','--threads=1','--tstack=65536','--trust=0','Audit.lean'])
     summary=re.findall(r'AUDIT_PASS[^\n]*',audit)
     if len(summary)!=1 or not summary[0].startswith('AUDIT_PASS label=core '):
         raise RuntimeError('Expected exactly one successful core environment audit summary')
@@ -931,7 +941,7 @@ def main() -> None:
     report['kernel_replay_negative_control']=check_replay_rejects_invalid_body()
     report['kernel_literal_replay_control']=check_replay_kernel_literals()
     report['kernel_module_boundary_controls']=check_replay_module_boundaries()
-    scan_text=run('runtime-scan',['lake','env','lean','--tstack=65536','--run','Main.lean','scan'])
+    scan_text=run('runtime-scan',['lake','env','lean','--threads=1','--tstack=65536','--run','Main.lean','scan'])
     scan=json.loads(scan_text)
     (EVIDENCE/'lean-scan.json').write_text(json.dumps(scan,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     expected=json.loads((ROOT/'data/age_extraction.json').read_text())
@@ -944,7 +954,7 @@ def main() -> None:
     report['runtime_scan']={k:scan[k] for k in ['books','verses','word_tokens','anchor_verses','recognized_age_verses']}
     with tempfile.TemporaryDirectory(prefix='bible-lean-export-') as temp:
         path=Path(temp)/'compiled-corpus.jsonl'
-        run('corpus-export',['lake','env','lean','--tstack=65536','--run','Main.lean','export',str(path)])
+        run('corpus-export',['lake','env','lean','--threads=1','--tstack=65536','--run','Main.lean','export',str(path)])
         report['compiled_corpus_roundtrip']=compare_export(path)
     if syntax_future is None:
         run('syntax-all-book-audit',syntax_args)
@@ -1033,6 +1043,11 @@ def main() -> None:
         'scope':'complete source-label set comparison; not real-world entity identity'}
     if input_fingerprints()!=fingerprints:
         raise ValueError('Verification inputs changed during this run; the results cannot be combined into a PASS.')
+    if resumed is not None:
+        if inventory(ROOT)!=resumed.plan['inputs']:
+            raise ValueError('Resumable plan inputs changed during final acceptance')
+        if resumed.receipt_hashes()!=json.loads(os.environ['BIBLE_LEAN_RESUME_RECEIPTS']):
+            raise ValueError('Authenticated receipt inventory changed during full acceptance')
     report['verified_inputs']=fingerprints
     report['verified_input_set_sha256']=hashlib.sha256(
         json.dumps(fingerprints,sort_keys=True,separators=(',',':')).encode()).hexdigest()
