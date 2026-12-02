@@ -190,39 +190,63 @@ def _cgroup_deltas(before: dict[str, Any], after: dict[str, Any]) -> list[dict[s
 def _terminate_group(process: subprocess.Popen[bytes]) -> dict[str, Any]:
     """Signal only the new process group whose leader is our direct child."""
     group = process.pid
-    if os.name != "posix" or group == os.getpgrp():
+    if os.name != "posix" or group <= 0 or group == os.getpgrp():
         raise RuntimeError("Refusing to signal a process group not owned by this command")
-    result: dict[str, Any] = {"process_group": group, "signals_sent": [], "errors": []}
+    result: dict[str, Any] = {"process_group": group, "signals_sent": [], "errors": [],
+                              "group_state": "unknown", "direct_child_reaped": False}
+
+    def record_error(operation: str, exc: OSError, signum: signal.Signals | None = None) -> None:
+        error: dict[str, Any] = {"operation": operation, "error": type(exc).__name__, "errno": exc.errno}
+        if signum is not None:
+            error["signal"] = signum.name
+        result["errors"].append(error)
+
+    def probe_group() -> str:
+        try:
+            os.killpg(group, 0)
+            result["group_state"] = "present"
+        except ProcessLookupError:
+            result["group_state"] = "absent"
+        except OSError as exc:
+            # EPERM is not evidence of absence. Cleanup uncertainty must not
+            # replace the original resource limit or interruption exception.
+            result["group_state"] = "unknown"
+            record_error("probe", exc)
+        return result["group_state"]
 
     def send(signum: signal.Signals) -> None:
         try:
             os.killpg(group, signum)
             result["signals_sent"].append(signum.name)
         except ProcessLookupError:
-            pass
+            result["group_state"] = "absent"
         except OSError as exc:
-            result["errors"].append({"signal": signum.name, "error": type(exc).__name__})
+            result["group_state"] = "unknown"
+            record_error("signal", exc, signum)
 
     try:
         send(signal.SIGTERM)
         deadline = time.monotonic() + _TERMINATION_GRACE_SECONDS
-        while time.monotonic() < deadline:
-            try:
-                os.killpg(group, 0)
-            except ProcessLookupError:
+        while result["group_state"] != "absent" and time.monotonic() < deadline:
+            if probe_group() != "present":
                 break
-            process.poll()
+            # Reap only after signaling is finished; avoid releasing the
+            # leader's PID while a later escalation may still use its group.
             time.sleep(0.02)
     finally:
-        send(signal.SIGKILL)
+        if result["group_state"] != "absent":
+            send(signal.SIGKILL)
         # A process stuck in uninterruptible kernel I/O may not exit immediately.
         # Record that limit rather than letting cleanup itself wait forever.
         try:
             process.wait(timeout=5)
             result["direct_child_reaped"] = True
         except subprocess.TimeoutExpired:
-            result["direct_child_reaped"] = False
-            result["errors"].append({"error": "child_did_not_exit_after_SIGKILL"})
+            result["errors"].append({"operation": "wait", "error": "child_did_not_exit_after_SIGKILL"})
+        except OSError as exc:
+            record_error("wait", exc)
+        if result["group_state"] != "absent":
+            probe_group()
     return result
 
 

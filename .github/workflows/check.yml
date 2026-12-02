@@ -53,6 +53,11 @@ jobs:
           identity = {key: pending[key] for key in ["workflow_run_id", "workflow_run_attempt", "commit", "initialized_utc"]}
           (evidence / "ci-run.json").write_text(json.dumps(identity, indent=2) + "\n")
           PYCI
+      - name: Check authenticated receipts and real-process resource controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -p 'test_verification_*.py' -v 2>&1 | tee evidence/resumable-python-tests.log
       - name: Prepare pinned tools and regenerate from bundled sources
         run: python3 scripts/dev.py setup
       - name: Require committed source and generated data to reproduce exactly
@@ -83,11 +88,6 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p 'test_public_repository.py'
           python3 -m unittest discover -s tests -p 'test_checkpoint_restore.py'
-      - name: Check authenticated receipts and real-process resource controls
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 -m unittest discover -s tests -p 'test_verification_*.py' -v 2>&1 | tee evidence/resumable-python-tests.log
       - name: Build finite-coverage and replay support
         shell: bash
         run: |

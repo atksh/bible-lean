@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import errno
 import json
 import os
 from pathlib import Path
@@ -12,11 +13,13 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 from verification_resources import ResourceLimitError, run_monitored
+import verification_resources as resources
 
 
 def alive(pid: int) -> bool:
@@ -137,13 +140,97 @@ class VerificationResourcesTest(unittest.TestCase):
         self.assertGreaterEqual(result["rss"]["maximum_process_count"], 2)
         self.assert_dead(result["pid"])
 
-    def test_interrupts_clean_up_and_preserve_control_flow(self) -> None:
+    def test_group_probe_permission_error_does_not_imply_absence(self) -> None:
+        process = mock.Mock(pid=os.getpgrp() + 100000)
+
+        def killpg(group: int, signum: int) -> None:
+            self.assertEqual(group, process.pid)
+            if signum == 0:
+                raise PermissionError(errno.EPERM, "group probe denied")
+
+        with mock.patch.object(resources.os, "killpg", side_effect=killpg):
+            result = resources._terminate_group(process)
+        self.assertEqual(result["group_state"], "unknown")
+        self.assertEqual(result["signals_sent"], ["SIGTERM", "SIGKILL"])
+        self.assertTrue(result["direct_child_reaped"])
+        self.assertTrue(result["errors"])
+        self.assertTrue(all(error["operation"] == "probe" and error["errno"] == errno.EPERM
+                            for error in result["errors"]))
+        process.wait.assert_called_once_with(timeout=5)
+        process.poll.assert_not_called()
+
+    def test_cleanup_denial_and_unreaped_child_remain_visible(self) -> None:
+        process = mock.Mock(pid=os.getpgrp() + 100000)
+        process.wait.side_effect = subprocess.TimeoutExpired("child", 5)
+        with mock.patch.object(resources.os, "killpg",
+                               side_effect=PermissionError(errno.EPERM, "signal denied")):
+            result = resources._terminate_group(process)
+        self.assertEqual(result["group_state"], "unknown")
+        self.assertEqual(result["signals_sent"], [])
+        self.assertFalse(result["direct_child_reaped"])
+        self.assertEqual({error.get("signal") for error in result["errors"]
+                          if error["operation"] == "signal"}, {"SIGTERM", "SIGKILL"})
+        self.assertTrue(any(error["operation"] == "wait" for error in result["errors"]))
+
+    def test_absent_group_is_not_signaled_again(self) -> None:
+        process = mock.Mock(pid=os.getpgrp() + 100000)
+
+        def killpg(_group: int, signum: int) -> None:
+            if signum == 0:
+                raise ProcessLookupError(errno.ESRCH, "group already exited")
+
+        with mock.patch.object(resources.os, "killpg", side_effect=killpg) as send:
+            result = resources._terminate_group(process)
+        self.assertEqual(result["group_state"], "absent")
+        self.assertEqual(result["signals_sent"], ["SIGTERM"])
+        self.assertTrue(result["direct_child_reaped"])
+        self.assertEqual(send.call_args_list,
+                         [mock.call(process.pid, signal.SIGTERM), mock.call(process.pid, 0)])
+
+    def test_cleanup_refuses_unowned_group(self) -> None:
+        for group in (os.getpgrp(), 0, -1):
+            with self.subTest(group=group):
+                with mock.patch.object(resources.os, "killpg") as send:
+                    with self.assertRaisesRegex(RuntimeError, "not owned"):
+                        resources._terminate_group(mock.Mock(pid=group))
+                    send.assert_not_called()
+
+    def test_rss_failure_survives_group_probe_permission_error(self) -> None:
+        original_killpg = os.killpg
+
+        def killpg(group: int, signum: int) -> None:
+            if signum == 0:
+                raise PermissionError(errno.EPERM, "group probe denied")
+            original_killpg(group, signum)
+
+        with mock.patch.object(resources.os, "killpg", side_effect=killpg):
+            with self.assertRaises(ResourceLimitError) as caught:
+                self.run_code("import time; time.sleep(30)", max_rss_bytes=1)
+        result = caught.exception.telemetry
+        self.assertEqual(result["status"], "FAILED")
+        self.assertEqual(result["failure_reason"], "rss_limit")
+        self.assertTrue(any(error["operation"] == "probe" and error["errno"] == errno.EPERM
+                            for error in result["termination"]["errors"]))
+        self.assertTrue(result["termination"]["direct_child_reaped"])
+        self.assertFalse(result["oom_cause_established"])
+        self.assert_dead(result["pid"])
+
+    def exercise_interrupts(self, deny_probe: bool) -> None:
         child = ("import os,time; from pathlib import Path; "
                  "Path('interrupt-child.pid').write_text(str(os.getpid())); time.sleep(30)")
+        patch_probe = (
+            "import errno,verification_resources as resources\n"
+            "original_killpg = resources.os.killpg\n"
+            "def killpg(group,signum):\n"
+            "    if signum == 0: raise PermissionError(errno.EPERM,'group probe denied')\n"
+            "    return original_killpg(group,signum)\n"
+            "resources.os.killpg = killpg\n"
+        ) if deny_probe else ""
         driver = (
             "import json,sys; from pathlib import Path\n"
             f"sys.path.insert(0,{str(SCRIPTS)!r})\n"
             "from verification_resources import run_monitored\n"
+            + patch_probe +
             "try:\n"
             f"    run_monitored([sys.executable,'-c',{child!r}],Path('.'),Path('interrupt.log'),None,0)\n"
             "except (KeyboardInterrupt,SystemExit) as error:\n"
@@ -159,15 +246,22 @@ class VerificationResourcesTest(unittest.TestCase):
                 child_pid = None
                 try:
                     deadline = time.monotonic() + 5
-                    while not ready.exists() and time.monotonic() < deadline:
+                    while time.monotonic() < deadline:
+                        try:
+                            child_pid = int(ready.read_text())
+                            break
+                        except (FileNotFoundError, ValueError):
+                            pass
                         time.sleep(0.02)
-                    self.assertTrue(ready.exists(), "Monitored command did not start")
-                    child_pid = int(ready.read_text())
+                    self.assertIsNotNone(child_pid, "Monitored command did not publish its PID")
                     process.send_signal(signum)
                     self.assertEqual(process.wait(timeout=5), 128 + signum)
                     result = json.loads((self.root / "interrupt.json").read_text())
                     self.assertEqual(result["failure_reason"], "interrupted")
                     self.assertEqual(result["interrupt_signal"], signum)
+                    if deny_probe:
+                        self.assertTrue(any(error["operation"] == "probe" and error["errno"] == errno.EPERM
+                                            for error in result["termination"]["errors"]))
                     self.assert_dead(child_pid)
                 finally:
                     if process.poll() is None:
@@ -175,6 +269,12 @@ class VerificationResourcesTest(unittest.TestCase):
                         process.wait()
                     if child_pid is not None and alive(child_pid):
                         os.killpg(child_pid, signal.SIGKILL)
+
+    def test_interrupts_clean_up_and_preserve_control_flow(self) -> None:
+        self.exercise_interrupts(deny_probe=False)
+
+    def test_interrupts_preserve_control_flow_when_group_probe_is_denied(self) -> None:
+        self.exercise_interrupts(deny_probe=True)
 
 
 if __name__ == "__main__":

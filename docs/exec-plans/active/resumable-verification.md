@@ -1,10 +1,10 @@
 # Preserve complete verification across interrupted and distributed runs
 
-Status: active, 2026-12-02, authorized publication and continued verification.
-The initial local review phase is complete. Repository updates are now authorized;
-publication and automatic platform checks must be reported from their actual
-outcomes. Full-corpus acceptance remains a separate required run. No completed
-remote publication or new CI result is asserted here.
+Status: active, 2026-12-02, published for review with continued verification.
+The initial local review phase is complete. The changes are published in
+[pull request 1](https://github.com/atksh/bible-lean/pull/1); actual platform checks
+identified a process-cleanup correction. Its validation remains separate from
+the required complete full-corpus acceptance run.
 
 The binding requirements are [PROOF_POLICY.md](../../PROOF_POLICY.md) and
 [PROJECT_REQUIREMENTS.md](../../PROJECT_REQUIREMENTS.md). The detailed
@@ -51,15 +51,27 @@ accepted receipts for the modified 2026-12-02 verifier.
   and latest portable success `46347511859`; confirm publication is authorized.
 - [x] (2026-12-02) Stream authenticated receipt validation so large payloads do not
   remain resident during the controller; preserve all acceptance checks.
-- [x] (2026-12-02) Pass all 50 current Python tests: 44 receipt/protocol and six
+- [x] (2026-12-02, before cleanup correction) Pass all 50 Python tests: 44 receipt/protocol and six
   real-process resource tests, in 3.598 seconds. Prebuild AuditSupport/ExactCover
   and freshly replay the Lean tests with 64 safe roots, 35 theorem reports,
   1,840 declarations and the 377-declaration literal bootstrap. Retain the
   [current scoped evidence](../../../evidence/public/resumable-verification.json).
 - [x] (2026-12-02) Add both current suites and actual execution-profile capture
   to the existing Ubuntu/macOS portable jobs while preserving every prior gate.
-- [ ] Publish the changes and inspect the actual current Ubuntu/macOS results
-  and retained execution profiles before approving a cross-platform plan.
+- [x] (2026-12-02) Publish the contribution branch and pull request 1. Inspect
+  actual platform failures: Linux's inherited dynamic-library override and
+  macOS's `EPERM` during process-group cleanup.
+- [x] (2026-12-02) Keep strict runtime-override rejection and unset
+  `LD_LIBRARY_PATH` before launching the profiling interpreter. Move the
+  receipt/resource suite before expensive tool setup and regeneration.
+- [x] (2026-12-02, before cleanup correction) Measure `C_084` and the full
+  controller under a 7 GiB sampled-RSS policy; retain the partial outcomes below.
+- [x] (2026-12-02, after cleanup correction) Pass all 56 Python tests, comprising
+  44 receipt/protocol and 12 resource tests, in 4.724 seconds. Fresh Lean protocol
+  execution passed in 12.961 seconds with 64 safe roots, 35 theorem reports,
+  1,840 declarations, 377 bootstrap declarations and the same approved axioms.
+- [ ] Inspect the cleanup-corrected Ubuntu/macOS results and retained execution
+  profiles before approving a cross-platform plan.
 - [ ] Profile representative and largest units and the final aggregate to choose
   justified memory, disk, nested concurrency and timeout budgets.
 - [ ] Obtain and retain a complete current full-controller result for the final
@@ -345,7 +357,7 @@ execution options. There are still 215 missing leaf units in the v3 campaign.
 The restore-target correction and nested-concurrency policy invalidated the v2
 context and required the v3 profile, plan and receipts above. The 2026-12-02
 streaming changes create another input context: those three v3 receipts cannot
-be promoted to the current plan. Current scoped validation passed all 50 Python
+be promoted to the current plan. Before the later cleanup correction, scoped validation passed all 50 Python
 tests in 3.598 seconds; the prebuild took 5.158 seconds and fresh Lean execution
 took 8.298 seconds, with the same 64-root, 35-report, 1,840-declaration audit scope
 and allowed standard axioms. The
@@ -353,13 +365,40 @@ and allowed standard axioms. The
 outcomes to the inspected inputs. It does not claim new current leaf receipts,
 cross-platform completion or a completed full controller.
 
-Both portable jobs now run the 50-test suite and fresh Lean ExactCover tests under
+Both portable jobs run the receipt/resource suite immediately after report
+initialization and before expensive tool setup and regeneration. These tests use
+Python, OpenSSL and process observation; they do not start Lean or require
+regenerated corpus inputs. Fresh Lean ExactCover tests still run after setup under
 `LEAN_NUM_THREADS=1`, with explicit `--threads=1 --tstack=65536 --trust=0` for
 the direct Lean replay. Each job records its actual execution profile after
 pinned-tool setup, uploads it before later checks, and retains profile, build
 and test logs in the final portable artifact. The separate profile artifact is
 named `resumable-profile-<os>-<commit>-<attempt>`. A coordinator must inspect and
 explicitly approve that profile; artifact publication does not authorize it.
+
+### Actual resource limits before the cleanup correction
+
+The frozen input-map digest was
+`97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8`
+for the published `0710c70` and workflow-only `876e5a7` revisions. A `C_084` probe
+exceeded the configured 7 GiB sampled-RSS budget after 177.091 seconds. A separate
+full-controller attempt exceeded that budget during its first `C_000` build,
+with zero completed witness chunks, after 1,699.623 seconds. Maximum sampled RSS
+was 7,660,507,136 bytes across four observed processes; minimum free disk was
+13,055,397,888 bytes. Meaning checks for nine bundles, 332 readings and 722 clauses,
+Philemon alternatives, semantic-quality and finite-work gates passed before the
+stop. These are supervisor policy stops, not established OS OOMs or full acceptance.
+
+The actual macOS job's `killpg(group, 0)` probe raised `EPERM` during cleanup,
+masking the original RSS/interrupt outcome. The cleanup correction preserves the
+original cause and observed process exit, records unconfirmed cleanup as unknown,
+and adds regression controls. It changes the verification context; the resource
+probes and earlier test results above must not be relabeled as validation of it.
+The corrected context subsequently passed all 56 local Python tests in 4.724
+seconds (4.848 seconds for the command). Fresh Lean protocol execution passed in
+12.961 seconds, with replay time 372 milliseconds and the same 64-root,
+35-report, 1,840-declaration, 377-bootstrap scope and approved axiom set.
+Actual corrected-platform results and full-corpus completion remain pending.
 
 The complete acceptance command remains:
 
@@ -428,11 +467,12 @@ do not repair a stale PASS by editing its hashes.
 
 ## Outcomes and remaining work
 
-The current implementation has 50 passing Python tests and a freshly checked Lean
-protocol replay. The historical v3 219-slot fixture, three actual unit receipts
+The cleanup-corrected implementation has 56 passing Python tests and a freshly
+checked Lean protocol replay. Its platform results and complete-corpus outcome
+remain pending. The historical v3 219-slot fixture, three actual unit receipts
 and moved-store/rejection controls establish only their previous context's scope.
 They do not establish current leaf completion, a full-controller PASS or a new
-macOS result. Publish the reviewed changes, inspect actual platform checks,
+macOS result. Inspect the correction's actual platform checks,
 approve participating runtime profiles, and create a current plan before
 continuing the complete inventory. Measure the full finalization path and retain
 its current acceptance result. No completed full-corpus run or guarantee that its

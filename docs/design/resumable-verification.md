@@ -1,7 +1,8 @@
 # Resumable verification without reducing acceptance
 
-Status: authorized publication phase, 2026-12-02. Local scoped validation is
-recorded below; remote publication and platform CI outcomes remain to be observed.
+Status: published for review, 2026-12-02. Local scoped validation and actual
+platform failures are recorded below; the process-cleanup correction requires
+its own current platform results.
 This document does not assert a completed full-corpus run. The binding requirements remain in
 [the proof policy](../PROOF_POLICY.md). The corresponding
 [execution plan](../exec-plans/active/resumable-verification.md) records the work
@@ -36,7 +37,7 @@ perform independent human review, or determine a theological conclusion.
 
 The main commit rechecked on 2026-12-02 is
 [`499593b979137c3a4d3a8fef4ea6d4d3ae49aba0`](https://github.com/atksh/bible-lean/commit/499593b979137c3a4d3a8fef4ea6d4d3ae49aba0).
-The latest visible portable run,
+The latest inspected successful portable run for that main commit,
 [`46347511859`](https://github.com/atksh/bible-lean/actions/runs/46347511859),
 completed successfully for Ubuntu 24.04 and macOS 15. The downloaded artifacts
 identify this commit and contain successful 22-step reproduction and scoped
@@ -45,7 +46,7 @@ clauses, 18 rejection controls, and 4,309 named theorem axiom records. Their
 compiled-AST digest agrees across the two environments. These are scoped results,
 not full acceptance.
 
-The current visible Actions collection contained three runs, all portable checks,
+The baseline inspection's visible Actions collection contained three runs, all portable checks,
 and no run of `full-verification.yml`. This observation does not establish that no
 deleted or otherwise unavailable historical run ever existed. The inspected full
 workflow is manually dispatched and invokes the existing controller with two
@@ -284,6 +285,26 @@ On Linux, inspect the actual cgroup's `memory.max`, `memory.peak` and
 is useful evidence, but a shared or hierarchical cgroup can include other
 processes. Exit 137 alone cannot identify the killer or establish an OOM. Record
 an explicit supervisor timeout separately from an unexplained termination.
+
+The actual macOS portable job exposed `EPERM` from `killpg(group, 0)` during
+cleanup, which masked the original RSS-limit or interrupt outcome. Cleanup must
+preserve that original cause and the child's observed exit status. A denied
+group probe or failed cleanup is recorded as unknown or failed cleanup, never as
+confirmed success; all signals remain restricted to the owned child group.
+
+Before this cleanup correction, input-map SHA-256
+`97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8`
+was shared by published verifier commits `0710c70` and `876e5a7` (the latter changed
+only CI environment preparation). A witness `C_084` probe exceeded a 7 GiB sampled
+process-tree RSS policy after 177.091 seconds. A full-controller attempt on this
+context was stopped by the same policy during its first `C_000` build after
+1,699.623 seconds, before any witness chunk completed. Its maximum sampled RSS
+was 7,660,507,136 bytes across four observed processes; minimum observed free
+disk was 13,055,397,888 bytes. Registered meaning (nine bundles, 332 readings,
+722 clauses), Philemon-alternative, semantic-quality and finite-work gates had
+passed before the stop. These are measured policy stops, not OS OOM diagnoses
+or a completed aggregate. They are historical evidence for the pre-cleanup-fix
+context; see the [public record](../../evidence/public/resumable-verification.json).
 [Linux cgroup documentation][cgroup], the
 [Bash manual][bash] and [Python subprocess documentation][subprocess] describe
 the relevant interfaces and exit-code conventions.
@@ -378,7 +399,7 @@ v3 receipts remain historical observations and cannot establish current leaf
 completion. A current campaign requires a newly approved plan and matching
 receipts; editing old receipt hashes or relaxing context checks is prohibited.
 
-The current modified input set passed **50 Python tests** (44 receipt/protocol
+The pre-cleanup-fix input set passed **50 Python tests** (44 receipt/protocol
 tests and six real-process resource tests) in 3.598 seconds. AuditSupport and
 ExactCover prebuild succeeded in 5.158 seconds; fresh Lean execution completed in
 8.298 seconds and checked 64 safe project roots, 35 named theorem reports, 1,840
@@ -388,9 +409,22 @@ remain within `propext`, `Classical.choice`, and `Quot.sound`. The
 records this exact scope and input identity. These results do not certify the
 unexecuted current corpus inventory.
 
+After the cleanup correction, all **56 Python tests** passed: 44 receipt/protocol
+and 12 resource tests in 4.724 seconds (4.848 seconds for the command). Fresh Lean
+protocol execution completed in 12.961 seconds with 64 safe roots, 35 named
+theorem reports, 1,840 replayed declarations and the 377-declaration bootstrap;
+reported replay time was 372 milliseconds and axioms remained within the same
+approved standard set. These scoped local results validate the corrected context;
+they do not replace pending platform results or complete-corpus verification.
+
 The portable workflow retains its reproduction, integrity, publication,
 checkpoint-restoration and meaning gates and additionally runs the current
 Python suite and fresh Lean protocol replay on both Ubuntu 24.04 and macOS 15.
+The Python receipt/resource suite runs immediately after report initialization,
+before pinned-tool setup and regeneration. Its fixtures and real subprocess
+controls require Python, OpenSSL and system process observation, not Lean or
+regenerated corpus inputs, so platform failures are detected before expensive
+preparation.
 It forces `LEAN_NUM_THREADS=1`, prebuilds AuditSupport/ExactCover, and invokes the
 direct Lean replay with `--threads=1 --tstack=65536 --trust=0`. After tool setup it
 captures the actual runtime profile and uploads a separate early profile artifact;
@@ -399,9 +433,11 @@ explicit coordinator approval before a plan authorizes them. Configuring these
 jobs is not evidence that their new runs have passed.
 
 A full acceptance claim additionally requires the actual full-controller run on
-this implementation and its inputs. That run has not been performed for this
-implementation. Repository publication and continued verification are authorized
-as of 2026-12-02, but their actual outcomes must be recorded separately. No new
+this implementation and its inputs. The measured pre-cleanup-fix controller
+attempt was partial, and the changed cleanup context requires fresh validation.
+The implementation is published in
+[pull request 1](https://github.com/atksh/bible-lean/pull/1); subsequent platform
+outcomes must be recorded against their actual commits. No new
 full-corpus PASS or measured guarantee that the aggregate fits this host is
 asserted.
 

@@ -75,19 +75,40 @@ changes or establish complete-corpus acceptance.
 
 ### Resumable verification publication phase, 2026-12-02
 
-The platform jobs record fresh outcomes for each published commit. The
+The changes are published for review in
+[pull request 1](https://github.com/atksh/bible-lean/pull/1). Platform jobs record
+fresh outcomes for each published commit. The
 [current scoped validation record](../evidence/public/resumable-verification.json)
-records **50 passing Python tests** (44 receipt/protocol and six real-process
-resource tests), the successful AuditSupport/ExactCover prebuild, and a fresh Lean
-protocol replay: 64 safe project roots, 35 named theorem reports, 1,840 replayed
+records **56 passing Python tests** after the process-cleanup correction
+(44 receipt/protocol and 12 resource tests, 4.724 seconds). Fresh Lean protocol
+execution completed in 12.961 seconds: 64 safe project roots, 35 named theorem reports, 1,840 replayed
 declarations, and the 377-declaration literal bootstrap. Reported axiom
 dependencies remain within `propext`, `Classical.choice`, and `Quot.sound`.
+The earlier 50-test result and prebuild remain historical records for their own
+pre-correction context; current platform completion and full acceptance are pending.
+
+The actual macOS run exposed a cleanup error: probing an owned process group with
+`killpg(group, 0)` raised `EPERM`, masking the original resource-limit or interrupt
+outcome. The correction preserves the original cause and observed process exit,
+and records unconfirmed cleanup as unknown. The receipt/resource tests now run
+immediately after report initialization, before tool download and regeneration;
+they use Python, OpenSSL and operating-system process observation without Lean.
+
+The pre-cleanup-fix input context also received two measured resource probes.
+Witness `C_084` exceeded the configured 7 GiB sampled-RSS budget after 177.091
+seconds. A full-controller attempt on the same frozen input context passed the
+registered meaning checks (nine bundles, 332 readings and 722 clauses), Philemon
+alternatives, semantic-quality and finite-work gates, then exceeded that budget
+during the first `C_000` build after 1,699.623 seconds, with zero completed witness
+chunks. These were supervisor policy stops, not established OS OOM events. They
+do not establish full acceptance or validate the subsequent cleanup correction;
+the public record preserves their input identity and telemetry.
 
 Finalization now streams receipt validation, keeping frozen envelope hashes while
 the controller runs and only the finite-certificate fields after revalidation.
 It does not retain all large receipt payloads alongside the aggregate process.
 Signature, evidence-byte, exact-inventory, axiom and fresh aggregate checks remain
-mandatory. This change creates a new verification context: the three real units
+mandatory. Streaming and cleanup changes create new verification contexts: the three real units
 and moved-store controls from the earlier v3 review are historical results, not
 accepted receipts for the current modified inputs. A fresh approved plan and
 matching receipts are required. Complete leaf coverage, current cross-platform

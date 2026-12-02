@@ -14,7 +14,7 @@
     "scripts/generate_hebrew_tokens.py": "07a7a1397b5f3727bdbbd012fcdc1a952c375b4f1e0126d0e9b9f2c98f3eb3a5",
     "scripts/resumable_verify.py": "4a3996566d14810604bff42c508f110a166d062af67b582deb953f3498f6161d",
     "scripts/verification_receipts.py": "24b03b4f44bf3d7238b2488812b39ac86fc03c0d28b964bef098c6fdcea6760d",
-    "scripts/verification_resources.py": "7554b2f2ab95b2363281ce151523d88cd0a0ecc3d2017155118323003ffb6dec",
+    "scripts/verification_resources.py": "644deb4eaf14a67f91620bd12c3026d0030fbd9fb07bf2b6bdbdb276fb87eb9a",
     "scripts/verify.py": "980c5604460e1a045d4da8a7814a4f357df04abe43e47e4260c8159bbb589c0e",
     "scripts/verify_full_source_projection.py": "04c330447adc8585ec44b7a018cab2810e63d3f87f6d465ea7e0629b3994a05e",
     "scripts/verify_meaning_readings.py": "06a84ca7a564f3e1fb219d37e9e31670f3e8c7559fa926714c907acfccb0f607",
@@ -22,10 +22,10 @@
     "scripts/verify_witness_lean.py": "7460a91b83e4b3f2b9796eba135f4ac428f4d900348d2e31f76d3f2e1c792a7d",
     "tests/VerificationExactCover.lean": "42e8df608fbee908c58e2b8664e487e7b936971ee1b46ab079eb04ae998116a9",
     "tests/test_verification_receipts.py": "f433b9d8aee69414930817112a8298f22717ef606a21a914fe859b75a21cec51",
-    "tests/test_verification_resources.py": "6ddb2069cb66643aa040ccf82f603911374bb0461b69ef65b9469131923ae78e"
+    "tests/test_verification_resources.py": "99f5193949a63e1402647dced25428844b02931818caf305554ca1e45e8db42e"
   },
   "verification_input_files": 6511,
-  "verification_input_map_sha256": "97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8",
+  "verification_input_map_sha256": "017526eb883c73f5d476e68759faa76c4c9cd33c9abb4eeff3c0967da621381d",
   "inventory": {
     "leaf_units": 218,
     "witness_chunks": 86,
@@ -40,17 +40,17 @@
     "platform": "Linux:x86_64",
     "python_tests": {
       "status": "PASS",
-      "tests": 50,
-      "seconds": 3.598,
+      "tests": 56,
+      "seconds": 4.724,
       "command": "python3 -m unittest discover -s tests -p 'test_verification_*.py' -v",
-      "log_sha256": "7cf1af8a50c7fa034b6667b69c38079b2681c350edf9a07638311a3bb16a3bef"
+      "log_sha256": "afa8e0411d8c7e1ea60197e4cb241447222c08d4b80ba621a44ef42986e9b05e"
     },
     "lean_coverage": {
       "status": "PASS",
       "command": "lake env lean --threads=1 --tstack=65536 --trust=0 tests/VerificationExactCover.lean",
-      "audit_summary": "AUDIT_PASS label=verification-exact-cover project_declarations=64 all_safe_roots=64 theorems=35 runtime_helpers_excluded=0 actual_axioms=[propext,Classical.choice,Quot.sound] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=1840 replayed_theorems=783 replayed_project_roots=64 replay_input_declarations=1839 replay_environment_declarations=212637 replay_axioms=[propext,Classical.choice,Quot.sound] replay_runtime_excluded=1091 replay_partial_excluded=3117 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=421 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=377 kernel_literal_checked_declarations=377 replay_remaining_input_declarations=1462 full_private_imports=true private_project_roots=0 replay_engine=Lean.Kernel.Environment.replay replay_lean_version=4.36.0 per_theorem_axiom_reports=35 axiom_report_method=reverse_reachability_over_checked_closure",
+      "audit_summary": "AUDIT_PASS label=verification-exact-cover project_declarations=64 all_safe_roots=64 theorems=35 runtime_helpers_excluded=0 actual_axioms=[propext,Classical.choice,Quot.sound] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=1840 replayed_theorems=783 replayed_project_roots=64 replay_input_declarations=1839 replay_environment_declarations=212637 replay_axioms=[propext,Classical.choice,Quot.sound] replay_runtime_excluded=1091 replay_partial_excluded=3117 project_partial_runtime_helpers_excluded=0 replay_elapsed_ms=372 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=377 kernel_literal_checked_declarations=377 replay_remaining_input_declarations=1462 full_private_imports=true private_project_roots=0 replay_engine=Lean.Kernel.Environment.replay replay_lean_version=4.36.0 per_theorem_axiom_reports=35 axiom_report_method=reverse_reachability_over_checked_closure",
       "per_theorem_axiom_reports": 35,
-      "log_sha256": "0e921279fe9b2acb82cbbfb3081a4973decd3aafb377577ab961a4d030f3b5fa",
+      "log_sha256": "a2a033db86a8d6bb4effaa655de3ec656708e2e2abb65f9f573382e0c630ac4d",
       "full_corpus_execution": false
     },
     "coordinator_memory_regression": "The object-lifetime test passes with streamed authenticated receipts and fails with the former full-list implementation; all signature, raw-log and per-theorem axiom checks precede metadata reduction.",
@@ -110,6 +110,13 @@
         "runtime_sha256": "e84b3fa7efb5105653e27e82a2f73e5ed0ac1b82dcf1ce2f92c3f5db8bccf001"
       },
       "schema": "bible-lean-execution-profile-v1"
+    },
+    "cleanup_regressions": {
+      "status": "PASS",
+      "receipt_tests": 44,
+      "resource_tests": 12,
+      "observed_regression": "The old group probe raised PermissionError and masked the RSS limit and SIGINT/SIGTERM exits. Injected permission-error tests reproduced this before the fix.",
+      "current_behavior": "Record inaccessible group state as unknown, retain cleanup errors, attempt bounded escalation and reaping, and preserve the original failure or interruption."
     }
   },
   "prior_review_evidence": {
@@ -220,7 +227,7 @@
     "full_controller": false
   },
   "current_complete_controller": {
-    "status": "NOT_RUN",
+    "status": "NOT_RUN_AFTER_CLEANUP_FIX",
     "full_acceptance": false
   },
   "remaining_obligations": [
@@ -229,5 +236,227 @@
     "Measure largest leaf and final aggregate resource requirements separately.",
     "Complete a real multi-platform campaign before claiming executed cross-platform receipt integration."
   ],
-  "source_independence": "Repository records and GitHub artifacts originate from this project and platform. Local results are measurements from one Linux environment. Three independent primary execution attestations are unavailable; different files are not counted as independent producers."
+  "source_independence": "Repository records and GitHub artifacts originate from this project and platform. Local results are measurements from one Linux environment. Three independent primary execution attestations are unavailable; different files are not counted as independent producers.",
+  "observed_utc": "2026-12-02T02:04:45+00:00",
+  "pre_cleanup_fix_resource_probe": {
+    "schema": "bible-lean-resource-probe-v1",
+    "commit": "0710c70b56c430acd021d1bb29e93f534c60d33c",
+    "plan_sha256": "87626a8b989f914241f303510910c9702b28988f57b24816988a97022682c753",
+    "input_map_sha256": "97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8",
+    "unit": "witness:C_084",
+    "status": "NOT_ACCEPTED",
+    "receipt_published": false,
+    "stage": "native chunk build after generation check and shared-support builds",
+    "wall_seconds": 177.09128636600053,
+    "maximum_sampled_rss_bytes": 7517212672,
+    "maximum_observed_processes": 3,
+    "rss_limit_bytes": 7516192768,
+    "minimum_free_disk_bytes": 13467172864,
+    "disk_reserve_bytes": 2147483648,
+    "failure_reason": "rss_limit",
+    "signals_sent": [
+      "SIGTERM"
+    ],
+    "direct_child_reaped": true,
+    "cleanup_errors": [],
+    "cgroup_counters_available": false,
+    "oom_cause_established": false,
+    "started_utc": "2026-12-02T01:13:30.319786+00:00",
+    "finished_utc": "2026-12-02T01:16:27.410447+00:00",
+    "limits": [
+      "Sampled RSS can count shared pages repeatedly and miss intervening peaks.",
+      "The exact internal compiler phase responsible for the peak was not identified.",
+      "This configured-limit termination does not establish the cause of the historical exit 137.",
+      "No compiled export, chunk fresh replay or complete aggregate acceptance was established."
+    ],
+    "next_resource_investigation": "Measure deterministic internal part-module compilation below the unchanged logical chunk, then the complete chunk wrapper/export/replay and the all-86 aggregate. Repartitioning cannot itself guarantee aggregate fit."
+  },
+  "pre_cleanup_fix_full_controller": {
+    "commit": "0710c70b56c430acd021d1bb29e93f534c60d33c",
+    "input_map_sha256": "97ac40683d87344418d41063533aa8ef2a859005e50510ce4b07e714b7bf6ed8",
+    "status": "NOT_ACCEPTED",
+    "full_acceptance": false,
+    "command": "python3 scripts/verify.py --jobs 1 --witness-jobs 1 --discard-syntax-book-artifacts",
+    "started_utc": "2026-12-02T01:25:41.756726+00:00",
+    "finished_utc": "2026-12-02T01:54:01.379114+00:00",
+    "wall_seconds": 1699.622682923,
+    "failure_reason": "rss_limit",
+    "rss_limit_bytes": 7516192768,
+    "maximum_sampled_rss_bytes": 7660507136,
+    "maximum_observed_processes": 4,
+    "minimum_free_disk_bytes": 13055397888,
+    "disk_reserve_bytes": 2147483648,
+    "witness_verified_chunks": 0,
+    "stage_at_stop": "First C_000 chunk build; no witness chunk result had been published.",
+    "completed_scoped_gates": [
+      "source and generation checks",
+      "per-theorem axiom controls",
+      "registered meaning AST/rejection/fresh replay",
+      "Philemon alternatives",
+      "semantic-quality audit",
+      "finite-work controls and inventory"
+    ],
+    "meaning_roundtrip": {
+      "status": "PASS",
+      "bundles": 9,
+      "readings": 332,
+      "clauses": 722,
+      "canonical_sha256": "18c8dc14dd5b7b9adc410fad976b05b5124b5686e800eb46e7134d228f4b4c7a",
+      "scope": "compiled typed AST, bound variable indices, lexical labels, source words, conditions, spans and exact source-note excerpts"
+    },
+    "meaning_negative_controls": {
+      "status": "PASS",
+      "rejected_mutations": [
+        {
+          "name": "unbound_variable",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Unbound variable 0 in ()"
+        },
+        {
+          "name": "wrong_predicate_arity",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Wrong predicate arity: weeping"
+        },
+        {
+          "name": "wrong_argument_sort",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Term sort number cannot fill argument sort event: {'op': 'nat', 'value': 1}"
+        },
+        {
+          "name": "unrecognized_formula",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Unsupported formula operation: silently_invented_meaning"
+        },
+        {
+          "name": "unrecognized_name",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Unknown constant: not_in_vocabulary"
+        },
+        {
+          "name": "unhandled_time_field",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Invalid AST fields: missing=[], unknown=['time']"
+        },
+        {
+          "name": "ignored_truth_body",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Invalid AST fields: missing=[], unknown=['body']"
+        },
+        {
+          "name": "competing_constant_names",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Expected exactly one of ('id', 'name', 'const'), received ['id', 'name']"
+        },
+        {
+          "name": "competing_natural_values",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Expected exactly one of ('value', 'nat'), received ['value', 'nat']"
+        },
+        {
+          "name": "obligation_missing_profile",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Invalid AST fields: missing=['profile'], unknown=[]"
+        },
+        {
+          "name": "obligation_unknown_profile",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Unknown obligation profile"
+        },
+        {
+          "name": "obligation_wrong_holder_sort",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Term sort number cannot fill argument sort entity: {'nat': 7}"
+        },
+        {
+          "name": "obligation_extra_actual_truth",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Invalid AST fields: missing=[], unknown=['actual_truth']"
+        },
+        {
+          "name": "obligation_unhandled_time_field",
+          "layer": "input compiler",
+          "status": "rejected",
+          "diagnostic": "Invalid AST fields: missing=[], unknown=['time']"
+        },
+        {
+          "name": "wrong_lean_term_sort",
+          "layer": "Lean",
+          "status": "rejected",
+          "exit_code": 1,
+          "required_diagnostics": [
+            "type mismatch"
+          ]
+        },
+        {
+          "name": "wrong_source_words",
+          "layer": "Lean",
+          "status": "rejected",
+          "exit_code": 1,
+          "required_diagnostics": [
+            "decide",
+            "false"
+          ]
+        },
+        {
+          "name": "out_of_bounds_span",
+          "layer": "Lean",
+          "status": "rejected",
+          "exit_code": 1,
+          "required_diagnostics": [
+            "decide",
+            "false"
+          ]
+        },
+        {
+          "name": "false_source_excerpt",
+          "layer": "Lean",
+          "status": "rejected",
+          "exit_code": 1,
+          "required_diagnostics": [
+            "decide",
+            "false"
+          ]
+        }
+      ]
+    },
+    "meaning_audit_summary": "AUDIT_PASS label=meaning:all project_declarations=18333 all_safe_roots=18269 theorems=4309 runtime_helpers_excluded=40 actual_axioms=[propext,Classical.choice,Quot.sound] fresh_kernel_replay=true replay_scope=project_safe_roots_and_complete_dependencies replayed_declarations=23352 replayed_theorems=7226 replayed_project_roots=18269 replay_input_declarations=23351 replay_environment_declarations=230906 replay_axioms=[propext,Classical.choice,Quot.sound] replay_runtime_excluded=1131 replay_partial_excluded=3141 project_partial_runtime_helpers_excluded=24 replay_elapsed_ms=159280 kernel_literal_bootstrap=true kernel_literal_seed_roots=13 kernel_literal_input_declarations=377 kernel_literal_checked_declarations=377 replay_remaining_input_declarations=22974 full_private_imports=true private_project_roots=46 replay_engine=Lean.Kernel.Environment.replay replay_lean_version=4.36.0 per_theorem_axiom_reports=4309 axiom_report_method=reverse_reachability_over_checked_closure",
+    "signals_sent": [
+      "SIGTERM"
+    ],
+    "direct_child_reaped": true,
+    "cleanup_errors": [],
+    "oom_cause_established": false,
+    "inputs_unchanged": true,
+    "scope": "Historical execution before the macOS cleanup fix; configured RSS-policy termination is not a measured OS allocation limit or a cause attribution for the earlier exit 137."
+  },
+  "ci_integration_findings": [
+    {
+      "run_id": 46786012950,
+      "platform": "ubuntu-24.04",
+      "finding": "setup-python exported LD_LIBRARY_PATH; the strict profile command rejected the override.",
+      "fix_commit": "876e5a743b8067510ccba6fa87e6d89499101c96",
+      "fix": "Unset the loader override before Python starts, retaining the verifier rejection rule.",
+      "validated_by_profile_run": 46788156329
+    },
+    {
+      "run_id": 46788156329,
+      "platform": "macos-15",
+      "finding": "Group-probe EPERM masked RSS and signal failures in three resource test paths.",
+      "fix": "Explicit present/absent/unknown cleanup state and preserved original control flow.",
+      "current_macos_retest": "PENDING"
+    }
+  ]
 }
