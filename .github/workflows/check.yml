@@ -61,6 +61,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # setup-python's Linux build embeds its library RPATH. Start Python
+          # without its exported override; keep the verifier's rejection policy.
+          unset LD_LIBRARY_PATH
           export ELAN_HOME="$GITHUB_WORKSPACE/.cache/development/elan"
           export PATH="$ELAN_HOME/bin:$PATH"
           python3 scripts/resumable_verify.py profile --output evidence/resumable-execution-profile.json 2>&1 | tee evidence/resumable-execution-profile.log
